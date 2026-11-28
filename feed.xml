@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Signal &amp; Noise is a podcast curated by Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 21 Nov 2026 08:07:24 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 08:18:16 -0500</lastBuildDate>
     <itunes:author>Augusto Restrepo</itunes:author>
     <itunes:summary>Signal &amp; Noise is a podcast curated by Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</itunes:summary>
     <itunes:subtitle>Deep dives curated by Augusto Restrepo.</itunes:subtitle>
@@ -19,6 +19,37 @@
       <itunes:category text="Investing"/>
     </itunes:category>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Nvidia's $950 Billion Comeback, Black Friday's RAM Problem, and a Hello Kitty You Squeeze Between Your Thighs</title>
+      <link>https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-11-28-0fad3238/</link>
+      <description>Jensen Huang is back at Nvidia a week after the board said he wasn't, and the stock added roughly $950 billion in a day. Sam and Nora stick to the tech side (one founder as the AI boom's single point of failure) and skip the politics. Then Black Friday during the memory crunch, with pricing analyst Dana calling in: why laptops, consoles and SSDs got thin discounts, spec "shrinkflation," and how to shop. Also: Hype vs Reality on Meta Ray-Ban Display one year later, the 1Password and Todoist breaches, a mailbag on whether the new $299 Apple TV 4K is worth it, and WHAT?! of the Week: Sanrio "Mugyuuus," a 420-gram Hello Kitty plushie you squeeze between your thighs at your desk (3,300 yen, about $21, on sale Nov 26).
+
+Callers Dana (consumer electronics pricing) and Travis (Apple TV shopper) share takes on what was reported. Dr. Helix Crane returns for the plushie.
+
+Quick hits: Apple's (PRODUCT)RED HomePod mini 2 and AirPods Max 2 (around Dec 1); Nothing Ear (note) AI-recording earbuds (Dec 8); iPhone 18e camera bump (Engadget CAD); OpenAI countersues Apple; Amoeba One keychain phone; Wyze Window Bird Cam; Tiger two-sided cooker; Pocket Obscura pinhole camera.
+
+Sources: The Vergecast (Nov 23 Mike Schur, description only; Nov 24 Hayden Field on Nvidia, tech points only via episode summary; Nov 25 episode skipped as politics; no Friday episode found for Thanksgiving week); Joanna Stern, The New Things (Nov 23 "Google Glass vs. new Google glasses" and Nov 25 gift guide, free portions); MKBHD "I'm Starting Over" (Nov 23) and "Welcome to MKBHQ!" (Nov 27), Waveform ep. 385 "Tech We're Thankful For" (Nov 27, chapter notes and transcript); Mark Gurman / Bloomberg (Mastodon posts, Power On via MacRumors re-reports, paywalled; Apple TV review); Daring Fireball written posts Nov 21-27 (political posts and The Talk Show skipped); Mashable (Google "My Channel" patent, AI Mode + Wallet, GPT-6.2 Sol, Claude Ship). Also The Verge, Engadget, Bloomberg, Business Insider, Reuters, BBC, TechCrunch, WIRED, TechRadar, CNBC, TechSpot, Vulture, Google, Meta, iPhone in Canada, Hinty (Meta Display review roundup), MacRumors, The Hardwire, SoraNews24.
+
+Window: Saturday Nov 21 through Saturday morning Nov 28, 2026 (Thanksgiving week). Gadgets, tech, AI and devices only.</description>
+      <itunes:summary>Jensen Huang is back at Nvidia a week after the board said he wasn't, and the stock added roughly $950 billion in a day. Sam and Nora stick to the tech side (one founder as the AI boom's single point of failure) and skip the politics. Then Black Friday during the memory crunch, with pricing analyst Dana calling in: why laptops, consoles and SSDs got thin discounts, spec "shrinkflation," and how to shop. Also: Hype vs Reality on Meta Ray-Ban Display one year later, the 1Password and Todoist breaches, a mailbag on whether the new $299 Apple TV 4K is worth it, and WHAT?! of the Week: Sanrio "Mugyuuus," a 420-gram Hello Kitty plushie you squeeze between your thighs at your desk (3,300 yen, about $21, on sale Nov 26).
+
+Callers Dana (consumer electronics pricing) and Travis (Apple TV shopper) share takes on what was reported. Dr. Helix Crane returns for the plushie.
+
+Quick hits: Apple's (PRODUCT)RED HomePod mini 2 and AirPods Max 2 (around Dec 1); Nothing Ear (note) AI-recording earbuds (Dec 8); iPhone 18e camera bump (Engadget CAD); OpenAI countersues Apple; Amoeba One keychain phone; Wyze Window Bird Cam; Tiger two-sided cooker; Pocket Obscura pinhole camera.
+
+Sources: The Vergecast (Nov 23 Mike Schur, description only; Nov 24 Hayden Field on Nvidia, tech points only via episode summary; Nov 25 episode skipped as politics; no Friday episode found for Thanksgiving week); Joanna Stern, The New Things (Nov 23 "Google Glass vs. new Google glasses" and Nov 25 gift guide, free portions); MKBHD "I'm Starting Over" (Nov 23) and "Welcome to MKBHQ!" (Nov 27), Waveform ep. 385 "Tech We're Thankful For" (Nov 27, chapter notes and transcript); Mark Gurman / Bloomberg (Mastodon posts, Power On via MacRumors re-reports, paywalled; Apple TV review); Daring Fireball written posts Nov 21-27 (political posts and The Talk Show skipped); Mashable (Google "My Channel" patent, AI Mode + Wallet, GPT-6.2 Sol, Claude Ship). Also The Verge, Engadget, Bloomberg, Business Insider, Reuters, BBC, TechCrunch, WIRED, TechRadar, CNBC, TechSpot, Vulture, Google, Meta, iPhone in Canada, Hinty (Meta Display review roundup), MacRumors, The Hardwire, SoraNews24.
+
+Window: Saturday Nov 21 through Saturday morning Nov 28, 2026 (Thanksgiving week). Gadgets, tech, AI and devices only.</itunes:summary>
+      <itunes:author>Augusto Restrepo</itunes:author>
+      <enclosure url="https://op3.dev/e,pg=53e45e23-0263-5ba4-9c34-6181be0601ee/augustorpo.github.io/aefm-share-986c19fc63c6f91c/episodes/techdigest-2026-11-28-0fad3238.mp3" length="32559096" type="audio/mpeg"/>
+      <guid isPermaLink="false">aefm-share-techdigest-2026-11-28-0fad3238</guid>
+      <pubDate>Sat, 28 Nov 2026 08:18:15 -0500</pubDate>
+      <itunes:duration>00:45:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-11-28-0fad3238/transcript.txt" type="text/plain" language="en"/>
+      <podcast:chapters url="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-11-28-0fad3238/chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Biggest IPO Ever, Red Screen Everywhere Else</title>
       <link>https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-11-21-d6b5ca2d/</link>

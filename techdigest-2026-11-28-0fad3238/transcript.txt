@@ -1,0 +1,393 @@
+Sam: Nora, on Monday morning Nvidia's stock went up thirty-one percent. In one day. Because a guy came back to work.
+Nora: A guy who, one week earlier, the board said was absolutely not coming back.
+Sam: Absolutely not! And then, absolutely yes.
+Nora: So that's where we start. Then Black Friday, in the year everything with memory in it got more expensive.
+Sam: Hype versus Reality on Meta's display glasses, one year later. A rough week for two apps a lot of people trust with their passwords and their to-do lists. And the mailbag, where someone wants to know if the new three-hundred-dollar Apple TV is worth it.
+Nora: And to close, a Hello Kitty plushie that you are supposed to squeeze between your thighs. For fitness.
+Sam: For fitness!
+Nora: I'm told it's for fitness.
+Sam: Welcome to the Signal and Noise Tech Digest. I'm Sam.
+Nora: I'm Nora. Our window is last Saturday through this morning. Thanksgiving week, so a few of our usual sources took time off, and we'll tell you who. Quick hits first.
+
+Sam: Okay. Bzzt. Apple isn't done launching things this year. Mark Gurman reported Monday that Apple is bringing back Product Red.
+Nora: Oh, I missed Product Red.
+Sam: Red HomePod mini 2, with a red mesh. And a special AirPods Max 2. Around December first, which is World AIDS Day.
+Nora: What does a red AirPods Max look like?
+Sam: This is the funny part. Per Gurman, it's silver, with white ear cushions, a white headband, and a red Digital Crown.
+Nora: So it's a white headphone with a red button.
+Sam: It's a white headphone with a red button. MacRumors says there's also a red Apple Watch Sport Band and a red wrist strap for AirPods Pro. And on Friday, a red HomePod mini seemed to show up in some stores already.
+Nora: For pricing context, AirPods Max 2 launched in March at five forty-nine, and HomePod mini 2 is one forty-nine. The color is reportedly the only change.
+Sam: Bzzt. Nothing finally told us what its AI device is. Last week we only had the date.
+Nora: December eighth.
+Sam: December eighth. And it's... earbuds.
+Nora: Earbuds.
+Sam: The Ear Note. The buds can record your phone calls, and the charging case has its own microphones and a Record button, so you set it on the table and it records, transcribes and summarizes your meeting.
+Nora: The case is the gadget.
+Sam: The case is the gadget. Engadget says it has a Walkman-ish look, with Record and Talk buttons on the aluminum case. Carl Pei called it a "first step toward a hardware context layer for AI."
+Nora: Price?
+Sam: No price, no specs yet. And here's my favorite bit. Carl Pei told Gurman he doesn't see, quote, "any iPhone moment for consumer AI anytime soon."
+Nora: That's refreshingly honest for a guy launching an AI device.
+Sam: And it's a crowded little category. The Verge points out Amazon's Bee and the Plaud Note Pro already do AI note-taking, and Apple's Watch Series 12 can have Siri listen to a conversation and make a recap. Engadget adds that Plaud announced its own AI earbuds back in August.
+Nora: So Nothing isn't first. It's betting on design.
+Sam: Which is very Nothing. Bzzt. iPhone 18e. Engadget saw CAD images suggesting the next cheap iPhone gets a real camera bump. Almost square, about twenty-eight by thirty-five millimeters.
+Nora: The 17e didn't have one, right? Just the lens poking out?
+Sam: Right. And John Gruber's line was, the lens-only look is one of the nicest things about the 16e and 17e, "but the bump comes for all iPhone models eventually."
+Nora: The bump always wins.
+Sam: Bzzt. Lawsuit update. On Friday, OpenAI countersued Apple. Apple sued first, back in July, saying former Apple employees took secrets to OpenAI. Now OpenAI says Apple got OpenAI's hardware plans through an engineer who worked there about six months and then went back to Apple, and that Apple leaned on shared suppliers to slow down OpenAI's device work.
+Nora: And Apple's response?
+Sam: Apple called it "a transparent attempt to distract from the substance" of its own case.
+Nora: And Gruber?
+Sam: Gruber said so much has happened this year that this lawsuit "feels like old news."
+Nora: That's fair. Okay, my turn, because I have the weird stuff.
+Sam: Give me the weird stuff.
+Nora: Amoeba One. A phone that goes on your keychain. It has a little carabiner. About seven centimeters across.
+Sam: A keychain phone.
+Nora: Tiny touchscreen, a camera that swivels to be front or back, four G, and a custom Android with no social media and no app store. It asked Kickstarter for twenty-five thousand dollars and raised almost six hundred thousand.
+Sam: Wow.
+
+Nora: Early backers paid ninety-nine dollars. Late pledges are a hundred and ten, up about eleven percent. TechRadar's caveat: the battery is only a thousand milliamp-hours, and some people think the interface renders look a little photoshopped.
+Sam: Classic Kickstarter caveat. Wait and see.
+Nora: Next. Wyze made a bird feeder camera that sticks to the inside of your window, while the feeder suction-cups to the outside. So the camera doesn't need weatherproofing or a battery. About seventy dollars.
+Sam: That's actually smart.
+Nora: It is smart. And then, if you want it to tell you which bird you're looking at, that's seven dollars a month.
+Sam: Ahh, the bird subscription.
+Nora: The bird subscription. And last one: Tiger, in Japan, has a cooking pot with a heater in the glass lid and another one underneath, so it browns your food on both sides without flipping. Tiger claims the top heater hits about four hundred degrees Celsius in two seconds.
+Sam: Two seconds! That's a toaster with ambition.
+Nora: Actually, one more, because it's so small. A Melbourne photographer and art teacher made a pinhole film camera about the size of a U.S. quarter. Called the Pocket Obscura. No lens, no viewfinder, you lift the shutter by hand, and it shoots on trimmed photo paper.
+Sam: How do you even aim that?
+Nora: Vibes, I think. It holds a Guinness record, and orders reopen in December at forty-five dollars.
+Sam: A camera you could lose in a couch cushion. Next to the Apple TV remote.
+Nora: Foreshadowing.
+Nora: Okay. Top story.
+
+Sam: So, recap for anyone who looked away for two weeks. Earlier this month Jensen Huang resigned as Nvidia's CEO after reports about his personal relationships, including one with a woman now at the center of a spy investigation.
+Nora: Which we covered. And last week, on the earnings call, the board chair, Harvey Jones, said the board "does not intend" to bring him back.
+Sam: Monday morning, the board voted unanimously to bring him back.
+
+Nora: As CEO, president, and board member. The interim CEO, Colette Kress, goes back to being CFO, and Jones stays chair.
+Sam: And how that reversal happened is a Washington story, and we don't do politics on this show. So we're going to stick to the company and the tech.
+Nora: Good. Because the company part is wild enough. The stock closed up about thirty-one and a half percent on Monday.
+Sam: Which added roughly nine hundred fifty billion dollars in value. The Wall Street Journal says it's the largest one-day market cap gain on record for any U.S. company.
+Nora: Nine hundred fifty billion dollars. For one person returning.
+Sam: That's the story, right? The stock is basically a referendum on one guy.
+Nora: And then you get the scene at headquarters. Business Insider reported employees packed the lobby chanting "Jensen! Jensen!" when he came in.
+Sam: And, important detail, he was not in the leather jacket.
+Nora: Navy cotton coat, per the source.
+Sam: A navy coat. Humble Jensen.
+Nora: And remember, while he was out, more than two hundred thousand people signed a letter asking the board to bring him back, per The Verge. Including Tim Sweeney from Epic and Garry Tan from Y Combinator.
+Sam: When has a CEO ever had a fan petition?
+Nora: That's kind of the point I'm getting to.
+Nora: He reportedly told the crowd, "This is my first day at work," and "I'm terribly sorry for putting all of you through all of this." And someone in the room says he added, "I'm gonna be a better CEO the second time around."
+Sam: Joanna Stern summed it up in her Monday newsletter: "What an insane trip this has been."
+Nora: Now, the thing I actually want to talk about is what the Vergecast did with it on Tuesday. David Pierce had Hayden Field on. A lot of that episode is the political side, which we're skipping. But there's a tech industry point in there that I think is the real takeaway.
+Sam: The single point of failure thing.
+Nora: Right. Per the episode summary, the board's problem is that Huang personally holds a lot of the relationships that make Nvidia work. The relationship with TSMC, the giant financing deals for AI data centers, the banks. And those relationships don't automatically transfer to whoever replaces him.
+Sam: Which is a very different thing from, like, Apple. Apple had a really boring, orderly CEO handoff.
+Nora: Apple's whole thing is the system. Nvidia's whole thing turns out to be the person.
+Sam: And the entire AI build-out runs through Nvidia's chips.
+Nora: So when people say the AI industry is fragile, this is a concrete version of it. Not the technology. The org chart.
+Sam: That's a good way to put it. Okay, and there's one more piece of reporting from Friday that Gruber flagged.
+Nora: The serial numbers.
+Sam: Bloomberg found filings in China showing that a Nvidia GB300 rack, one of its top Blackwell systems, was installed in a Shanghai data center linked to Alice Huang and a company called Megaspeed. The hardware was even used as collateral for a loan, roughly fourteen million dollars.
+Nora: And those chips have always needed a U.S. license to ship to China.
+Sam: Right. And the board says its own investigation is still going, with Huang cooperating.
+Nora: Gruber's take was pretty dry. Maybe the board "should have waited until its own independent investigation had finished before they made any hasty decisions."
+Sam: Which, to be fair, applies to both decisions.
+Nora: Both decisions! Firing and un-firing.
+Sam: So, bull case, from my chair: the most important chip company on Earth got its founder back, the employees are thrilled, and the market voted.
+Nora: And skeptic case: the market voted for a person, the investigation isn't done, and the stock just showed you how much rides on one guy's health, judgment and calendar.
+Sam: Both true. Moving on before Nora writes a governance textbook.
+Nora: I could. I won't.
+
+Sam: Okay, deep dive. Yesterday was Black Friday, and the honest headline is: it was weird.
+Nora: It was a Black Friday where a lot of the deals were just prices going back to where they were in January.
+Sam: The Verge's laptop roundup literally opens with "Buying a laptop right now is rough." They call it RAMageddon.
+Nora: Quick refresher for anyone who hasn't been following. The AI data center boom is soaking up memory chips. RAM and storage. So everything else that needs memory gets more expensive. Phones, laptops, consoles, SSDs.
+Sam: And the example that jumped out at me: the MacBook Neo, Apple's cheap laptop, has a hundred dollars off this week.
+Nora: Which sounds great.
+Sam: Which sounds great, except, per The Verge, that discount is just a return to its original price.
+Nora: So the deal is, you get to pay what it used to cost.
+Sam: The deal is the past.
+Nora: Okay, I wanted someone who actually watches this for a living, so we've got Dana on the line. Dana tracks consumer electronics pricing. Dana, hi.
+Dana: Hi Nora. Happy post-Thanksgiving. I've been staring at price-history charts since Wednesday, so this is my idea of fun.
+Nora: Okay, so first question. Is this actually a worse Black Friday, or does it just feel worse?
+Dana: It depends on what has memory in it. That's really the dividing line this year. WIRED talked to IDC's consumer device analyst before the sales started, and his point was that PCs, tablets, phones and consoles are where everyone's going to struggle. Stuff that doesn't need much memory, like robot vacuums or headphones, can still get properly discounted.
+Nora: And we saw that. The Verge had robot vacuums up to sixty percent off.
+Dana: Right. A robot vacuum doesn't need a lot of RAM. A laptop does. So the vacuum gets the big markdown and the laptop gets, you know, a polite nod.
+Nora: Consoles?
+Dana: Consoles are the rough one. TechRadar's deals editor said PlayStation 5 bundles have been rare and selling out fast, and that PS5 Pro deals are, his words, "completely nonexistent." And SSDs, the storage you'd add to a console or a PC, are still carrying the price hikes from this year.
+Nora: And Nintendo said earlier this month that Switch 2 sales dropped forty-one percent from a year ago in its latest quarter, after it raised prices.
+Dana: Yeah. And that's the pattern. Companies raised prices during the year, so a Black Friday discount can just be them giving some of that back.
+Nora: What about the laptops that do look cheap? The Verge has a Dell XPS 13 at five hundred fifty, down from seven fifty.
+Dana: That's about twenty-seven percent off, which is a real discount. But read the spec line. It starts with eight gigabytes of RAM. And The Verge notes the new Surface Laptop 13 actually has lower starting specs than last year's model. Eight gigs.
+Nora: So the price went up, or the memory went down.
+Dana: Exactly. Sometimes both. Call it spec shrinkflation. You have to compare the configuration, not just the price tag.
+Nora: Okay, so practical advice. Somebody listening has a gadget in their cart right now. What do they do?
+Dana: Three things. One, check the price history. The consumer advocate Edgar Dworsky told WIRED that just because a sale claims big savings doesn't mean it's a good deal or the best price. There are price-history sites for Amazon, and Chrome has price tracking built in. Two, buy for how long you'll keep it. The IDC analyst, Jitesh Ubrani, said prices will probably stay elevated into twenty twenty-seven, maybe twenty twenty-eight, so his advice is buy the most performance you can afford and keep it for a while.
+Nora: So don't buy the eight-gig laptop to save a hundred bucks if you're keeping it five years.
+Dana: Right. Paying a little more for memory now is probably cheaper than replacing the whole thing early. And three, and this is the boring one, if what you have works, keep it. The Verge's roundup says that too. If your computer is working well for you, good. Happy for you.
+Nora: I love that the deals writer is telling people not to buy.
+Dana: The best deals writers always do.
+Nora: Last one. Is anyone being totally honest about why prices are up?
+Dana: Some of the small hardware makers are. Last week Flipper Devices, the company behind the Flipper hacking gadgets, said its Kickstarter price for the new Flipper One leaves it with no profit margin, and it pointed straight at the memory shortage. Amazon, meanwhile, raised prices on its newest Kindles, tablets and Echo speakers before the sale, per WIRED. So the Amazon deals on its own devices look less impressive than other years.
+Nora: Dana, this was super useful. Thank you.
+Dana: Anytime. Go check a price chart before you hit buy.
+Sam: I love Dana. "Go check a price chart" is the whole episode.
+Nora: It is. And I think the bigger picture is interesting. For years Black Friday was where gadgets got cheaper. This year the AI boom is quietly making regular gadgets more expensive.
+Sam: And the bull in me says, that's temporary. Memory makers will build more factories, and prices come back down.
+Nora: The skeptic says, IDC is talking about twenty twenty-eight. That's a lot of holiday seasons.
+Sam: Fair. So verdict?
+Nora: Verdict: if it doesn't have much memory in it, Black Friday was fine. If it does, check the history, check the spec sheet, and buy something you'll keep.
+Sam: Agreed. Bull and skeptic, same answer for once.
+Nora: Mark the calendar.
+Sam: Okay, so if someone still wants to shop this weekend, through Cyber Monday, what actually looks good?
+Nora: Following Dana's rule, the low-memory stuff. Games and accessories. TechRadar says that's where the PlayStation deals are this year, like twenty dollars off DualSense controllers at PlayStation Direct.
+Sam: And on the Apple side, The Verge has headlines on the new iPad mini getting its first real discount, and the M5 MacBook Air getting its biggest discount since Apple raised the price.
+Nora: Since Apple raised the price. That phrase is doing a lot of work this year.
+Sam: It's the phrase of the year. Robot vacuums, headphones, smart home gear, those look like actual sales.
+Nora: And if you're buying a laptop, don't just look at the percentage. Look at the RAM.
+Sam: Look at the RAM. Got it.
+
+Sam: Quick reset. Still to come, Meta's display glasses a year later, two security breaches you should know about, the week from our regular sources, and the mailbag on the new Apple TV.
+Nora: And the thigh plushie.
+Sam: And the thigh plushie. We will get there. Hype versus Reality.
+
+Nora: Okay, this week's pick. Meta Ray-Ban Display. The glasses with a little full-color screen in the right lens, plus the Neural Band, the wristband that reads tiny finger movements.
+Sam: They went on sale September thirtieth, twenty twenty-five. Seven ninety-nine, with the band.
+Nora: And the hype was big. This was supposed to be the moment smart glasses got a screen. Meta's own line, in its post at Connect this year, is that it launched them "with the goal of making the best display glasses, and to keep making them better over time."
+Sam: So let's grade that. Did they make them better over time?
+Nora: On software, honestly, yes. Going by Meta's release notes, as rounded up by a buyer's guide that checked them earlier this month, there's been an update every month or two. A teleprompter, handwriting replies where you write letters with your finger, live captions on calls, and walking directions across the whole U.S.
+Sam: At launch the walking directions were only in a few dozen cities.
+Nora: Right, UploadVR counted twenty-eight. Now it's the whole country. And at Connect in September, Meta added online ordering, so you don't have to do an in-store demo anymore, plus five new countries. The U.K., Canada, Germany, France and Italy.
+Sam: That's real progress.
+Nora: That part is real. Now the reality column. The hardware hasn't changed. There was no second-generation model at Connect. They're still sixty-nine grams, which is heavy for glasses. The screen is in one eye only. Battery is about six hours of mixed use, and The Verge drained it in three and a half to four hours of heavy use.
+Sam: That's the "dead by mid-afternoon" problem.
+Nora: To be fair, the part reviewers loved is still the best part. The Neural Band. Engadget said it almost never missed a gesture, and UploadVR measured accuracy close to a hundred percent. The display is bright and other people can't see it. And seeing your shot before you take a photo turns out to be really nice.
+Sam: The wristband is the sleeper hit.
+Nora: The wristband might be the actual invention here.
+Nora: And prescriptions only go from minus four to plus four. So a lot of people who actually wear glasses all day can't get them.
+Sam: Which is kind of the target audience.
+Nora: It's exactly the target audience. And apps. Third-party apps still only run in developer mode. Mirrored phone notifications, the Explore app store thing, and the hologram video calls were announced and are still listed as coming soon.
+Sam: What did the reviews say back at launch?
+Nora: The Verge's Victoria Song gave it a five out of ten, but she also called it the best smart glasses on the market. Engadget gave it seventy-six. Tom's Guide gave it three out of five and said the cheaper Ray-Ban Meta glasses made more sense.
+Sam: And people who bought it?
+Nora: On Best Buy, it's sitting at about four point one stars from around five hundred seventy reviews. Best Buy still requires a demo before you buy. And one data point on demand: in January, Meta paused its international rollout, saying U.S. demand was too high.
+Sam: So people want them.
+Nora: Some people want them. We don't have unit sales, so I won't pretend we do. And a review out of Canada this week, from iPhone in Canada, landed on the same place. Impressive, exciting, but, quote, "still a first-generation product."
+Sam: And the competition is coming. Google and Samsung's glasses arrive December tenth.
+Nora: Which, from what Google describes, don't have a display. Directions come in your ear. Warby Parker frames start at three ninety-five. The Meta Display is seven ninety-nine, and Meta's own screenless Ray-Bans are four forty-nine. So the display costs you about three hundred fifty dollars more. That's roughly seventy-eight percent.
+Sam: Okay, verdict.
+Nora: Hype versus reality: the software promise, kept. The hardware promise, still waiting for version two. If you live in WhatsApp and Instagram and your prescription fits, it's the best display glasses you can buy. For most people, the reviewers kept saying the same thing. Not yet.
+
+Sam: Not yet. But the "not yet" is shorter than it was a year ago.
+Nora: I'll give you that.
+
+Sam: Okay, this one's a little serious, so no sound effects. Two apps a lot of people rely on disclosed breaches this week.
+Nora: 1Password first. According to The Verge, 1Password started investigating on November nineteenth, after an attacker got into an employee's corporate GitHub account.
+Sam: GitHub, where the code lives.
+Nora: Right. The attacker accessed source code and pushed malicious code to backend services to download customer data. What leaked: names and email addresses, plus some account identifiers and public keys, and tokens from some invitation or account recovery emails.
+Sam: But not the passwords.
+Nora: Not the vaults. Not your passwords. 1Password says it never has your account password or your Secret Key. And it says the leaked tokens alone can't get someone into an account. They'd also need single sign-on or a code sent to your email, and 1Password has now made those codes longer, ten characters instead of six digits.
+Sam: Gruber, who uses it, said they "dealt with this perfectly." And his point was, this is exactly why end-to-end encryption matters. The company can get hacked and your vault is still locked.
+Nora: The real risk is phishing. If you get an email about a 1Password invite or account recovery you didn't ask for, don't click it.
+Sam: And Todoist.
+Nora: Todoist is worse. TechCrunch reported the attacker used stolen credentials to get into Todoist's code system between November twenty-second and twenty-third, then reached its cloud infrastructure through an employee's work account.
+Sam: How many people?
+Nora: About six percent of customers. Email addresses, account creation dates, and password hashes for early users whose passwords were stored with an older method. And then for a very small group, about a thousandth of a percent, the attacker searched through tasks and comments looking for other credentials. API keys, access tokens.
+Sam: Oh, that's nasty. People do paste passwords into their to-do lists.
+Nora: They do. Todoist also says API tokens and Slack tokens were pulled, and it disabled its Outlook add-on. The CEO apologized publicly.
+Sam: So, practical version.
+Nora: If you use Todoist, reset your password, and anywhere you reused it. Reconnect your integrations. And if you ever stored a recovery phrase or a key in a task comment, rotate it.
+Sam: And maybe, stop storing secrets in your to-do app.
+Nora: That's what the password manager is for. Which, this week, turned out to be the one that held up.
+
+Sam: Okay, we're about halfway. Time for the week from our regular sources, then the mailbag, then the closer. Vergecast first.
+Nora: Short week for them. Monday, David Pierce talked to Mike Schur, the Parks and Recreation and Good Place guy, about his new show, Dig. We only read the episode description, but the pitch was, why first episodes matter more than ever, and what kinds of shows get made in twenty twenty-six.
+Sam: Which is very relevant to us. First five minutes.
+Nora: Hi, everyone still listening. Tuesday was the Jensen episode with Hayden Field, which we already covered. We kept the tech part and skipped the politics.
+Sam: And Wednesday?
+Nora: Wednesday was Molly White on how much the AI and crypto industries spent on the midterm elections. That's a politics episode, so we're skipping it entirely.
+Sam: And Friday?
+Nora: We couldn't find a Friday episode. Thanksgiving. No Nilay and David news show this week.
+Sam: Totally fair. One fun crossover, though. Gruber posted that Nilay sent him a video of someone restoring a nineteen eighty-two Star Wars poster from Japan, with the comment, "Some of the most Gruber shit I've ever seen."
+Nora: That's a friendship.
+Sam: Gruber said, "It's good to have friends who get you."
+
+Nora: Joanna had two newsletters this week, and she's off Friday. Monday's was a new video, Google Glass versus the new Google glasses.
+Sam: Oh, that's a great matchup.
+Nora: The free part of the essay is a quick history. In twenty thirteen, Glass was a fifteen-hundred-dollar face computer, and her line is that it "turned out to be just a great form of birth control."
+Sam: Ha!
+Nora: Bars banned them, strangers confronted people wearing them, and the internet invented the word Glasshole.
+Sam: Glasshole. A great word, honestly.
+Nora: Thirteen years later, it's a team effort. Google does the software and AI, Samsung makes the hardware inside, and actual eyewear companies like Warby Parker and Gentle Monster design the frames. And the price is way down. Three ninety-five to start, versus fifteen hundred for Glass. That's about seventy-four percent less.
+Sam: And what's her take?
+Nora: The full essay is for paid subscribers, so we only have the setup. But her question is the right one. The technology changed dramatically, but has society's tolerance for cameras on our faces changed enough to matter?
+Sam: That's the question for all of this stuff. The glasses, the Nothing earbuds, all of it.
+Nora: And Google clearly knows it's the question. In its launch post, Google says the glasses have an indicator light when you record, and they're designed to stop recording if that light is covered. And when Gemini looks through the camera, the glasses are supposed to blur out bystanders' faces before Gemini processes the image.
+Sam: That's a real answer to the Glasshole problem. At least on paper.
+Nora: On paper. We'll see what reviewers find after December tenth.
+Nora: And there's a fun fact at the bottom. In twenty thirteen, someone hacked Google Glass to show a live Grand Theft Auto map in front of his eye. But he had to use GTA Three from two thousand one to make it work.
+Sam: That's beautiful.
+Nora: Then Wednesday, her holiday gift guide. Twenty-five picks, things she's actually used. Noise-canceling wired earbuds, a tiny thirty-five-dollar retro digital camera, a hamburger phone for kids, a customizable LED pixel screen, a printer, and some very expensive Apple gear.
+Sam: A hamburger phone for kids. I'm in.
+Nora: She made it as an old-fashioned flip-through PDF catalog, plus an interactive version in Adobe Acrobat, where an AI assistant answers questions about her picks. Adobe sponsored the guide, and she says Adobe had no influence over what's in it. No affiliate links.
+Sam: And her line about it: "Like Oprah, but with no free car or iPhone Duo."
+Nora: That's the line.
+
+Sam: Marques had a big week, and none of it was a review.
+Nora: Moving week.
+Sam: Moving week! On Monday he posted "I'm Starting Over," the last video ever from his old studio. A full tour of the old space. The bullpen, the set rooms, the robot camera room, the Waveform podcast room. And the news is they're moving into a studio they actually own.
+Nora: And then Friday, the new one.
+Sam: "Welcome to MKBHQ." Thirty-minute tour. He says they're about ninety-three percent moved in. And the nerd numbers are great. Five hundred terabytes of fast flash storage, almost a petabyte of cold storage, and ten-gigabit internet.
+Nora: What did they have before?
+Sam: He said the old space was around seventy-seven megabytes per second down. So, uh, a big jump.
+Nora: That's a little more than a jump.
+Sam: Seven electric car chargers, a gym, a robot room with a huge seamless backdrop, and the Waveform studio, which he said is about seventy-five percent done. He's also hiring for a gear-testing room.
+Nora: And the podcast?
+Sam: Waveform did what we're kind of doing. They recorded early, about two weeks ago, because of the move and Thanksgiving. The episode is "Tech We're Thankful For," and the rule was, nobody's allowed to say anything negative.
+Nora: How'd that go?
+Sam: From the transcript, the first reaction was, "Yo, that rule sucks." So they bleep the negative stuff.
+Nora: Perfect.
+Sam: Picks, going by the chapter notes. David Imel brought the Kodak Slide Tag, which is a keychain tracker shaped like an old thirty-five millimeter slide, with a little color e-ink screen that rotates your photos. It works with both Apple's Find My and Google's Find Hub.
+Nora: That's cute.
+Sam: It's very cute. It went on sale last Sunday, thirty-five dollars, and it comes in blind boxes, so you don't know which color you get.
+Nora: Of course it does.
+Sam: Andrew picked a keyboard, the Rainy seventy-five V2. Ellis picked a little Wi-Fi infrared blaster, so your phone can control anything with an old IR remote. And Marques talked about using an eSIM on a trip to Japan when his normal service struggled in crowded areas.
+Nora: And the game?
+Sam: The game is called "say one nice thing." They draw a company or a product and have to say something positive. The list included the Cybercab, Google's AI Overviews, the Friend AI pendant, Humane, and Windows.
+Nora: Saying one nice thing about Humane is a real challenge.
+Sam: It's the hardest level.
+
+Nora: Gurman. His Sunday Power On is paywalled, so we're going off his posts and the MacRumors write-up.
+Sam: Two big things. First, his big-picture argument. Apple was built to win the hardware era. Road maps set years out, tightly coordinated launches, decisions made at the top. And he says that's now a liability, because AI rivals ship every week.
+Nora: His phrase is that Apple is "at serious risk of losing the agent war."
+Sam: And he doesn't expect Apple's computer-use agent, the one that can control your Mac and move between apps, to launch until at least the end of next year. By then, he says, rival agents could be as hard to leave as switching from iPhone to Android.
+Nora: That's a sharp point. Once an agent knows your whole life, you don't switch.
+Sam: Second, the road map. In February and March, Gurman expects a low-end iPad, the iPhone 18e, a new MacBook Neo, the regular iPhone 18 and a refreshed MacBook Air. And then a bit later in the first half: an OLED iPad Air, a new iPad Pro, and the iPhone Air 2.
+Nora: So the cheap MacBook Neo deal from the deep dive?
+Sam: Yeah. If you can wait till spring, a new one is coming. Also, Gurman did a hands-on with the iPhone Duo's new face unlock. Works well in good light. Fails in a dark room. And it can't authorize Apple Pay, passwords or banking apps. He calls it a stopgap until real Face ID.
+Nora: Which matches what The Verge and Mashable found last week.
+Sam: And he reviewed the new Apple TV, but we're saving that for the mailbag.
+Nora: And his Power On podcast did a mailbag episode on Wednesday. We only saw the topic list: the iPhone Air 2, macOS on the iPad, AI camera AirPods, smart glasses, a foldable iPad, and Apple's future under John Ternus.
+Sam: macOS on the iPad. The eternal question.
+Nora: Every year. We didn't hear his answer, so we won't guess.
+Nora: Okay, Gruber. Lots of politics on Daring Fireball this week, which we're skipping, but there's some really good written stuff.
+Sam: The Notes one.
+Nora: The Notes one. A post called "Obvious Affordances Are Due for a Comeback." It starts with a tiny thing. In Apple Notes, if you click the date at the top of a note, it toggles between the created date and the edited date.
+Sam: I did not know that.
+Nora: Nobody knows that! That's his point. It doesn't look clickable. And then he spots a design flaw. The first time you see it, the date has no label. Click, and you get "Created." Click again, "Edited." But you can never get back to the original unlabeled version without closing the note.
+Sam: So the toggle doesn't toggle back.
+Nora: And he calls it "a foul, not a bug." Meaning someone chose it. His bigger line is, "When clickable UI elements do not look clickable, they've been made too simple."
+Sam: That's going on a poster.
+Nora: He also wrote up a week with the new macOS 27.3 beta privacy controls. You know, the ones Apple added after an AI agent app surprised people with how much it could read once it had Full Disk Access.
+Sam: And his verdict?
+Nora: "This overhaul of these settings and permissions is a win." He likes that you can now grant an app a list of folders instead of your entire disk. And yes, the dialogs are scarier, and he says they should be.
+Sam: Any complaint?
+Nora: One. There's now an indicator whenever an app is controlling another app, and you can't turn it off without a hidden command. On the new MacBook Pros it shows up in the Dynamic Island. He had eight of them running at once.
+Sam: Eight!
+Nora: All utilities he runs all day. His point is, if the warning is always on, you'll miss the one time it matters.
+Sam: Alarm fatigue.
+Nora: Exactly. And one more. Apple published usage limits for Apple Intelligence features that use its bigger server models. Free for everyone with a supported device, but there's a daily limit per device, and the paid iCloud Plus tiers raise it, starting with version 27.3.
+Sam: So AI is free, until it isn't.
+Nora: Free, with a meter.
+
+Sam: Mashable. My favorite this week: Google filed a patent application for something called "My Channel." An AI TV channel where you're the star.
+Nora: Oh no.
+Sam: It would use your watch history to generate shows for you. And in one version, use your face and your voice to cast you as the lead. One drawing is a menu called "John's Channel," with a crime comedy, a rom-com, a sci-fi adventure.
+Nora: And let me guess, ads.
+Sam: There's a part literally called an "advertising stitcher," which inserts ads into your personal show.
+Nora: Even a show with an audience of one gets commercials.
+Sam: That's basically Mashable's line. Important caveat, though. It's a patent application, filed in twenty twenty-five, an examiner reportedly rejected it, and Google hasn't announced any product.
+Nora: Good. Anything else?
+Sam: Quick ones. Google's AI Mode in Search can now look at your Google Wallet, read-only, to answer questions about your spending, with Drive and Gemini coming next. OpenAI moved its newer GPT-6.2 Sol model into the default ChatGPT chat for paying users. And Anthropic launched Claude Ship, a set of agents that review pull requests on GitHub and fix failing checks.
+Nora: Agents everywhere. Which brings us right back to Gurman's point.
+Sam: It really does.
+
+Nora: Okay. Two more things before we let you go. The mailbag on the new Apple TV, and then Dr. Crane is back for the WHAT of the Week.
+Sam: He's been texting me all week.
+Nora: That's concerning. Mailbag.
+
+Sam: Okay, we've got Travis on the line. Travis, what's your question?
+Travis: Hey Sam. So I've got an Apple TV 4K from twenty twenty-one, the second gen. Works fine. But my kids lose the remote basically every night, and the new one has Find My built into the remote. And I've got a couple of HomePod minis. So, is the new Apple TV worth three hundred bucks?
+Sam: Great question, because a lot of reviews just landed. Let's start with the price. It's two ninety-nine, and there's only one model now, with a hundred twenty-eight gigs.
+Travis: What was the old one?
+Sam: The previous model with the same storage was one forty-nine. So it's about double, up roughly a hundred percent. And the cheaper sixty-four gig version is gone.
+Travis: Oof.
+Sam: Yeah. Gurman's review headline basically said, excellent, but too expensive, and he blamed the memory shortage.
+Travis: Okay, so what do I get for the extra money?
+Sam: The Verge's review is the best breakdown. A faster A19 chip, the same one from the iPhone 17. Find My on the remote, so it shows up on your phone and can play a sound. Microphones built into the box, so you can just say "Hey Siri" from the couch. Dolby Vision and HDR10 Plus. And the big new trick: surround sound with up to four HomePods.
+Travis: Wait, that's the thing I want. I have the minis.
+Sam: So here's the catch. It works with four, and the front two and back two each have to match. The Verge tried two big HomePods up front and two minis in back and loved it. It said spatial placement was excellent, the bass was surprisingly strong, though Atmos height effects weren't very convincing.
+Travis: Okay, that sounds good.
+Sam: But Vulture's reviewer tried four HomePod minis and had a much worse time. The interface slowed to a crawl once the speakers were connected. Plex played no audio at all in surround. And the picture sometimes cut out to the TV's input screen for a second.
+Travis: Huh. So it depends on the setup.
+Sam: Right, and it's a new box, so software updates could fix some of that. Now, Siri. The new Siri AI can be great. The Verge asked it to find a show a friend had texted about, and it found it.
+Travis: Nice.
+Sam: Sometimes. During the F1 Brazilian Grand Prix, which streams on Apple TV, the reviewer said "Play the F1 Brazilian Grand Prix," and it played a song called "Hymn of the Racers" by a band called F1.
+
+Travis: Oh no.
+Sam: And here's the part that matters for you. The Siri AI update is also coming to your second-gen box with tvOS 27.2. So you get the new Siri anyway.
+Travis: Oh, I didn't know that.
+Sam: And the remote problem. Vulture pointed out that the older remotes, including yours, can already be found with the Nearby feature on your iPhone. It's a little hidden, but it's there. And plenty of people just put an AirTag in a remote holder.
+Travis: So, honest answer?
+Sam: Honest answer. Gurman said there's no reason to upgrade if you already have an Apple TV 4K. The Verge said it's still the best streamer, just not twice as good. And Vulture's headline was, "You Don't Need the New Apple TV Device." For your case, keep the second gen, try Nearby or an AirTag for the remote, and wait to see if updates fix the HomePod surround.
+Travis: And if I was starting from zero?
+Sam: If you had no streamer and you're all-in on Apple, it's the best box you can buy. If you're not, The Verge says the Google, Amazon and Roku sticks are a fraction of the price.
+Travis: Love it. You just saved me three hundred dollars.
+Sam: Spend it on the Kodak keychain thing instead.
+Travis: Ha. Thanks Sam.
+
+Nora: Okay, three takeaways.
+Sam: One. The real Black Friday story was memory. If a gadget has a lot of RAM or storage in it, discounts were thin, so check price history and buy for the long haul.
+Nora: Two. Nvidia showed us the single point of failure in the AI boom isn't a chip. It's one person, and a board that changed its mind in a week.
+Sam: Three. Gadgets keep getting ears and eyes. Earbuds that record your meetings, glasses with cameras. And this week's breaches are a reminder that the data has to live somewhere.
+Nora: Dates to watch. December first, Apple's red products. December eighth, the Nothing Ear Note. December tenth, Google and Samsung's glasses go on sale. And February and March, a wave of cheaper Apple gear, if Gurman is right.
+Sam: And now, the part everyone skipped to.
+Nora: Stop it.
+
+Sam: It's time for, WHAT of the Week.
+
+Nora: Sam is getting coffee, so I've got our resident inventor on the line. Dr. Helix Crane. Doctor, welcome back.
+Helix: Nora! Delighted! I have been squeezing a cushion between my knees all morning in preparation.
+Nora: So you've read the brief.
+Helix: I have devoured the brief. Tell me everything, as if I don't already know. I do already know. Tell me anyway.
+Nora: Okay. A Japanese company called Dreams makes a line of weighted plushies called Mugyuuus. Mugyu is the Japanese sound for squeezing something.
+Helix: Magnificent onomatopoeia. Ten out of ten.
+Nora: And this week they added Sanrio characters. Hello Kitty, Kuromi, My Melody, Cinnamoroll, Pompompurin, and Pochacco.
+Helix: The whole gang! And what, precisely, does one do with Kitty?
+Nora: You sit at your desk, and you hold her between your thighs.
+Helix: Between the thighs!
+Nora: Each one weighs four hundred twenty grams, a little under a pound. Not so heavy you have to crush it, but heavy enough that if you relax, it slides onto the floor.
+Helix: Ah, a negative feedback loop. You stop trying, Kitty falls. This is behavioral engineering, Nora. I'm moved.
+Nora: The company says it strengthens your inner thigh muscles and your pelvic floor, helps your posture, and stops you from crossing your legs or leaning sideways.
+Helix: All claims from the manufacturer, I note, with the scientific caution of a man whose last invention exploded.
+Nora: All claims from the manufacturer. Nobody's published a study.
+Helix: Then I shall run one. A double-blind trial. Half the subjects get Kitty. Half get Kuromi.
+Nora: That's not what double-blind means.
+Helix: Everyone is blindfolded, Nora. That's the double part.
+Nora: Okay. Price is three thousand three hundred yen, around twenty-one dollars. They went on sale Wednesday, the twenty-sixth.
+Helix: Twenty-one dollars for a personal trainer who is also a cat. A bargain! Now. My improvements.
+Nora: Here we go.
+Helix: First, the Mugyuuu Pro. A load cell in the belly, Bluetooth, an app. Every squeeze is logged. Kitty tracks your streak.
+Nora: And then there's a subscription.
+Helix: Seven dollars a month to know how hard you squeezed! I learned that from the bird feeder people.
+Nora: Of course you did.
+Helix: Second, haptics. If you start crossing your legs, Kitty gently vibrates and whispers, "Posture, please."
+Nora: That is the most unsettling sentence you've ever said on this show.
+Helix: Third, and this is the big one, the enterprise edition. Every desk in the office. A leaderboard on the big screen. Accounting versus marketing. Thigh supremacy.
+Nora: Doctor, HR is going to have so many questions.
+Helix: HR will have a Pochacco. Everyone gets a Pochacco.
+Nora: Okay. Honest question. Is this crazy, or is it kind of genius?
+Helix: Nora, it's both, which is the only kind of genius I respect. People already sit at desks for nine hours. Someone found a way to turn the most boring part of your day into a squeeze, and put a cat on it. I bow.
+Nora: I'm going to say, it's a twenty-one-dollar plushie, and if it gets someone to stop crossing their legs, fine. Just know the health claims are the company's.
+Helix: Noted, with tremendous respect for your skepticism. Now if you'll excuse me, my Kuromi has slipped under the desk.
+
+Nora: Thank you, Doctor.
+Helix: Squeeze responsibly!
+
+Sam: I'm back. Did I miss anything?
+Nora: You missed thigh supremacy.
+Sam: I'm not going to ask. That's the show. Thanks for spending part of your holiday weekend with us.
+Nora: If you're still shopping, check a price chart first. Dana said so.
+Sam: Dana said so. I'm Sam.
+Nora: I'm Nora. See you next week.

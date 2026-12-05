@@ -6,7 +6,7 @@
     <atom:link href="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Signal &amp; Noise is a podcast curated by Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 08:19:36 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:17:32 -0500</lastBuildDate>
     <itunes:author>Augusto Restrepo</itunes:author>
     <itunes:summary>Signal &amp; Noise is a podcast curated by Augusto Restrepo. Each episode takes a topic he's been following — articles, posts, research and conversations he curates from across the web — and double-clicks on it. Max, the optimist, makes the bull case; Lena, the skeptic, pokes holes in it. Together they separate the signal from the noise, so the big ideas are easier to understand and judge. Casual, curious, and grounded in facts.</itunes:summary>
     <itunes:subtitle>Deep dives curated by Augusto Restrepo.</itunes:subtitle>
@@ -19,6 +19,41 @@
       <itunes:category text="Investing"/>
     </itunes:category>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>AI Found a Crack in Encryption, Meta's $299 Muse Charm, and Headphones That Read Your Lips</title>
+      <link>https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-12-05-11b4897e/</link>
+      <description>The NSA, plus Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, told everyone to move to post-quantum encryption now, after AI labs privately disclosed discoveries affecting some cryptography in use. Officials say there's no "immediate and widespread threat," and nobody will say exactly what broke. Sam and Nora walk through the week's back-and-forth, and security engineer Marcus calls in to explain what it means (short version: keep your devices updated). Then Meta's $299 Muse Charm, an AI agent you carry like a keychain, plus the first agent-shopping Black Friday; Snap's $2,195 Specs AR glasses finally ship; Hype vs Reality on the iPhone Air a year later; a Listener Mailbag on whether to buy the Switch 2 Mario Kart bundle before it ends Dec 5; and WHAT?! of the Week: Tacit's $499 silent-speech headphones that read your lips, trained by hourly workers silently mouthing "Dracula" in phone booths.
+
+Callers Marcus (security engineer) and Jess (Switch 2 shopper) share takes on what was reported. Dr. Helix Crane returns for the WHAT?! of the Week.
+
+Quick hits: iPhone Duo repair-parts shortage (Gurman); tabletop HomeView backordered into February; iOS 27.3 beta 3 (Siri AI on HomePod mini 2, Duo face unlock, old Siri nudges); Android 17 December update with Auracast broadcasting; Sony refurbished PS5 preorders ($499/$549, Dec 18); Amazon pulls unapproved AI toys; David Pierce on the new Kindles.
+
+Sources: The Vergecast (Nov 30 best and worst of 2026; Dec 1 newsletters, description only; Dec 2 hotline, description only; Dec 3 with Hayden Field, via episode summary; Dec 4 Nilay Patel and David Pierce: tech segments only, the Washington hearing half skipped as politics); Joanna Stern, The New Things (Dec 2 AI agent shopping showdown; Dec 4 "I folded. I bought the iPhone Duo."); MKBHD (no new long-form video in the window, only a Dec 1 YouTube Recap Short) and Waveform ep. 386 "Musings about the Muse Charm" (Dec 4, transcript without speaker labels); Mark Gurman / Bloomberg (Muse Charm review, iPhone Duo parts report, Power On podcast with Andrew Bosworth and Alan Dye; the Nov 29 Power On column was political and skipped); Daring Fireball written posts Nov 29 to Dec 4 (Ladybird alpha, Claude Mac apps via MacStories, HomePod surround, post-quantum statement; political posts and The Talk Show skipped); Mashable (AI toys, iOS 27.3 beta 3, Android 17 December update, encryption warning). Also the NSA, Anthropic, Filippo Valsorda, Financial Times via The Decoder, Reuters, AP, Meta, MacRumors, TechRadar, Digg/Bloomberg, Engadget, 9to5Mac, CNN, CIRP, The Verge, Nintendo, CNBC, TechCrunch, The Gadgeteer, New Atlas, PR Newswire, The New York Times, The Hardwire.
+
+Caveats: Which algorithms are affected has not been officially disclosed; the elliptic-curve reading is Filippo Valsorda's interpretation. Meta didn't give Muse Charm sales numbers. The Taiwan iPhone Air sales figure comes from a single report. iPhone Air 2 details are reports and leaks. Tacit's headphones haven't been independently reviewed.
+
+Window: Saturday Nov 28 through Saturday morning Dec 5, 2026. Gadgets, tech, AI and devices only.</description>
+      <itunes:summary>The NSA, plus Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, told everyone to move to post-quantum encryption now, after AI labs privately disclosed discoveries affecting some cryptography in use. Officials say there's no "immediate and widespread threat," and nobody will say exactly what broke. Sam and Nora walk through the week's back-and-forth, and security engineer Marcus calls in to explain what it means (short version: keep your devices updated). Then Meta's $299 Muse Charm, an AI agent you carry like a keychain, plus the first agent-shopping Black Friday; Snap's $2,195 Specs AR glasses finally ship; Hype vs Reality on the iPhone Air a year later; a Listener Mailbag on whether to buy the Switch 2 Mario Kart bundle before it ends Dec 5; and WHAT?! of the Week: Tacit's $499 silent-speech headphones that read your lips, trained by hourly workers silently mouthing "Dracula" in phone booths.
+
+Callers Marcus (security engineer) and Jess (Switch 2 shopper) share takes on what was reported. Dr. Helix Crane returns for the WHAT?! of the Week.
+
+Quick hits: iPhone Duo repair-parts shortage (Gurman); tabletop HomeView backordered into February; iOS 27.3 beta 3 (Siri AI on HomePod mini 2, Duo face unlock, old Siri nudges); Android 17 December update with Auracast broadcasting; Sony refurbished PS5 preorders ($499/$549, Dec 18); Amazon pulls unapproved AI toys; David Pierce on the new Kindles.
+
+Sources: The Vergecast (Nov 30 best and worst of 2026; Dec 1 newsletters, description only; Dec 2 hotline, description only; Dec 3 with Hayden Field, via episode summary; Dec 4 Nilay Patel and David Pierce: tech segments only, the Washington hearing half skipped as politics); Joanna Stern, The New Things (Dec 2 AI agent shopping showdown; Dec 4 "I folded. I bought the iPhone Duo."); MKBHD (no new long-form video in the window, only a Dec 1 YouTube Recap Short) and Waveform ep. 386 "Musings about the Muse Charm" (Dec 4, transcript without speaker labels); Mark Gurman / Bloomberg (Muse Charm review, iPhone Duo parts report, Power On podcast with Andrew Bosworth and Alan Dye; the Nov 29 Power On column was political and skipped); Daring Fireball written posts Nov 29 to Dec 4 (Ladybird alpha, Claude Mac apps via MacStories, HomePod surround, post-quantum statement; political posts and The Talk Show skipped); Mashable (AI toys, iOS 27.3 beta 3, Android 17 December update, encryption warning). Also the NSA, Anthropic, Filippo Valsorda, Financial Times via The Decoder, Reuters, AP, Meta, MacRumors, TechRadar, Digg/Bloomberg, Engadget, 9to5Mac, CNN, CIRP, The Verge, Nintendo, CNBC, TechCrunch, The Gadgeteer, New Atlas, PR Newswire, The New York Times, The Hardwire.
+
+Caveats: Which algorithms are affected has not been officially disclosed; the elliptic-curve reading is Filippo Valsorda's interpretation. Meta didn't give Muse Charm sales numbers. The Taiwan iPhone Air sales figure comes from a single report. iPhone Air 2 details are reports and leaks. Tacit's headphones haven't been independently reviewed.
+
+Window: Saturday Nov 28 through Saturday morning Dec 5, 2026. Gadgets, tech, AI and devices only.</itunes:summary>
+      <itunes:author>Augusto Restrepo</itunes:author>
+      <enclosure url="https://op3.dev/e,pg=53e45e23-0263-5ba4-9c34-6181be0601ee/augustorpo.github.io/aefm-share-986c19fc63c6f91c/episodes/techdigest-2026-12-05-11b4897e.mp3" length="32809876" type="audio/mpeg"/>
+      <guid isPermaLink="false">aefm-share-techdigest-2026-12-05-11b4897e</guid>
+      <pubDate>Sat, 05 Dec 2026 08:17:32 -0500</pubDate>
+      <itunes:duration>00:45:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-12-05-11b4897e/transcript.txt" type="text/plain" language="en"/>
+      <podcast:chapters url="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-12-05-11b4897e/chapters.json" type="application/json+chapters"/>
+    </item>
     <item>
       <title>Break or Breach: Anyone Can Hack Like a Nation State, and Phil Takes the Pot</title>
       <link>https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-11-28-129f80f4/</link>

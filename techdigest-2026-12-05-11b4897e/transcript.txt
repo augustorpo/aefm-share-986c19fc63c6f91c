@@ -1,0 +1,397 @@
+Sam: Nora, this week the NSA, Apple, Google, Microsoft, OpenAI and Anthropic all told the world the same thing. Update your encryption. Now.
+Nora: Because an AI found something.
+Sam: Because, apparently, an AI found something. And nobody will say exactly what.
+Nora: Which is the most reassuring possible way to announce it.
+Sam: So that's where we start. Then Meta's two-hundred-ninety-nine dollar Muse Charm, a Tamagotchi for your AI agent. Snap's twenty-two-hundred dollar AR glasses finally ship.
+Nora: Hype versus Reality on the iPhone Air, the thinnest iPhone ever, a year later. And a caller who wants to know if today is the day to buy a Switch 2.
+Sam: And to close, headphones that read your lips. Made possible by people sitting in phone booths, silently mouthing Dracula.
+Nora: Silently mouthing Dracula.
+Sam: For money!
+Nora: I need to hear that one.
+Sam: Welcome to the Signal and Noise Tech Digest. I'm Sam.
+Nora: I'm Nora. Our window is last Saturday through this morning. Quick hits first.
+
+Sam: Bzzt. The iPhone Duo saga continues. Mark Gurman reported Wednesday that Apple Stores are running short of replacement screens and other repair parts for the Duo.
+Nora: The phone with the cracking screens.
+Sam: The phone with the cracking screens, since launch. So some customers are now on waiting lists. And in a reversal, Apple is letting stores swap a damaged Duo for a replacement unit again, when parts aren't there.
+Nora: And if there's no replacement unit either?
+Sam: Then you wait. The good news, per Gurman, is that supply of new Duos has improved, and online orders are now arriving this month. And TechCrunch notes it's still outselling Samsung's foldables, according to recent research.
+Nora: So people keep buying it, and the people who bought it keep bringing it back.
+Sam: Both things. Hold that thought, because Joanna Stern has a twist on the Duo later.
+Nora: Bzzt. Speaking of Apple hits, MacRumors says the tabletop HomeView is now backordered into February. Eight to ten weeks if you order online.
+Sam: Wow.
+Nora: The wall-mounted one still ships right away. And for a little contrast, David Pierce on the Vergecast called HomeView "a weird amalgamation of ideas that has no idea what it's about."
+Sam: A weird amalgamation that is sold out until February.
+Nora: Both things, again. Bzzt. iOS 27.3 beta 3. Mashable flagged three bits. HomePod mini 2 finally gets Siri AI. The Duo's face unlock gets its privacy text, which usually means it's close. And old Siri now nags you to switch.
+Sam: Old Siri nags you?
+Nora: When it can't answer, it says, quote, "Siri AI can answer many questions itself, without sending you to the web. You can turn it on in Settings."
+Sam: That's Siri admitting it's the old model. That's growth.
+Nora: Bzzt. Android got its December update too. Mashable's favorite part is Auracast broadcasting. You can stream audio from your phone to anybody nearby with compatible earbuds, and they tune in from Quick Settings. Plus color sliders for themes, and your phone stops auto-reconnecting to open Wi-Fi.
+Sam: Silent disco from your pocket. I like that one.
+Sam: Bzzt. This one says a lot about the year. Sony is taking preorders for refurbished PlayStation 5s.
+Nora: Preorders. For refurbished.
+Sam: For used consoles, yes. The Verge says it's demand plus Grand Theft Auto Six. Digital edition four ninety-nine, disc edition five forty-nine. That's a hundred dollars less than new, so roughly fifteen percent off, same twelve-month warranty, and they ship December eighteenth.
+Nora: When the used model has a launch date, the market is telling you something.
+Sam: Bzzt. Amazon is pulling AI toys. Mashable reports that after testers got some truly unhinged answers out of these things, Amazon is removing toys from brands it hasn't pre-approved. One bunny reportedly told a tester where to find bleach in the house.
+Nora: A bunny.
+Sam: A talking bunny. Brands now need parental controls, parental consent and privacy compliance. A coalition of a hundred and fifty-five child advocacy groups had pushed Amazon and eBay on this.
+Nora: Good. Okay. Last quick one, a nice one. David Pierce reviewed the new Kindles, and the headline is, "The Kindle is finally a great gadget."
+Sam: Ooh.
+Nora: He says Amazon just decided to "make them nice." Colors, an aluminum option, a better power button. The Paperwhite Signature Edition at two forty-nine is his pick, and maybe "the best e-reader on the market."
+Sam: Two fifty for a Kindle, though.
+Nora: He says it himself. Quote, "$250 is way too much money to spend on a Kindle!" And then, buy it anyway, because you'll use it into the 2030s.
+Sam: That's the most David Pierce review possible. Okay. Top story.
+
+Nora: So let me set the timeline, because this went back and forth all week.
+Sam: Please.
+Nora: Monday, Anthropic publishes some research about theoretical attacks on encryption. Rumors fly on social media that RSA, the stuff behind a lot of the web, is broken.
+Sam: Which would be a very big deal.
+Nora: Very big. Except the public paper was much narrower. On Thursday's Vergecast, The Verge's Hayden Field explained it involved a quantum computer that doesn't exist, needing, in the episode summary's words, galaxy-scale energy.
+Sam: So, false alarm.
+Nora: About that paper, yes! But in between, on Wednesday, the NSA published an advisory telling the people who run national security systems to, quote, "immediately accelerate the transition to post-quantum cryptography."
+Sam: Okay, so not a false alarm.
+Nora: And the reason it gives is the wild part. Quote, "Frontier AI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use."
+Sam: So the AI labs found something, and they told the government first.
+Nora: That's what it says. Then a joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. And the copy on Anthropic's site lists Meta too.
+Sam: That's basically the whole internet signing one letter.
+Nora: Pretty much. They "strongly support" the guidance and want everyone to "accelerate the migration as soon as possible."
+Sam: And Cloudflare's CEO, Matthew Prince, posted on X, as read on the Vergecast: "Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet."
+Nora: "We were briefed on something." Great. Very calming.
+Sam: He also said it might be more accurate to call these "post AI" standards instead of post-quantum.
+Nora: Which is a pretty big thing to say out loud.
+Sam: But here's what I keep tripping on. A separate statement from the NSA, CISA and the White House cyber office says these advances, quote, "do not present an immediate and widespread threat."
+Nora: Right. So: urgent, but not immediate. Dangerous, but not widespread.
+Sam: That's like a weather forecast that says, there is a storm, it's not here, start building a basement.
+Nora: Which is kind of exactly the message. And then Friday, the Financial Times, via a write-up in The Decoder, reported that it was confidential research from both OpenAI and Anthropic that triggered all this. And that RSA-2048, the big one for websites and banking, was not affected.
+Sam: So what was?
+Nora: Nobody official will say. The FT's sources said other algorithms currently in use. The technical chief of the UK's National Cyber Security Centre, Ollie Whitehouse, put it this way, as quoted on the Vergecast: "there has been a discovery, that discovery is new, and that discovery is valid."
+Sam: That's the most British sentence ever spoken about a crisis.
+Nora: It's very "keep calm and rotate your keys." The New York Times reported the NSA had even asked the two labs to pause their cryptography research and keep it to small teams working with the agency.
+Sam: Wow. Okay. I want somebody who does this for a living.
+Nora: Way ahead of you. We've got Marcus on the line. Marcus, hi. You do security engineering?
+Marcus: Hi Nora. Yeah, I run the team that looks after certificates and encryption for a mid-size software company. So this was my whole week.
+Nora: I bet. First question. If nobody will say what broke, how is anyone supposed to act on it?
+Marcus: So the most useful thing anyone published was a blog post by Filippo Valsorda. He's a well-known cryptography engineer. He read the NSA advisory line by line, especially which algorithms it tells you to inventory.
+Nora: And what did he conclude?
+Marcus: His reading, and I want to stress it's his reading, not an official confirmation, is that the common 256-bit elliptic curves, the P-256 curve and Curve25519, are likely broken or a lot weaker than we thought. RSA and a bigger curve, P-384, might be fine as a stopgap.
+Nora: And the new stuff?
+Marcus: The new post-quantum algorithms, ML-KEM and ML-DSA, look like they're doing fine. That's where everyone is supposed to move, faster than planned.
+Nora: Elliptic curves are everywhere, though, right?
+Marcus: Everywhere. A huge share of the secure connections you make every day lean on them. That's why the tone was so urgent. There's also a thing called harvest now, decrypt later. Somebody records encrypted traffic today and waits until they can crack it.
+Nora: So the risk isn't just tomorrow. It's what was recorded yesterday.
+Marcus: Exactly. And the NSA even said, okay, use the hybrid setup that mixes old and new algorithms, which they used to discourage. That tells you they want speed over purity.
+Nora: Now. Normal person. What do they do?
+Marcus: Honestly, very little, and that's good news. Filippo's line for everyone else was, quote, "make sure you can update things." Update your phone, your browser, your router. The fixes will mostly arrive as software updates from the same companies that signed the letter.
+Nora: Not, take my money out of the bank and move to the woods.
+Marcus: No woods. Ancient router you haven't updated since college? That's the thing to replace.
+Nora: Love it. Thank you, Marcus.
+Marcus: Thanks, Nora. Go update something.
+Sam: I mean, that router comment hit home.
+Nora: You have the router.
+Sam: I have the router. It has an antenna that looks like a TV ear.
+Nora: So, our sources. The Friday Vergecast described the week as going from, quote, "extremely alarming to mildly alarming to regularly alarming."
+Sam: Ha. That's perfect.
+Nora: And David Pierce had the calm version. He framed it like a Y2K moment. "The people who make the infrastructure that the world depends on are going to shift their roadmaps for a minute and focus on upgrading the encryption standards."
+Sam: And Nilay?
+Nora: Nilay's point, minus the spice, was that this isn't like a site going down. If encryption breaks, you have to rebuild parts of the internet. And the shift from "quantum computers will break this someday" to "AI is making progress on the math now" shrinks the timeline.
+Sam: That's the part that gets me. We always talked about quantum as the scary future thing. This is AI doing math homework.
+Nora: Very advanced math homework. Google's security VP said Google moved its own deadline up to 2029. And the Vergecast also mentioned reports that browser makers are shifting people from features to security work.
+Sam: John Gruber linked the statement, the NSA guidance and Filippo's post without much commentary.
+Nora: Which, for Gruber, is how you know he's taking it seriously.
+Sam: Ha. Fair. So my take. This is the most important tech story of the week, and the boring answer is the right one. Update your stuff.
+Nora: And mine is, I'd like the companies to tell us what they found. Both Vergecast hosts said the same. "Trust us" is a lot to ask from the companies whose AI found the hole in the first place.
+
+Sam: Okay, from the end of encryption to something much cuter.
+Nora: The Muse Charm.
+Sam: The Muse Charm. Quick refresher. Muse is Meta's AI agent, the proactive one that does errands for you. The Waveform crew called it one of Meta's fastest-growing products ever.
+Nora: And on Tuesday Meta started selling a little physical home for it.
+Sam: Two hundred ninety-nine dollars. Orders opened Tuesday, Meta's stores started selling it Thursday. It's a pebble-shaped thing, about two inches of OLED screen on the front, a camera on each side, a fingerprint button that also wakes up the assistant, and up to twenty-four hours of battery.
+Nora: And the avatar lives on the screen.
+Sam: Your custom Muse avatar lives on the screen. Lance Ulanoff at TechRadar saw one where the little character changes outfits every day.
+Nora: Of course it does.
+Sam: And here's my favorite detail. You can't just go to a website and buy it. You ask your Muse to order it.
+Nora: The AI buys its own body.
+Sam: The AI buys its own body!
+Nora: That's either brilliant marketing or a horror movie.
+Sam: Waveform called that a perfect filter. If you're already using Muse enough to ask it, you're the customer.
+Nora: And what can it actually shop at? Because I remember stores blocking these agents.
+Sam: The Waveform crew said a lot of shopping sites block Muse because they want their own AI agents doing the shopping. They believe it can't get into Amazon, but it does work with Walmart.
+Nora: So your AI's choice of stores depends on who's willing to let it in.
+Sam: The agent has a guest list.
+Nora: Okay, connectivity. Because that's where these things usually get you.
+Sam: It has its own Verizon 5G. The first twelve months are free. After that, MacRumors says you need a paid plan, and Meta hasn't listed the price.
+Nora: There it is. The bird subscription strikes again.
+Sam: The bird subscription. Okay, the reviews. Mark Gurman got the exclusive and used it for about a week. It ordered food, shopped, booked him a haircut, organized his calendar, gave flight updates, flagged important emails. He even posted an Instagram Story just by describing what he wanted.
+Nora: That's actually more than I expected.
+Sam: But the gaps are big. It can't make or take normal phone calls. No video chat. On iMessage it could only fill in a draft on his iPhone. And it could not send messages to WhatsApp contacts at all.
+Nora: Wait. Meta owns WhatsApp.
+Sam: Meta owns WhatsApp! Meta told him WhatsApp support is in development.
+Nora: Same parent company, still not invited to the party.
+Sam: On weaker connections he got slow answers, stuttering audio and missed commands. And his biggest reservation: there's not much it does that Muse on your phone, or on a newer Apple Watch, doesn't already do.
+Nora: So his advice?
+Sam: If you're already organized around Muse, sure. If you're still deciding whether you want an AI agent at all, start with the free app.
+Nora: That's fair. And not everybody was lukewarm, right?
+Sam: No. Ulanoff, who tried someone else's for an afternoon, said it was, quote, "instantly more compelling than any other AI hardware device I've ever tried." He even said he thinks he wants one.
+Nora: But he also tried it in a loud room where it could barely hear them.
+Sam: He did. Mixed signals. And a summary of the Friday Vergecast described the launch reviews as broadly negative overall.
+Nora: Let me do the Waveform part, because they were funny about it. One of them called it a three-hundred-dollar Tamagotchi.
+Sam: Which, to be fair, is kind of the pitch.
+Nora: Another one's take was, quote, "This should have been a watch." And the big line I liked was that these agents are, quote, "never life changing," just "convenient around the edges."
+Sam: Convenient around the edges. That's every AI gadget review in four words.
+Nora: And somebody on Waveform pointed out the irony. People want to leave their phone behind so they stop doom-scrolling. And Meta makes the doom-scroll apps.
+Sam: Oof.
+Nora: Marques did give Meta credit for the order of operations, though. Make the AI popular first, and only then sell a physical version. Instead of launching both at once and making people guess what it's for.
+Sam: That's the Humane and Rabbit lesson.
+Nora: Right. Then on the Vergecast, Nilay's concern was what he calls app tonnage. It's the problem that killed Windows Phone. Meta can't support every single app you need, which is the same reason people want CarPlay instead of their car's built-in system.
+Sam: Okay, but here's the bull case. Gurman interviewed Meta's CTO, Andrew Bosworth, on his podcast this week. And Bosworth said initial sales, quote, "exceeded" his expectations. "I won't tell you the numbers, but I will tell you it was more than I expected."
+
+Nora: Without a number, that could mean eleven.
+Sam: It could mean eleven! But he also said Meta is now considering a phone-like device. Asked about a bigger rectangle with a screen, he said, "I'd consider it."
+Nora: So the AI charm leads to... a phone.
+Sam: Full circle. And products Meta had shelved, including a smartwatch, are back on the calendar because of Muse.
+Nora: Okay, and this ties into the other Muse story of the week, which is shopping.
+Sam: Black Friday and Cyber Monday, the first big agent shopping weekend.
+Nora: Per The New York Times, as discussed on the Vergecast, purchases made by AI agents through Stripe's Link totaled about twenty million dollars. Against tens of billions in holiday spending.
+Sam: That's a rounding error.
+Nora: The Times headline was literally, "Who let AI agents buy things over Black Friday? Hardly anyone." But roughly half of that came through Muse.
+Sam: So Muse is winning a very small race.
+Nora: A tiny race. Joanna Stern ran her own version. She gave Muse, a startup called Instinct, and OpenAI's Dots the same job. Find the best deal on one of those pricey viral Lola blankets, including shipping.
+Sam: And?
+Nora: All three came back with pretty much the same thing. Coupon codes.
+Sam: Ha.
+Nora: Muse went a bit further, double-checked the codes, and even suggested she go to a real store. Her word was "Brave."
+Sam: The AI said touch grass.
+Nora: The AI said touch grass. She says it would have saved her at least a hundred dollars. And her warning is that the same AI tools are making scams more convincing. So use the agent to find the deal, but check where you're actually paying.
+Sam: And a fun fact from her newsletter: the original Tamagotchi was supposed to be a wristwatch, but that was too expensive, so it became the egg.
+Nora: So Waveform was right. It should have been a watch. It just took thirty years.
+Sam: My verdict. Smartest launch of any AI gadget so far, because people already use the software. Still not a phone replacement.
+Nora: Mine. Wait for the price of that cellular plan, and for WhatsApp. Then we'll talk.
+
+Sam: Quick reset. If you just joined: AI found a hole in some encryption, nobody will say which, and the advice is update your stuff. Meta's Muse Charm is out, and the reviews are "convenient around the edges."
+Nora: Still to come, Snap's twenty-two-hundred dollar glasses, the iPhone Air one year later, the source roundup, a Switch 2 question, and people mouthing Dracula in phone booths.
+Sam: I promise that last one is real.
+
+Nora: So. Snap Specs. They're finally shipping.
+Sam: Real, standalone AR glasses. No puck, no cable.
+Nora: Twenty-one ninety-five. Or twenty-three ninety-five with a case that has its own cellular connection. And Verizon service is ten dollars a month if you're a customer, twenty if you're not.
+Sam: For context, Meta's Ray-Ban Display glasses are seven ninety-nine. So Specs cost about a hundred seventy-five percent more.
+Nora: Okay. Engadget's Karissa Bell wore them for two weeks. She gave them a six point nine out of ten. And she's genuinely impressed by the display. She said it was surprisingly good, and the Virtual Display app for her Mac became her new favorite way to write.
+Sam: So far so good.
+Nora: Then the battery. Snap claims up to four hours of mixed use. While writing her review in the glasses, she went from a hundred percent to forty in thirty minutes.
+Sam: Ooh.
+Nora: 9to5Mac measured about forty-five minutes per session with the displays on and an app running. And Engadget says the field of view is fifty-one degrees, fine for most things, but she wished it were wider.
+Sam: What about the camera situation? Because people hate face cameras.
+Nora: Six cameras in total, four of them for hand tracking. And there's a bright white light in the middle of the frame that flashes when the photo or video cameras are on. Much more noticeable than the tiny light on Meta's glasses.
+Sam: Good. If you're going to wear a camera on your face, it should be obvious.
+Sam: That's a meeting. That's one meeting.
+Nora: One short meeting. And the hand tracking. She'd glance at her hand while holding her phone, and the menu would pop up. While typing, the glasses thought her typing was a gesture and threw the window around the room.
+
+Sam: The glasses are typing back.
+Nora: And my favorite. She tried to cook dinner with a recipe floating in front of her. The New York Times Cooking site flagged her AR browser as a bot.
+Sam: The robot glasses got rejected for being a robot.
+Nora: On the Vergecast, they said Snap didn't send them a review unit. So John Higgins bought a pair at Snap's store in Los Angeles, possibly one of the first retail sales, and shipped them to David.
+Sam: That's commitment.
+Nora: And Nilay's point, which I thought was the smart one: AR glasses mean inventing a stack of things at once. The waveguide display, a real operating system, real-time understanding of the room, reliable connectivity. Snap tried to do all of it.
+Sam: What about apps? Because that's what killed every headset.
+Nora: There are a few dozen of Snap's AR apps, which it calls Lenses. Some are fun, like AR ping pong and a drawing lens that lets you trace sketches. But no native Spotify yet. Snap says a Spotify Lens is coming, no date. And the browser was slow; she gave up on Black Friday shopping in them.
+Sam: Okay, the bull case. 9to5Mac's reviewer said it's "a compelling early look at the future of computing." He loves the concept. He just can't recommend buying them yet.
+Nora: And David Pierce is still more optimistic than Nilay about Snap's software instincts. Just not about this device.
+Sam: Verdict. Incredible engineering demo.
+Nora: Verdict. A two-thousand-dollar demo that needs a second generation with a real battery. If you don't preorder, new orders arrive early next year, or there's a popup at the Westfield Century City mall in LA.
+
+Sam: Okay, Hype versus Reality. This week, the iPhone Air.
+Nora: Oh, good one.
+Sam: September 2025. Apple's thinnest iPhone ever. About five and a half millimeters. A thousand dollars. The biggest iPhone redesign in years, and this was the stage moment.
+Nora: The promise was basically, you'll want thin.
+Sam: You'll want thin. So, reality. The first real data came in January, from Consumer Intelligence Research Partners. In the quarter ending in December, just six percent of US iPhone buyers they surveyed bought the Air.
+Nora: Six.
+Sam: Versus twenty-two percent for the regular iPhone 17, twenty-five for the 17 Pro, twenty-seven for the Pro Max.
+
+Nora: The cheaper phone beat it and the more expensive phones beat it.
+Sam: Everything beat it. And CIRP's analyst Josh Lowitz had the simplest explanation: people don't care about thin phones. Most Air buyers were just replacing an old phone.
+Nora: And production?
+Sam: Supply chain analyst Ming-Chi Kuo reported suppliers expected to cut capacity by more than eighty percent between launch and early this year. MacRumors reported Luxshare stopped making it in October last year, and Foxconn was expected to stop by the end of December. A KeyBanc survey found, quote, "virtually no demand."
+Nora: Ouch.
+Sam: And one report out of Taiwan, from the Liberty Times, said it sold about forty thousand units there in almost a year. Roughly two percent of iPhone sales. That's one report, so grain of salt.
+Nora: So what did reviewers actually complain about?
+Sam: One camera, mostly. CNN pointed out even the base iPhone 17 has an extra camera and longer battery life. The Air doesn't beat the rest of the lineup at anything except thinness.
+Nora: Okay, but here's my defense, and I can't believe I'm defending the thin phone.
+Sam: Go.
+Nora: Analysts said from the start the Air wasn't really meant to be a bestseller. Apple moved the chips up into the camera bump to make room for battery. That kind of engineering was exactly what you'd need for a foldable.
+Sam: And then the iPhone Duo shows up this fall.
+Nora: And then the Duo shows up. Carolina Milanesi had a great line to CNN. "I might not buy the Air but still think that Apple is the best company because they brought the Air."
+Sam: The halo phone.
+Nora: The halo phone. And it's not dead. Gurman says the iPhone Air 2 is slated for the first half of next year, and Bloomberg and 9to5Mac report it adds a second camera, an ultra-wide. Plus the new A20 Pro chip. And one supply chain leak puts the battery at thirty-five hundred milliamp-hours, versus thirty-one fifty, so about eleven percent bigger.
+Sam: So they're fixing exactly the complaints.
+Nora: The fixes are the complaints.
+Sam: Verdict time. Hype said everyone wants thin. Reality said six percent wanted thin.
+Nora: But it paved the road for the Duo, and it gets a second shot. So: commercial miss, engineering stepping stone.
+
+Sam: Source roundup. Vergecast first, and it was a busy week for them.
+Nora: Monday was the first of their year-end episodes, the best and worst of tech in 2026. And their story of the year was agentic coding.
+Sam: Not a gadget.
+Nora: Not a gadget. Nilay said it's going to sound weird coming from him, but the industry "rethought itself." And David said every software engineer he knows is either having an existential crisis or the most fun they've ever had.
+Sam: Ha. That tracks.
+Nora: Gadget of the year was the MacBook Neo. Nilay's case was that it proved "just making a cheap good thing will make everybody happy."
+Sam: Okay, that's a good one.
+Nora: And David has a theory for the year he calls "what if we made it nice?" With memory so expensive, companies can still make things nicer for not much more money, with some care. His examples were the Neo and, there it is again, the new Kindles.
+Sam: He's very consistent this week.
+Nora: Very on brand. Their RIP of the year was the Cybertruck. Specifically, Nilay was delighted to bury the giant windshield wiper, which he called maybe the most ill-fated innovation in history.
+Sam: The wiper. Not the truck. The wiper.
+Nora: The wiper. And their personal picks were sweet. David's best new gadget is the Pebble Index, a smart ring with a button you hold to record a voice note. With three small kids he says it's been life-changing for remembering things like diapers for daycare.
+Sam: Aww.
+Nora: He has currently lost the ring.
+Sam: Of course he has.
+Nora: Nilay's wearable of the year was the Fitbit Air. On Tuesday, The Verge's Mia Sato came on to talk about email newsletters. Her argument, per the episode description, is that newsletters aren't dead, but our relationship with the inbox is changing because of AI agents and an avalanche of slop, while places like Substack turn into much more than email.
+Sam: My inbox is ninety percent slop already, so, yes.
+Nora: Wednesday was a hotline episode, listener questions about owning your own domain name, getting away from Gmail, and whether you can replace your laptop with an iPhone Duo. We only saw the description for that one.
+Sam: And the Friday show?
+Nora: The first half was the Nvidia CEO's hearing in Washington. That's politics, so we're skipping it. The tech half was the encryption story we just did, plus Muse and Snap. And one more: a leaked internal Google document, reported by Business Insider, suggests Google is turning search into what the hosts described as a "personal knowledge agent," built around AI Mode.
+Sam: So, not ten blue links.
+Nora: Not ten blue links. On Thursday's episode, Hayden Field had a useful rule for this: AI search is great when you need to cross-reference lots of sources, like comparing products or planning a trip. But when there's one authoritative source, like a specific recipe or a news story, you just want the link.
+
+Sam: Joanna Stern next. And remember I said she had a Duo twist.
+Nora: Her Thursday newsletter is called, "I folded. I bought the iPhone Duo."
+Sam: Ha!
+Nora: A little over a month ago she gave it a "decidedly mixed" review. Now, quote, "Apple has $2K of my own money."
+Sam: So what changed?
+Nora: Three things. First, the face unlock in the iOS 27.3 beta. It's not Face ID, it won't do Apple Pay, and it makes her use her fingerprint again roughly every forty-five minutes. But she says she rarely touches the fingerprint sensor anymore.
+Sam: The fingerprint sensor that moves depending on how you hold it.
+Nora: Which she said drove her mad. Second, she's doing real work on the seven-point-six-inch screen, reviewing videos, editing documents, email. Her line was that it's become "an iPad I actually use."
+Sam: Oh, that's a good line.
+Nora: Third, apps. Apple says there are over four hundred thousand apps optimized for the Duo. And she says that means nothing unless your top five are on the list. Hers mostly got updated. The big one for her was Frame.io, the app her team uses to review videos. Now she can watch a video on one side of the fold and leave comments on the other. Google also updated Docs, Sheets and Gmail, though she says there's still room for improvement.
+Sam: Real work on a phone. Who knew.
+Sam: And the complaints?
+Nora: Still there. Cameras aren't as good as her old iPhone. She really misses the telephoto. It's heavy, the battery is nowhere near the iPhone 18 Pro. And yes, there's a crease. She says, "like the bags under my eyes, it's only noticeable in certain lighting."
+Sam: Ha! Okay, so it's a love letter with a list of complaints.
+Nora: Her words: "I've never had such a long list of complaints about a phone I now love." And her Tuesday newsletter was the AI shopping showdown we already covered, plus a note that Oxford's word of the year is "slopaganda."
+Sam: Slopaganda. I hate that I understand it immediately.
+
+Nora: MKBHD.
+Sam: Quiet week on the main channel. They're moving into the new studio, and the only new upload in our window was a forty-five-second Short about YouTube Recap. So no new review to summarize.
+Nora: Waveform did come out, though.
+Sam: Episode three eighty-six, recorded on an interim set surrounded by Home Depot boxes and construction noise. They said "we couldn't miss the pod."
+Nora: Respect.
+Sam: Studio questions first. Someone described moving the team's thousand-pound robot as walking a dog, where the dog is a thousand-pound robot. Then the Muse Charm stuff we covered. And then a Googlebook rant.
+Nora: Uh oh.
+Sam: Two of them have been using Googlebooks, one on the Dell XPS model and one on the ASUS. Credit where due, they really liked how thin the XPS is, smaller than a MacBook Air.
+Nora: But.
+Sam: But window management was described as "completely broken." The screen randomly glitches. You can't have more than one Chrome profile in a single Chrome window. On a Google laptop.
+Nora: On a Google laptop!
+Sam: And one of them spent ages trying to pair a Pixel phone. The ASUS couldn't see the phone. The XPS connected instantly. It turned out the phone had been connected to the ASUS the whole time.
+Nora: So the ASUS was connected and didn't know it.
+Sam: The ASUS was gaslit by a Pixel. They hope Google can fix it with server-side updates, because they don't expect the laptop makers to care much. They'd also love to see the sales numbers.
+Nora: Their worry was that every launch partner sees those numbers and goes back to Windows.
+Sam: And then a long, happy segment comparing Spotify Wrapped and YouTube Recap, including someone discovering their mortgage company sends a year-in-review.
+Nora: "You made the same payment twelve times. Iconic."
+
+Sam: Gurman and Gruber.
+Nora: Gurman had a big week. The Muse Charm review, the Duo parts shortage, and a Power On podcast with Meta's Andrew Bosworth and Alan Dye. Dye ran design at Apple for nearly twenty years before Meta hired him, and this was his first podcast interview since leaving.
+Sam: And he talked Liquid Glass?
+Nora: He did. Gurman's write-up says Dye explained Liquid Glass was done, quote, "in anticipation of products like the Fold," and others "that haven't even come out yet."
+Sam: Huh. So the glassy redesign was partly for the foldable.
+Nora: That's his account. And Bosworth said Meta's relationship with Apple is, quote, "thawing day by day." He called it "a bit of a one-sided rivalry."
+Sam: One-sided in which direction, I wonder.
+Nora: He didn't elaborate in what we saw. Gurman's Sunday column this week focused on Apple and politics, so we're skipping that. Over to you for Gruber.
+Sam: Daring Fireball. Beyond the encryption links, three posts I liked. One, Ladybird, the independent web browser, is now in alpha for Mac and Linux. Gruber called it the first new-from-scratch rendering engine since the nineteen nineties.
+Nora: Wow. Is it good?
+Sam: He said it's fast and the sites he tried rendered seemingly perfectly. But he's not a fan of the Chrome-like design and drag and drop didn't seem to work. Still, he's glad it exists because it's genuinely independent.
+Nora: Two?
+Sam: Two, he linked Federico Viticci's breakdown of Claude's new Mac "apps." They're not native apps. They're HTML apps in a wrapper, run by the main Claude app, and they fake Apple's Liquid Glass look with CSS.
+Nora: Fake glass.
+Sam: Fake glass. Gruber said he's fine with them being web apps, he just doesn't like web apps pretending to be native. His closing words: "Be honest."
+Nora: Two words, very Gruber.
+Sam: And three, the HomePod surround setup. He linked a review of two big HomePods plus two HomePod minis with an Apple TV, about a thousand to thirteen hundred dollars total. And he had a great gripe. HomePods have no power button, and sometimes you have to unplug them. His rule: if you design a device without a power button, it's on you to make it so reliable that nobody ever needs to power-cycle it.
+Nora: That's a law of physics as far as I'm concerned.
+
+Nora: Mashable, quickly. We already used their AI toys story, the Android update and the iOS beta. They also covered the encryption warning. So really, Mashable was all over this week's news; we've just spread them around.
+Sam: Mashable, the gift that keeps on giving.
+
+Sam: Okay. Two things left. A mailbag question with a deadline of, literally, today. And then the WHAT?! of the Week.
+Nora: Dracula.
+Sam: Dracula.
+
+Sam: We've got Jess on the line. Jess, hey!
+Jess: Hi Sam! Okay, so my question. My kids want a Switch 2 for the holidays. I keep seeing this Mario Kart bundle, and I heard it ends today. Do I buy it now, or do I wait for a better deal?
+Sam: Good timing. Let's do the facts first. The Switch 2 launched at four forty-nine. Nintendo raised it fifty dollars this year to four ninety-nine, so about eleven percent more, and it blamed memory costs.
+Jess: Right, that's what stung.
+Sam: The bundle you're seeing is Nintendo's holiday offer. Four ninety-nine ninety-nine, so the same as the console alone. But it includes a full download of Mario Kart World and three months of Nintendo Switch Online. Nintendo calls that a fifty-dollar savings, and its page says it runs November twenty-second through December fifth.
+Jess: So today.
+Sam: Today, while supplies last. Now the waiting case. Switch 2 sales slowed a lot after the price hike. Nintendo sold about two point seven million in the July to September quarter, down roughly forty percent from a year earlier.
+Jess: So maybe they cut the price?
+Sam: That's the thing. Nintendo's president said on the earnings call they're "not considering additional changes" to the price. And memory is still expensive across the industry. A PS5 now starts at six forty-nine, and Sony is selling refurbished ones with preorders.
+Jess: Oh wow. So waiting doesn't obviously get me a cheaper console.
+Sam: Not based on anything we've seen. The other question is games. What do your kids play?
+Jess: Mario Kart is the big one, honestly. The eight-year-old is obsessed.
+Sam: Then the bundle is kind of perfect, because Mario Kart World is the game you'd buy anyway. There's also the Ocarina of Time remake that just came out, a new Metroid you can preorder, and new Pokémon games are slated for next year.
+Jess: And the parental stuff? They're eight and eleven.
+Sam: Nintendo highlights parental controls on both Switch 2 and the original Switch, so you can manage what they can access. That's a real plus versus handing them a tablet.
+Jess: Okay. Any cons?
+Sam: A couple, to be honest. It's still five hundred dollars, which is a lot for a kid's console. The three months of online is a trial, so that becomes a subscription if you keep it. And it's a digital copy of the game, so you can't resell it later.
+Jess: Hmm, the digital part I didn't think about.
+Sam: And if you were hoping for a lower price after the holidays, there's just no sign of one right now. If anything, the industry is going the other way.
+Jess: Okay. So my takeaway is, if I'm buying anyway, today's the day.
+Sam: That's where I land. If they'd play Mario Kart either way, the bundle basically gets you the game for free compared to the regular console price. If you're not sure the kids will stick with it, no rush. It's not going to get cheaper soon, but it's also not going away.
+Jess: That's really helpful. Thanks, Sam!
+Sam: Thanks, Jess! Go win some races.
+Nora: I'm with you. The only real trap is the online subscription renewing quietly. Set a reminder.
+Sam: Set a reminder. Unless you have a Muse.
+Nora: Then it'll buy you a second Switch.
+
+Sam: Three takeaways. One. The most important tech story of the week was the encryption warning, and the action item for normal people is boring: keep your devices updated.
+Nora: Two. AI hardware is getting smarter about how it launches. Muse Charm sells to people already using Muse. But reviewers still say "convenient around the edges," and the cellular plan price is a mystery.
+Sam: Three. First-generation hardware is still first generation. Snap Specs, the iPhone Air, even the Duo with its parts shortage. The second version is usually the one you want.
+Nora: Coming up: Nothing's Ear note earbuds on December eighth, the ones whose charging case records your meetings. Huawei's global launch in Istanbul on December tenth, led by its Pura X Max foldable, plus a smartwatch Huawei says is its thinnest ever, under seven millimeters.
+Sam: The thin wars continue. Somebody tell Huawei about the iPhone Air. The Google and Samsung glasses also on December tenth. And refurbished PS5s on December eighteenth.
+Sam: Busy December.
+
+Sam: And now, the moment. Nora, take us home.
+Nora: It's time for the WHAT?! of the Week. And our resident inventor is back. Dr. Helix Crane, welcome.
+
+Helix: Nora! I have been waiting all week. I've had my lips moving silently the entire time just to prepare.
+Nora: That's actually perfect. So. On Tuesday, a San Francisco startup called Tacit came out of stealth with headphones that read your lips.
+Helix: Without a sound! Magnificent.
+Nora: The Tacit Founder Edition. Tiny radio sensors in the earcups send low-power radio waves through your head. When you silently mouth words, your tongue, lips and jaw change the signal. Then their AI turns that into text, a prompt for an AI assistant, or a command for your computer.
+Helix: Radio waves. Through the head. Nora, I tried this in 1997 with a toaster, and the toaster has never been the same.
+Nora: Please don't tell me about the toaster.
+Helix: The toaster knows what it did.
+Nora: The co-founders are Stanford neuroscientists. One of them, Tyler Benster, got carpal tunnel from typing, then strained his voice from too much dictation. So he wanted a third option.
+Helix: A noble origin story. Pain, then genius.
+Nora: Price is four ninety-nine. You reserve one now with a refundable ninety-nine-dollar deposit. Shipping is planned for fall next year, and it still needs FCC authorization. Companion apps for iPhone and Mac first.
+Helix: Fall next year! I'll have mouthed an entire novel by then.
+Nora: Funny you say that. Here's the part that made it our pick. To train the AI, The New York Times reports roughly two dozen hourly workers sit in phone booths in Tacit's office, from six in the morning to ten at night, wearing headphones and silently mouthing books.
+Helix: Which books?
+Nora: Dracula. And Twenty Thousand Leagues Under the Sea.
+Helix: WHAT?! Dracula! In silence! In a booth! That is the most gothic data center I have ever heard of.
+Nora: Tacit says it has over eighty thousand hours of speech data, which it says is about nine years of nonstop talking.
+Helix: Nine years of people mouthing "I vant to suck your blood" into a radio field. I'm genuinely jealous.
+Nora: And the CEO told the Times, quote, "Sometimes we half jokingly think about the phone booth as our main competitor."
+Helix: Ha! The phone booth, humanity's original noise-canceling device. Undefeated for over a century.
+Nora: And it has serious backers. Tacit raised ninety-three and a half million dollars. Vinod Khosla, one of the first investors, told the Times, "I could easily see a billion people using" it.
+Helix: A billion silent lip-syncers. The world's quietest concert.
+Nora: And Apple bought an Israeli startup called Q.ai in January, which built tech that reads tiny facial movements. The Times says Tacit's founders took that as validation. There's also a Y Combinator startup, Subvocal, taking preorders on silent-speech glasses at four ninety-nine.
+Helix: Glasses that read your lips! So the future is people on a train, mouthing at their spectacles. Glorious.
+Nora: And it gets weirder. Benster demonstrated what they call invisible speech. Lips closed, just moving his tongue, and the words still showed up on screen.
+Helix: Tongue typing. Nora, this changes everything. Imagine the meeting where everyone is silently arguing with their AI. It looks like a room full of people chewing invisible toffee.
+Nora: That's honestly the big question. A professor at Carnegie Mellon, Chris Harrison, admitted watching someone mouth words at a computer might look odd. But he said, quote, "What might be detestable now will be commonplace in 10 years."
+Helix: People said the same about my hat with the propeller.
+Nora: Did it become commonplace?
+Helix: It's been nine years. Give it one more.
+
+Nora: Okay, the honest part. This is unproven. The Times pointed out that consumer hardware is littered with ambitious flops. Tacit is sending wired test versions to about a hundred people this month and four hundred more in February. Nobody outside has reviewed it yet.
+Helix: Science requires victims. Volunteers. I meant volunteers.
+Nora: And it's not alone. Researchers at ETH Zurich showed a tiny clip that sits on a back molar and picks up mouthed words. About four and a half grams. In tests it got ninety-one point five percent of fifty phrases right sitting down, but just under forty-eight percent while walking.
+Helix: So it works beautifully until you go anywhere. Like most of my inventions.
+Nora: The clip's parts cost about thirteen dollars, and it lasts about two hours.
+Helix: A thirteen-dollar tooth computer. Nora, if I could, I would put one in every tooth and form a choir.
+Nora: Please don't form a tooth choir.
+Helix: Too late. They're rehearsing.
+Nora: Final verdict, Dr. Crane. WHAT?! or genius?
+Helix: Both! A ninety-three-million-dollar dream built on people silently reading Dracula in booths. It's absurd, it's ambitious, and I want a pair yesterday. Just don't mouth your passwords.
+Nora: That's actually good security advice.
+Helix: I contain multitudes. Goodbye, Nora!
+Nora: Dr. Helix Crane, everybody.
+
+Sam: That's the show. Update your router, ask your AI to buy its own body, and if you see someone mouthing Dracula on the train, be kind.
+Nora: They might be working. I'm Nora.
+Sam: And I'm Sam. See you next week on the Signal and Noise Tech Digest.

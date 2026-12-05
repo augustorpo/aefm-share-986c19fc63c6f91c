@@ -1,0 +1,424 @@
+Max: Jensen Huang got his job back, and then he spent his first full week back at work getting grilled by Congress. Eleven hours behind closed doors on Tuesday, and then a live, televised Senate hearing on Thursday.
+Lena: Where he admitted, under oath, that computers with Nvidia chips inside were being smuggled into China.
+Max: Which is not the sentence you want as your comeback tour.
+Lena: No. Okay. Three things that matter this week.
+Max: One. The Jensen saga. The besties spent almost an hour on it. Sacks says the "Chinese spy" story has fallen apart and the New York Times won't admit it. Friedberg says the real fight isn't about Jensen at all, it's about the government wanting control of A I. And Chamath says the stock market forgave and forgot, but the bond market didn't.
+Lena: Two. The encryption panic. The N S A put out a warning on Wednesday telling people to move to post quantum encryption right now, because A I companies disclosed, quote, "recent discoveries" that affect some of the cryptography we use today. Cloudflare's C E O basically said, do not ignore this. And Bitcoin fell about twelve percent in a day.
+Max: And Chamath's take is that we should all just assume encryption is broken and live accordingly. Which, we'll get to that.
+Lena: We will absolutely get to that.
+Max: And three. Warren Buffett died on Tuesday at ninety six. Three of the four besties actually met him, and they told some great stories. Plus a debate about whether he'd have been loved the same way if he'd been a Republican.
+Lena: Housekeeping. One new All-In release since last Saturday. Episode two ninety nine, "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy." It dropped Friday evening, about seven twenty five Eastern. They tape Thursdays, so it was recorded right after Jensen's Senate hearing.
+Max: All four besties, the "core four," as Jason called it. And Jason was taping from a hotel room, which became its own subplot.
+Lena: It did. Nothing else new from them this week, no interviews, no livestreams. So we're going deep on one big episode.
+Max: Plan for today. Jensen on the Hill. Spy versus asset. Friedberg's "this is about the state" theory. Chamath's credit market warning. Then Sacks's history lesson on chip policy, and whether this race with China is really existential.
+Lena: Then the encryption story, the avalanche of A I math proofs behind it, and we have a caller who actually does this kind of migration for a living. Then P versus N P, Bitcoin, and Buffett.
+Max: Let's go.
+
+Max: So set the scene, because a lot happened while we were all eating turkey.
+Lena: Okay. Quick recap. Jensen resigned as Nvidia's C E O in mid November after the reports about his relationship with Alice Huang, who ran a company called Megaspeed that U S authorities were investigating for chip diversion to China. Then, eleven days later, the board voted unanimously to bring him back.
+Max: And Jason's framing on the show is that President Trump and J D Vance pushed the board to reinstate him. He also says the White House assured board members that Jensen hadn't broken any national security laws.
+Lena: That's Jason's characterization. For what it's worth, Jensen himself pushed back on part of that at the hearing. He told senators there was, quote, "no deal" with Trump to get his job back. He did say he talked to the president twice and to the vice president once while he was out.
+Max: Right. And the president had said on C N B C that he made a deal with the board. So, two stories there.
+Lena: Two stories. Okay, the hearings. Tuesday was a closed door session with the House Foreign Affairs Committee and the House China committee. Jason says it went over eleven hours.
+Max: Eleven hours. I can't sit through an eleven hour flight.
+Lena: And then Thursday was the public one, Senate Banking. Jason called it one of those "performative gotcha, five minutes at a clip, yes or no" hearings.
+Max: Which, to be fair, is what most of them are.
+Lena: To be fair. But some real things came out. From the reporting, Jensen said, quote, "Regretfully, I do believe that computers are being smuggled with our chips in it." He said he became aware of the Megaspeed investigation sometime in twenty twenty four. And he admitted he didn't disclose the relationship for security clearance purposes, because his lawyers told him he didn't have to.
+Max: And Jason's summary from the closed session was that Alice Huang had unsupervised access to Jensen's phone and computer at some point. And he was careful to say, that doesn't mean she hacked it. It means she had access.
+Lena: Right, and that came from reports about the closed session, so we can't check it directly. Jason also said Jensen told them he had no knowledge or evidence that she was a spy, and he wondered why he wasn't, quote, "read in."
+Max: And then they played a clip of Elizabeth Warren.
+Lena: Yeah, her closing statement. It's about Jensen saying he was "delighted" when Megaspeed was formed. And it ends with, "Congress is going to stop your company from endangering our national security."
+Max: Which Friedberg uses as exhibit A. We'll get there.
+Lena: And context that matters. Warren is expected to chair that committee in January, because Democrats won the Senate in the midterms. That's not formally announced yet, but it's widely reported.
+Max: So this isn't a one week story.
+Lena: Not at all. At the end of Thursday's hearing, the committee voted to let the chairman subpoena Commerce Secretary Howard Lutnick if he doesn't show up on December seventeenth. And they signaled they might subpoena Nvidia's board members too.
+
+Max: Okay, so Jason goes to Sacks first. Was bringing Jensen back in the interest of America in the A I race, or was it overreach?
+Lena: And Sacks has a line I actually liked. Jensen made a chip so good that Washington wants to export control it.
+Max: That's a good line.
+Lena: It's a good line. But he's careful. He says that doesn't give anyone permission to break export controls, if he did, and Jensen denies it, and we need to see evidence.
+Max: But his main point is, Nvidia is one of the most strategic companies in the A I race. If it gets destabilized without its founding C E O, the only winner is Huawei. And he points out that when Jensen came back, Nvidia's market value went up by a trillion dollars in one day.
+Lena: Close. The reporting says the stock jumped about thirty one percent that Monday, from roughly three trillion dollars of market value to about four trillion. So a bit under a trillion added. Biggest one day gain since twenty oh three, according to Business Insider.
+
+Max: Call it a trillion. I'm rounding for Sacks.
+Lena: I'll allow it. And then Sacks says Trump posted that day that the Senate should do its inquiry, "be fair, be tough, be concise," and if no crime is proven, let him go back to work.
+Max: And Sacks says, that's the answer. That's what's in the interest of the country.
+Lena: One update the besties couldn't have had. They taped Thursday. On Friday, Nvidia stock fell about eight percent, to around a hundred thirty nine dollars a share, after the hearing coverage. One senator reportedly told Jensen, "I don't believe a single word that you say."
+Max: Oof. So the hearing did not help.
+Lena: The market did not love the hearing.
+
+Max: Since the besties only played the one Warren clip, let's fill in a few of the sharpest moments from Thursday, because they explain why the stock fell.
+Lena: The big one was the timeline. Senators kept asking what Jensen knew and when. He testified that Nvidia's general counsel put Megaspeed on the company's "no sell" list in June twenty twenty five, but he said he didn't recall when he personally learned about it.
+Max: And that's where Senator Ruben Gallego had the line everybody clipped.
+Lena: Right. Gallego pointed out that this was during the period of the relationship, and asked, basically, at no point did you roll over and say, hey, we just banned your company, what's going on?
+Max: Oof.
+Lena: And Jensen said he only found out "sometime later." He also said he met Alice Huang at a dinner for new cloud customers in late twenty twenty three, and that the relationship ran from late twenty twenty four to early this year.
+Max: And Warren went after an old interview.
+Lena: Yes. Back in November twenty twenty five, Jensen told Bloomberg Nvidia had found "no diversion" of its chips to China. Warren read that back to him and asked if chips were in fact being diverted when he said it. His answer was that, based on the investigations at the time, they didn't believe Megaspeed was diverting chips.
+Max: And she didn't love that.
+Lena: She asked if he was "the only C E O in the world who doesn't read front page stories about your own business." And when she pressed on whether his old statements were true, he said, "In the context of your question, the statement I'm making is truthful."
+Max: That's a lawyer sentence.
+Lena: That is a very lawyered sentence. And in fairness to Jensen, his written testimony was firm on the core point. He said he believes Nvidia has not sold restricted chips to any customer it believed was diverting them to China, and that diversion "will not be tolerated." Nvidia also announced tighter compliance and board oversight.
+Max: So the defense is, we didn't knowingly do it, and we're fixing the controls.
+Lena: And the attack is, you should have known, and you said things in public that turned out not to be true. That's the gap the next hearings will dig into.
+Max: And notice, none of that is about spies.
+Lena: None of it. Which is kind of Sacks's point, and kind of mine.
+
+Max: So, ten minutes in, and that's the factual part. Now the fun part, the arguments. Still to come, the encryption scare and Buffett, but first, this is the Sacks segment. He says there were always two tracks here. Two ops, as he put it.
+Lena: Track one, the smuggling.
+Max: The alleged smuggling. The Megaspeed investigation. Sacks says, we should get all the facts, nobody supports smuggling leading edge chips, and there should be an investigation.
+Lena: And track two, the honeypot.
+Max: The original allegation, going back to the New York Times story, that China's Ministry of State Security had basically recruited someone to entrap Jensen in a relationship and get access to secrets. And Sacks says the strong version of that story has fallen apart.
+Lena: And his evidence is a Wall Street Journal headline. He reads it on air. "No evidence China orchestrated Jensen Huang's affair, officials brief Congress."
+Max: And his point is, the Journal had been the second most aggressive outlet on the honeypot angle. So when they write that, it matters.
+Lena: Then one of the besties jumps in with a distinction I thought was useful. A spy is someone trained and sent out by the state, basically an employee. An asset is someone with a normal job who gets flipped and passes information.
+Max: And the point is, the story started with "spy" and has now moved to "asset."
+Lena: And Sacks says even that word, "alleged," is now doing a lot of work. If they were being honest, they'd say "potential" or "suspected" asset.
+Max: And then there's a really interesting exchange. Somebody asks Sacks, okay, but where did the spy story come from in the first place? And the answer, from one of them, is that according to reports it came from Marco Rubio and the China hawks inside the administration.
+Lena: And then the same voice actually defends the Times a bit. Says they didn't make it up out of thin air. They had credible sources inside the government, and they wouldn't run it without their i's dotted.
+Max: And Sacks's response is, that's exactly the problem. The Times is "laundering" the point of view of its anonymous sources without telling you there are other factions in the government who disagree.
+Lena: And he gives credit to the Washington Post and to C N N's Natasha Bertrand for reporting that there were different factions with different views.
+Max: And his big complaint is, the Times never does a correction. He says now they're writing pieces asking, well, what is a spy exactly?
+Lena: Okay, my push back. Two things can be true here. The Journal reporting does say officials found no evidence China orchestrated the affair. But that's not the same as saying there was nothing there. Even in Sacks's own telling, officials say she may have had contacts with Chinese intelligence.
+Max: He does say that.
+Lena: He does. And separately, Jensen confirmed at the hearing that the relationship overlapped with the period when Nvidia was looking into her company. Late twenty twenty four into early this year. So even if the honeypot story is weaker than first reported, the governance question is very much alive.
+Max: That's fair. And Sacks's question is a good one too, though. He asks, what turned a D O J investigation into an international incident? And his answer is, the spy narrative. Megaspeed was already under investigation. There were reportedly already indictments. The smuggling wasn't new. The sex and spy angle is what created the feeding frenzy.
+Lena: And that's a real media criticism. I just don't think it gets Nvidia off the hook on the smuggling question, which is what the senators actually spent their time on.
+Max: And honestly, Sacks agrees with that. He keeps saying, investigate the smuggling.
+Lena: He does. His beef is with the framing, not the investigation. Okay. I'm satisfied.
+Max: Wow. Mark the date.
+Lena: Don't get used to it.
+
+Max: So then Jason brings in Friedberg with a big framing. He says, if you believe we're on the cusp of superintelligence, and this is like the Manhattan Project, then losing any member of the super team is untenable for America.
+Lena: Jensen as Oppenheimer.
+Max: Basically. And Friedberg says, that's the wrong framing.
+Lena: Which I loved, by the way.
+Max: Of course you did. His argument is, the Manhattan Project and Apollo were government programs. Government funded, government run, one goal. Build a bomb. Land on the moon. A I is different. It's part of a decades long continuum, happening in the free market, driven by entrepreneurs.
+Lena: And then he takes a turn that's more provocative.
+Max: Yeah. He says A I is a real threat to the functioning of the state itself. Not just the U S government. The E U, the Chinese Communist Party, any modern state. Because it puts enormous power into the hands of individuals, who can do things without the government.
+Lena: And he says that's the real reason politicians are suddenly hostile. The state fears it.
+Max: And then he points to the hearing. He says a bunch of politicians who scoffed at the idea of an "A I race with China" months ago are now suddenly saying we're in one. Because now it fits the narrative to take out the guy and the industry.
+Lena: And that's where the Warren clip comes in. His read is, Warren and others want Congress to ultimately take influence over the models, the chips, the data centers, the whole stack.
+Max: He calls it a "seizure of private industry." And he says this is the opening gambit, the tip of the iceberg.
+Lena: Okay, so I'm half with him. The first part, that this isn't the Manhattan Project, I think is right and important. If you call something an existential race, you can justify almost anything. Skipping due process, firing people, bailing people out.
+Max: Bringing people back.
+Lena: Bringing people back! Exactly. That framing cuts both ways. But the second part, that the hearings are really a power grab for the whole A I stack, that's a theory about motives. And the more boring explanation is also available. A company's chips ended up in China, the C E O was in a relationship with the head of a company under investigation for that, and he didn't disclose it for his clearance. Congress was always going to hold hearings on that.
+Max: But do you think Warren wants more control over the industry?
+Lena: Oh, I think she says so out loud. That's not a secret. She's run on it for years. I just think you can explain these particular hearings without the grand theory.
+Max: And then Jason throws in one more thing. He says Trump has talked about not nationalizing Nvidia, but maybe the government owning a stake in it. Jason didn't add detail, and we didn't chase it down, so file that under "something Jason said."
+Lena: Noted. And then he goes to Chamath. And Chamath, I think, has the most interesting take of the whole segment.
+
+Max: So Chamath starts by saying the word "existential" is hyperbolic. There's lots of good stuff and lots of long tail bad stuff A I can do, it's like other software, just faster. And he doesn't think democracy fails in the next five years either way.
+Lena: Which, for the record, Max, puts him on my side.
+Max: Temporarily. Then he says, take the emotion out. Look at where the dispassionate money is voting. And then he uses a phrase I will not repeat in full, but the cleaned up version is, you can't undo some things.
+Lena: You can't unring the bell.
+Max: Let's go with that. His point is, the world of three weeks ago, where Jensen was "the king of the kings," doesn't come back, even with him back at the helm.
+Lena: And his evidence is a chart on the decoupling between stocks and bonds.
+Max: Right. He says the stock market has become mostly retail and momentum driven. That's not where the smart money is. The smart money is in credit. And he says credit spreads, basically the extra interest investors demand to lend to risky companies, went up after Jensen resigned and didn't come back down when he returned.
+Lena: And there is reporting that backs up the direction of that. C N B C had a piece the day after he came back saying his return actually fed A I credit market jitters, with default insurance costs and bond yields rising again around Nvidia backed A I financing.
+Max: So he's not making it up.
+Lena: The direction checks out. How big, and whether it's about Jensen specifically, that's his interpretation.
+Max: And then this is the bit I thought was really smart. He says, the key question isn't what happened inside Nvidia. It's what happened at Dell, at S K Hynix, at Samsung, at all the suppliers and manufacturers, between about November twelfth and November twenty third.
+Lena: The contingency planning.
+Max: Exactly. He says, in those two weeks, everyone who wasn't, his word, a moron, put together a plan for life without Jensen. Maybe a plan for less dependence on Nvidia. And then Jensen comes back. Do you just put that plan back on the shelf?
+Lena: Or do you start to hedge.
+Max: And he thinks the market is saying, we won't reward single source risk anymore. We want diversification. Like, if you're a model company, can you run on different kinds of chips at scale?
+Lena: I actually think that's the most durable point in the whole episode. Even if every allegation went away tomorrow, every big customer just got a very scary preview.
+Max: And then later in the segment, Chamath comes back with a bigger claim. He says Trump and Vance deserve a lot of credit, because the credit markets were, quote, "prepared to seize" that Sunday.
+Lena: And he calls it a Lehman style weekend.
+Max: Lehman style. He says without the intervention, you'd have seen people pulling credit lines, demanding repayment, some structured defaults. Not in a day, but a slippery slope.
+Lena: Okay, here I have to flag it. That's Chamath's read of the market that weekend. We couldn't find anything public that confirms a Lehman type seizure was imminent. The reporting shows credit was jittery. "Prepared to seize" is his claim.
+Max: Fair. And Jason backs him up with the history. T A R P, the auto bailout, the airlines. Presidents step in when things are about to collapse.
+Lena: And Jason also says, and I'm quoting the spirit here, you can loathe what Jensen did, the "stupidity" of dating someone who works at a customer, all of it, and still believe the president has to keep the economy stable.
+Max: Which is a pretty honest way to put it.
+Lena: It's honest. I'd just note the tension. Chamath says "existential" is hyperbole, and then describes a possible Lehman moment that only the president could prevent. Those are two different moods.
+Max: He contains multitudes.
+
+Max: Quick reset, because we're about twenty minutes in. So far: Jensen got grilled, the spy story is wobbling, Friedberg thinks it's really about state power, and Chamath says the bond market hasn't forgiven anybody.
+Lena: Still to come, Sacks's chip policy history lesson, the encryption panic, a caller, and Buffett.
+Max: But first, the Bank of Jensen.
+Lena: Jason's phrase.
+Max: Jason's phrase. He puts up a chart from AlphaSense, one of their sponsors, generated by its A I agent. It shows Nvidia's startup investing. He says Nvidia was the lead or co lead in thirty eight rounds, and has invested in a hundred and eighty seven companies across two hundred and twenty four rounds.
+Lena: That's a sponsor's chart read on air, so treat the exact numbers as theirs. But the broad point isn't controversial. Nvidia has been one of the most active investors in A I startups.
+Max: And Jason's argument is, you can call those deals circular, Nvidia invests in a company that then buys Nvidia chips, or you can say Nvidia was incredible at finding winners and powering them with cash and chips.
+Lena: And we've talked about the circular criticism before. Both things can be true.
+Max: And then the open source angle. Jason says he's been asking for months why Jensen was pouring so much into open source. And he says he thought Jensen was going to be the open source champion for America.
+Lena: And this week, another one showed up.
+Max: Right. Jason says Jeff Bezos posted about Amazon's new open model and Amazon's chips. And that checks out on the Amazon side. On Monday, December first, Amazon released Ergo. It's their first open weights model, a big one, over a trillion parameters, and they're pitching it as fast on their own Trainium chips.
+Lena: Small but real correction. Ergo is open weights, not fully open source. You can download it and run it yourself, but that's not the same as publishing everything about how it was made.
+Max: Noted. And then Jason opens "conspiracy corner."
+Lena: The theory being, Jensen was the open source champion, so he became a target for the frontier labs, especially Anthropic, which has argued for tighter rules, plus the China hawks.
+Max: And Jason's careful to call it a conspiracy theory floating around the web. He's asking Sacks, not asserting it.
+Lena: And Sacks doesn't really bite on the conspiracy. But he says something more interesting. He says the China hawks in Congress correctly understand that open source is one of the only areas where the U S is actually behind China.
+Max: The Chinese open models have been really strong.
+Lena: And he says most of the hawks would actually like an American open source push. And then he says, guess who the deep pocket funding that was? Nvidia.
+Max: So the irony is, destabilize Nvidia, and you might hurt the very thing the hawks say they want.
+Lena: It's a good point. And it's a funny week for it, because the same week, Amazon put out an open weights model. So maybe the champion role doesn't depend on one company.
+Max: That's actually Chamath's diversification point again, from a different angle.
+Lena: Everything this week is Chamath's diversification point.
+
+Max: So then Jason asks Sacks a direct question. Are you a China hawk? Because you used to argue, let's sell them older chips, get them on Nvidia's software.
+Lena: And Sacks says, yes, I'm a China hawk, but as a realist.
+Max: Great power competition. The U S and China are the two most powerful countries, so we're in a vigorous security and economic competition, and he wants America to be the strongest and richest. He says that's why the administration made "win the A I race" its central framing.
+Lena: And he takes a shot at the Biden administration. He says in twenty twenty four most people thought China was two to three years behind in models, and then in the first week of the Trump administration, DeepSeek came out and people realized it was more like six months.
+Max: DeepSeek was actually January twenty twenty five, so yes, that first week. And then the history lesson. And this was genuinely useful, I think.
+Lena: It was. Okay, the Sacks version. Back in twenty twenty two and twenty three, the Biden administration put export controls in place, and he calls it a bipartisan agreement. No leading edge chips to China. But older, deprecated chips were allowed.
+Max: And the controls were only on the physical chips. So Chinese companies could still rent computing power in data centers in Malaysia, Singapore, even the U S. Remote access.
+Lena: And then Sacks cites Gina Raimondo, Biden's Commerce Secretary, saying Nvidia "can, will and should" sell deprecated chips into China. That's from a Reuters piece back in December twenty twenty three, and it's linked in the episode notes.
+Max: And Sacks leans hard on "should."
+Lena: He does. And his reasoning is, the bipartisan belief back then was that if Nvidia took market share in China with older chips, it would slow down Huawei's scale up. And also, we still need things from China. Rare earths. China has cut off access before.
+Max: And he quotes Treasury Secretary Bessent. De risk, don't fully decouple.
+Lena: And then the timeline. He says Biden approved the H twenty chip for China with no license and no limit. The Trump administration tightened that, licensed and limited, with a fee. Then a similar policy for the H two hundred, which was cutting edge in twenty twenty three but two generations old by the end of twenty twenty five.
+Max: So his punchline is, the Trump policy was largely continuous with the Biden policy, and Democrats are now trying to memory hole that.
+Lena: And my fair minded note is, the outline he gives matches what was public at the time. Where people disagree is not whether older chips were allowed, it's whether Nvidia's customers followed the rules, which is the Megaspeed question.
+Max: Agreed. And then the twist. China doesn't even want the chips.
+Lena: Right. Sacks says there are something like six hundred thousand H two hundreds sitting at a dock in Hong Kong, and Beijing won't approve them.
+Max: And that matches a Reuters exclusive from early November. Almost six hundred thousand H two hundreds stuck in Hong Kong waiting for import approval.
+Lena: And Sacks's explanation is that Beijing wants to protect Huawei as its national champion. He says Huawei's Ascend chip production could be around one and a half million this year, citing estimates from groups like I D C.
+Max: We couldn't confirm that particular estimate, so treat it as his number.
+Lena: And then his conclusion. He says the whole deprecated chip idea is dead. Nobody can agree on it anymore, it's too politicized, and if you approve an older chip the other party calls it treason. So the de facto policy is no leading edge chips and no older chips.
+Max: No chips to China.
+Lena: And he says he's fine with that. And then he points out one more change. Last month, the Commerce Department closed what people call the cloud loophole.
+Max: That checks out. The rule was published in the Federal Register on November nineteenth. Overseas data centers now need a license to rent large amounts of advanced chip computing to companies headquartered in China and a few other countries. Existing providers have until mid February to apply.
+Lena: And Sacks makes the point that the Biden administration never closed that one. Which is true. So his whole argument is, the policy has tightened, and he's comfortable with that, he just doesn't want people pretending the old rules were the new rules.
+Max: I think that's his most persuasive segment of the episode, honestly.
+Lena: It's his best segment. I'll give him that.
+
+Max: Okay, so then Jason makes his case. And it's a passionate one.
+Lena: Jason is the bull this episode. You'll love him.
+Max: I do love him. He says, put aside your politics and your hatred of billionaires for a second. Jensen is singular. Nvidia would continue without him, like Apple continued under Tim Cook, but it wouldn't be as innovative.
+Lena: And he says he does believe it's an existential race. Not end of the world, he says his "p doom" isn't a hundred or even ten. But what we've seen in the last sixty days, math problems getting solved, cryptography warnings, means this stuff is moving very fast.
+Max: And if China gets to superintelligence first, they get the benefits in energy, weapons, the economy.
+Lena: And Sacks agrees with that part. He says, we just have to beat them there. And then he says, and we are winning.
+Max: He says China's share of global compute has gone from about twelve percent to eight percent over the last few years. We couldn't verify that number, so it's his.
+Lena: And then Sacks pivots to what he calls hypocrisy. If chips are a national security issue, why did everyone spend the midterms demonizing data centers?
+Max: And Jason drops a stat. He says, "We just killed forty out of forty one data center projects."
+Lena: And that's roughly right, with a nuance. On election day, November third, there were forty one local ballot measures about data centers, and Ballotpedia says voters sided with limiting data center development in forty of them. So it's ballot measures, not necessarily forty projects killed outright.
+Max: Still. Forty out of forty one is a wipeout.
+Lena: It's a wipeout. And Sacks says more Democrats than Republicans, though he admits both parties did it. He says the president at least defended the build out.
+Max: And Jason's compromise is actually pretty reasonable. No leading chips to China, no older chips either, keep the remote access rule, and then go back to building data centers here, and push through some of the "not in my backyard" objections.
+Lena: And then Jason says Trump will go down as the greatest president in history for business.
+Max: And he says even if China just beats us economically, autos, aerospace, biology, agriculture, they could run the table.
+Lena: And Chamath says, I think that's hyperbolic.
+Max: The cancer vaccine thing.
+Lena: Yes. Chamath's pushback is really good. He says, say you want a new cancer vaccine. Superintelligence doesn't just hand it to you. You still need careful studies in living bodies, and A I won't speed those up much, and doing it one off for individual patients doesn't scale. So the idea that superintelligence shows up and China cures every disease and we don't, he says, just isn't true.
+Max: I'd push back a little. A I can help a lot with picking which experiments to run.
+Lena: Sure, but he's right that the bottleneck in medicine is the physical world. Biology doesn't run at G P U speed.
+Max: And then Jason pivots to the example that actually works for his argument. Cryptography. He says, whoever breaks cryptography first wins a very big prize.
+Lena: And Chamath says, "I think cryptography is already broken."
+Max: Which is a hell of a thing to say casually.
+Lena: And he says there have been back doors for years, and people are only now becoming aware of it.
+Max: Which is the perfect bridge, because that's the whole third act.
+Lena: And it's the one that touches everybody's bank account.
+
+Max: Okay. Reset. We're about half an hour in. We've done Jensen. Now the story I think is the biggest one for normal people. The encryption panic.
+Lena: Let's be careful and do this in order, because there's a lot of noise.
+Max: Go.
+Lena: Monday, November thirtieth. Anthropic publishes four A I assisted math papers about lattice cryptography. That's the math behind the new "post quantum" standards, the ones that are supposed to be safe even against future quantum computers. The standards have names like M L KEM and M L D S A.
+Max: And Friedberg describes this on the show. He says Anthropic showed there may be a way, with a quantum computer, to attack the very standards everyone was planning to move to.
+Lena: And the key word, which Friedberg uses himself, is "galactic." That's actually in the paper's title. It means the algorithm works in theory, but the amount of computing it needs is absurd. A group of outside cryptographers who reviewed it said that even under assumptions favorable to an attacker, it's far beyond anything practical for today's standards. Anthropic itself said it has no real world consequences for today's systems.
+Max: So step one is theoretical.
+Lena: Step one is theoretical. Step two, Wednesday, December second. The N S A, the cyber agency C I S A, and the White House cyber office put out a joint statement. It says frontier A I models have solved some extremely hard math problems, and that A I companies have disclosed, quote, "discoveries that impact the security of some cryptography currently in use."
+Max: But also.
+Lena: But also, same statement, their assessment is that this does "not present an immediate and widespread threat." And the N S A separately told national security systems to accelerate the move to post quantum encryption right now.
+Max: And then step three. The big tech companies.
+Lena: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle put out a short joint statement backing the guidance. There was a funny wrinkle where SpaceX was listed on some versions and not others, and Elon said he missed the request.
+Max: Of course he did. And then the quote Jason reads on the show. Matthew Prince, Cloudflare's C E O.
+Lena: "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet." And he says it's urgent to move to post quantum, "maybe more appropriately called post A I," standards.
+Max: And when someone asked him which systems, he reportedly said, assume anything that uses R S A or elliptic curve cryptography.
+Lena: Which is basically most of the internet's locks today. Websites, software signing, and Bitcoin.
+
+Max: And on the show, someone jokes, "just trust the experts, J Cal."
+Lena: And Jason says, well, we've got an expert. Friedberg.
+Max: And Friedberg is really careful here, which I appreciated. He says, to be really clear, nothing has been published showing that A I companies have broken the standard cryptography we use on the internet.
+Lena: Which matches everything public. So why the panic? Friedberg says there are rumors of unpublished research on faster ways to factor numbers, which is what R S A depends on.
+Max: And then he says OpenAI earlier in November asked everybody to pause research on cracking cryptography.
+Lena: Okay, small correction there. What was reported is narrower. On November twelfth, OpenAI's chief research officer told OpenAI's own staff not to point its models at math that could break cryptography. That's an internal policy, not a request to everybody. There were separate reports that the N S A asked OpenAI and Anthropic to pause or tightly control that kind of work.
+
+Max: So inside OpenAI, not the whole industry.
+Lena: Right. Still a big tell, honestly. You don't put that rule in place unless you think you're close to something.
+Max: And then Chamath's position, which he repeats a few times. He says cryptography is already broken, there have been back doors for years, and what's changing is people's awareness.
+Lena: And I want to flag that clearly. That's Chamath's opinion. There's no public evidence that R S A or elliptic curve encryption has been broken. The government statement says the opposite, no immediate and widespread threat. Back doors in specific products have existed, that's real history. "Cryptography is broken" as a blanket statement is not something anyone has shown.
+Max: But the agencies did tell people to move fast.
+Lena: They did. And it's worth saying this didn't come out of nowhere. Back in June, the president signed an executive order to speed up the move to post quantum encryption. What's new is the "A I discovered something" part.
+Max: And what do they tell people to do if they can't upgrade yet?
+Lena: The N S A guidance, as reported, suggests bigger versions of the existing methods, like three thousand seventy two bit R S A keys, as a stopgap. And Cloudflare published a post titled, basically, post quantum cryptography is still safe, saying the Anthropic research doesn't affect systems in use.
+Max: So Cloudflare's company blog says the new locks are fine, and Cloudflare's C E O says hurry up and install them.
+Lena: Which is consistent, actually. The new locks are fine. The old locks are the worry.
+Lena: And that's the honest middle. Not broken, but the people who know the most are telling everyone to change the locks, and they're not saying exactly why.
+
+Max: So how did we get here? Friedberg walks through what he calls the run of A I math results, and it's wild.
+Lena: And he starts with a good explanation of why math is special. You can check a math answer entirely on a computer. You don't need a lab or a clinical trial. So A I agents can try thousands of ideas and test them.
+Max: And the big category is complexity. How many steps does it take to solve a problem, and how fast does that grow as the problem gets bigger. If it blows up exponentially, some problems are basically impossible. You'd need a galaxy sized computer.
+Lena: And what's happening, he says, is A I is finding better algorithms for some of those problems.
+Max: So his list. He mentions the Navier Stokes result they covered back in September. Then the exponential time hypothesis.
+Lena: That's OpenAI's paper from October. It claims an algorithm for 3 SAT, a classic hard problem, that runs faster than exponential time, which would refute a conjecture computer scientists have leaned on for decades. Independent computer checks of the formal proof have passed, but a full expert review was still pending as of the latest write ups.
+Max: Then the Riemann hypothesis. Friedberg says the A I proved it in a hundred seventy five thousand page proof.
+Lena: The Riemann claim is real, and it's huge. It came from an Anthropic mathematician working with Claude in November. The page counts floating around vary. Friedberg said a hundred seventy five thousand. Some reports put the human readable version at more than two hundred fifty thousand pages. The computer checked version has been independently verified, but humans are still working through it.
+Max: Which is the bizarre part. The proof is checked by a machine, but no human fully understands it yet.
+Lena: That's genuinely new in the history of math.
+Max: And then the matrix one. Friedberg says on November twenty fifth, OpenAI showed that multiplying matrices takes the size to the nine fourths power, two point two five, and you learn in college it's the third power.
+Lena: And here I want to be a bit careful, because this is the one that's easy to over read. The paper, dated November twenty fourth, claims the matrix multiplication exponent is exactly nine fourths. The new shock is that it also proves you can't do better than that. A lower bound. Scott Aaronson said that part was the bigger surprise.
+Max: But Friedberg says it changes how all G P Us run.
+Lena: That's where I'd pump the brakes. Researchers have known since the late nineteen sixties that you can beat the third power in theory. These are asymptotic results. Nobody, including OpenAI, is claiming a practical speed up for the chips in your data center tomorrow.
+Max: So it's a theory breakthrough, not a performance breakthrough.
+Lena: For now. And then Friedberg mentions something about transforms the same week.
+Max: That's the Fourier transform paper. Another OpenAI manuscript claiming tight bounds on the steps needed for one of the most used tools in computing.
+Lena: And then the blog post. Scott Aaronson, one of the best known quantum computing researchers, who worked at OpenAI for a while. His post was literally titled with the same four letter word four times.
+Max: It's the most honest headline of the year.
+Lena: And one of the besties says he and Aaronson were suite mates at Clarkson University in Potsdam, New York, when he was sixteen and Aaronson was fifteen. Aaronson was on his computer all year, and the bestie was, quote, "at the bar."
+Max: Which bestie?
+Lena: The transcript doesn't make it clear, so we're not going to guess. He says he'll reach out and see if Aaronson wants to come on.
+Max: That would be a great episode.
+Lena: It would. And one more thing from Aaronson's post that matters for this story. He wrote he's virtually certain from multiple sources that the labs are sitting on bombshells in cryptography, but he's much less sure what they are, and he didn't want to spread rumors.
+Max: So even the guy closest to it is saying, something's coming, I don't know what.
+Lena: Exactly. Which is why the government statement reads the way it does.
+
+Max: And it's not just OpenAI and Anthropic. Google put out its own batch the same week.
+Lena: Right. Google Research posted six papers on November twenty fifth from an A I system it calls Cogentic, running on Gemini. One of them is about factoring large numbers, which is exactly the thing R S A depends on.
+Max: So that's the scary one.
+Lena: It sounds scary. But Aaronson, asked about it in his comments, said it was a big theoretical result, but "nothing of practical relevance for cryptography." The proven speed is far worse than the methods people already use in practice.
+Max: And there was another one I saw. Google DeepMind agents re ran a known attack on a smaller R S A key.
+Lena: Yes, a ten twenty four bit key, using a published method. The authors said it doesn't threaten the twenty forty eight bit keys most systems use. So again, interesting, not an emergency.
+Max: So a lot of the actual papers are, impressive, theoretical, not immediately dangerous.
+Lena: That's the pattern. And the other pattern is that nobody can keep up with the reading. OpenAI calls its manuscripts "raw research data," and it pulled three of them back in October after a sign error broke an argument.
+Max: That's a pretty important footnote.
+Lena: It is. And there's been a backlash too. The physicist Michael Nielsen took down his free deep learning textbook in protest, calling the labs' behavior "extraordinarily reckless." And Donald Knuth paused error reports on his books because readers using A I were flooding him.
+Max: That's my favorite detail of the week. Even Knuth is overwhelmed.
+Lena: So my take is, the speed is real. But the checking hasn't caught up, and in math, the checking is the whole point.
+Max: My take is, the Lean checks are a kind of checking. The computer verifies every step.
+Lena: For what's actually formalized, yes. But some of the computer checked versions cover less than the papers claim. The matrix result, for example, is checked in a narrower setting than the headline.
+Max: Fine. So "verified" comes with an asterisk.
+Lena: Everything this week comes with an asterisk.
+
+Max: Okay, quick breather. Still to come, P versus N P, whether Bitcoin survives, and Buffett's stories. But first, we've got a caller. Wanjiru is a made-up character for the show. In our little fiction, she leads the cryptography migration team at a big mobile payments network in Nairobi. Wanjiru, welcome.
+Wanjiru: Thank you! Invented, yes. But I promise my headaches are realistic.
+Lena: Okay. First question. Should a normal person be scared this week?
+Wanjiru: Scared, no. Paying attention, yes. The official statement said there's no immediate, widespread threat. Nobody has shown that the encryption on your banking app is broken. What changed is the clock. The people who maintain the internet's locks were just told to hurry.
+Max: Chamath says just assume it's broken. Is that crazy?
+Wanjiru: As a personal philosophy, it's dramatic. As an engineering posture, it's not crazy at all. We call it "assume compromise." You design so that if one lock fails, the house doesn't fall. But you don't stop locking the door.
+Lena: So what does "move to post quantum" actually mean for a company like yours?
+Wanjiru: Step one is boring. Inventory. You'd be amazed how many companies don't know where all their encryption lives. Every app, every server, every card terminal, every vendor. The N S A guidance literally starts there.
+Max: And step two?
+Wanjiru: Find the things you can't easily update. Firmware. Hardware that checks signatures when it boots up. A payment terminal in a shop in a small town might be in service for many years. If its trust is baked into a chip, you can't patch that with an email. The guidance calls those out specifically, and they're my nightmare.
+Lena: And there's this "harvest now, decrypt later" idea.
+Wanjiru: Yes. Someone can record encrypted traffic today and wait until they can read it. So for anything that needs to stay secret for a long time, health records, government data, the deadline isn't when the attack arrives. It's now.
+Max: But wait. Anthropic just showed a theoretical attack on the post quantum standards. So why move to them?
+Wanjiru: Ha. Good question, and I've heard it in three meetings this week. The outside reviewers said that attack is galactic. Far, far beyond practical. Meanwhile the old systems are the ones the warnings are about. So you move. And you build what we call crypto agility, meaning you can swap algorithms again later without rebuilding everything.
+Lena: Is that realistic?
+Wanjiru: It's expensive. And it takes years, not weeks. Many teams run old and new methods together for a while, a hybrid, so if either holds you're still safe. That's the sensible path.
+Max: Last one. What about Bitcoin?
+Wanjiru: I knew you'd ask. I run payments, not crypto. But the general point is that blockchains use the same family of signature math that was named this week. Changing that means changing the network's rules and getting people to move to new keys. That's a coordination problem as much as a math problem.
+Max: Wanjiru, thank you.
+Wanjiru: Thank you both. And please, update your phones.
+
+Lena: "Don't stop locking the door." That's the line.
+Max: And the payment terminal in a small town. That's the stuff nobody thinks about.
+Lena: It's always the boring box in the corner.
+
+Max: Okay, so back to the besties. Friedberg's big implication is that all software becomes cybersecurity.
+Lena: Explain that.
+Max: He says the idea of software as a thing you buy, install, and upgrade once in a while is over. Software will be generated and remade continuously by A I systems. Because if it sits still, A I agents will find ways to exploit it. So the core of software becomes security. Constantly moving, constantly changing the encryption.
+Lena: That's a big claim, but it lines up with what the security people have been saying for weeks. Patch windows collapsing, that sort of thing.
+Max: And then he gets philosophical. What happens in a world without encryption? He mentions a short book, "The Transparency Society," by the philosopher Byung-Chul Han. The argument is that a fully transparent society becomes a control society.
+Lena: And Friedberg's counterpoint is abundance. He calls it the Star Trek replicator. If robots and software can make anything we want, it's not a fixed pie anymore, and maybe control matters less.
+Max: And one of them chimes in, "the infinite pie factory."
+Lena: Somebody should trademark that.
+Max: And then somebody asks, do you think P equals N P? And one of them says, yeah, I think it does.
+Lena: Okay, let's explain this one, because it came up a lot. P versus N P asks, roughly, if an answer is easy to check, is it also easy to find? Chamath's example is good. Checking that Friedberg signed a message is quick. Forging his key is basically impossible. If P equals N P in a practical way, a lot of that asymmetry could collapse.
+Max: And Friedberg's explanation is that the question is whether every problem can be computed in a reasonable amount of time.
+Lena: Small correction. Friedberg says N P means "non polynomial." It actually stands for "nondeterministic polynomial time." It's a common slip, and his broader point stands. But here's the bigger twist. Scott Aaronson, in that same blog post, said he now feels a proof that P does not equal N P is not far.
+Max: Wait. So the expert leans the other way.
+Lena: The expert they cited leans the other way. If P doesn't equal N P, that's actually comforting for cryptography in principle, though it doesn't save any particular system.
+Max: Okay. Then Chamath gives his full position. Cryptography isn't mostly broken yet, but "we're on the road." So behaving as if it's broken is the better risk adjusted position.
+Lena: And he describes his own setup. He says it takes nineteen manual signatures for his team to send a wire. And he doesn't even know the P I N for his A T M card.
+Max: Which is either the most secure or least secure thing I've ever heard.
+Lena: And he says he wonders if we should just live in a post encryption world of transparency. Keep your life simple.
+Max: And one of them jokes that what Chamath says in the group chat versus on the podcast is only about fifteen percent different.
+Lena: And then Friedberg brings up the other side. Information wants to be free, the old Wired idea, democratize information. But you lose privacy. You lose what that book calls "the backstage," the space where you can think before you show up on stage.
+Max: And then one of them says only non normies care about privacy. Normal people go home, have dinner, watch football, nobody's hiding anything.
+Lena: Okay, that's where I get off the bus. Privacy isn't just for weirdos. It's for the abuse victim hiding an address, the journalist's source, the person with a health condition, the small business with a trade secret. And it's for your bank balance. "Nobody cares about you" is true until somebody does.
+Max: I mean, Friedberg kind of agrees with you. He says the scary question is how you secure property rights if everything can be read or changed.
+Lena: Right, how do you prove you own your house?
+Max: And then someone jokes about squatting in Sacks's house, and somebody says he's bringing the fifty cal.
+Lena: Peak All-In.
+Max: Friedberg, as best we can tell from the transcript, lays out two paths. One where A I makes software self healing and more secure than ever. The other is the final scene of Fight Club, where everything resets.
+Lena: And then, a bit later, the same thread lands on something I like. Humans will value humans more. The handmade coffee. Live experiences. Time together.
+Max: And Chamath's closer is the cost of computing chart. He says if aliens asked him to explain our society, he'd show them that chart. It's why Nvidia's worth about four trillion dollars, why the labs exist, why these math problems are falling.
+Lena: And his conclusion is, assume P equals N P, assume cryptography is basically hacked, protect yourself. Which, as a slogan, Wanjiru would probably say, "assume compromise, keep locking the door."
+
+Max: And then the last question of the episode, from Jason. Does Bitcoin go to zero?
+Lena: Big question to end on.
+Max: And Jason says he's been tweeting for something like a decade, how come Bitcoin hasn't been hacked? It's the biggest bounty in the world. Is it really that good?
+Lena: And he asks Chamath, are we at the point where it gets hacked?
+Max: And Chamath says, he used to think it was a small possibility, and now he thinks it's a moderate possibility. And then he says Bitcoin's price behavior tells you the smart money is now on "when, not if."
+Lena: Okay, let's put numbers on that. On Thursday, the day after the warnings, Bitcoin fell about twelve percent in a day, to roughly fifty one to fifty three thousand dollars, which the Guardian said was its lowest level in about two years.
+
+Max: So the market definitely flinched.
+Lena: It flinched. But "when, not if" is Chamath's reading of the price. The officials said there's no public evidence Bitcoin's security has been broken. The real issue is the one Wanjiru flagged. Bitcoin signatures use elliptic curve cryptography, the same family Matthew Prince told people to assume is affected. Moving to new signature schemes means changing the network's rules and getting people to move their coins to new keys.
+Max: And that's hard for a decentralized network.
+Lena: Very hard. Who coordinates it? What about coins whose owners have lost their keys or are gone? Those are real problems, and they're why the price dropped. But a price drop is fear, not proof.
+Max: I'll give the bull case, because somebody has to. Bitcoin has survived a lot of "this is the end" moments. And the developers have been talking about post quantum signatures for years. If the threat is real and gradual, it can upgrade.
+Lena: "Can" is doing a lot of work there.
+Max: "Can" is doing the same amount of work as "alleged" was doing for Sacks.
+Lena: Fair. And then Jason wraps it. "Episode three hundred coming up."
+Max: Three hundred episodes. That's a lot of besties.
+Lena: But before the sign off, we skipped the very start of the episode, and it's the part that'll stay with me. Buffett.
+
+Max: So this is how they actually opened the show. Warren Buffett died on Tuesday, December first, at ninety six. Berkshire announced it that evening.
+Lena: And for context, he'd already handed over the C E O job to Greg Abel at the end of twenty twenty five, and stepped down as chairman in September. His son Howard is chairman now.
+Max: And the besties had real stories, because they met him.
+Lena: Sacks starts with the numbers. He says Buffett averaged about twenty percent a year for decades, and somebody chimes in with "nineteen point nine over sixty four" years, while the market did around ten.
+Max: And C N B C's obituary says the same thing, nearly twenty percent compounded a year, almost double the S and P five hundred. Which means roughly twice the yearly return, for six decades.
+Lena: Compounded. That's the part that breaks your brain.
+Max: And then Sacks makes an interesting point. He says, and he stresses it's not a criticism, Buffett made his money betting against disruption. He wanted companies that could be run by monkeys, because one day they would be.
+Lena: The famous version is "a business so good an idiot can run it, because sooner or later one will."
+Max: Right. And Sacks says if you look at the world's richest people, it's basically all tech founders and Warren Buffett. He's the one who got there avoiding tech. And only late did he buy into Apple and Google, because by then Sacks thinks Buffett saw them as basically undisruptable.
+Lena: Durability. That was the whole game.
+Max: Then Chamath, and this was genuinely moving. He says Buffett was an absolute hero of his. So much so that he was afraid to go to the lunch they had with him, because he worried that meeting your hero ruins the image you built in your head.
+Lena: And he says he was nervous and didn't say much.
+Max: But the thing Buffett said that stuck with him most is, find your passion and your core competence, and never deviate. And what someone else's is, is not yours.
+Lena: And Jason connects that to Buffett's "circle of competence." Know what you know, and know when you're wandering outside it.
+Max: And then Friedberg, who says he'd had several meals with Buffett. He compares him to the sushi chef in "Jiro Dreams of Sushi."
+Lena: I love that.
+Max: A man who mastered his craft, was humble about it, didn't live a life of luxury, and just loved the work. And Friedberg says Buffett doesn't get enough credit for the annual meeting, the "Woodstock of capitalism," which got a lot of regular people to buy one share and learn about owning a business.
+Lena: That is a real legacy. A lot of people learned what a stock actually is from those letters.
+Max: And then they read some of the classic quotes. "It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price." And one of them points out Buffett credited Charlie Munger with pushing him toward that.
+Lena: And they talk about the shift. Early Buffett was almost like a hedge fund, hunting for cheap deals. Munger pushed him toward holding great companies for decades.
+Max: And then one of them tells the Berkshire origin story, which is a great one. Berkshire Hathaway was a textile mill. The boss agrees on a tender offer at eleven fifty a share, and then the official offer shows up an eighth of a dollar lower.
+Lena: An eighth of a dollar!
+Max: And Buffett was so annoyed at getting chiseled that he started buying the stock and took over the company instead. And the bestie telling it says Buffett kept the actual letter, framed, on his wall.
+Lena: That's the legend, and it's broadly how Buffett himself told it. The most expensive eighth of a dollar in history.
+Max: And then Sacks says he likes their style of investing better. Not saying they're better than Buffett, he's careful. But in venture, you don't care about beating earnings by two cents. It's huge or zero, and one winner pays for everything.
+Lena: The power law. The exact opposite of Buffett.
+Max: And then Chamath says something kind of profound, in a blunt Chamath way. In ten or fifteen years, very few people will say Buffett's name, and nobody will remember how much he was worth. So if you're not having fun the way you define fun, you're losing.
+Lena: And one of them jokes that nobody will remember that he made a hundred fifty seven point two billion dollars.
+Max: Which is weirdly specific. And then the episode takes a detour into Jason's hotel room.
+Lena: Oh, the hotel room.
+Max: Jason's taping from a hotel, and the others start, in his words, "suite shaming" him. He insists he had a suite, then downsized when his family left. Someone uses a Buffett line on him, "price is what you pay, value is what you get," and says the price he paid was zero and so was the value.
+Lena: And Jason claims the hotel keeps upgrading him every time he gives it a shout out.
+Max: Nobody believes him.
+
+Lena: And then there's a moment with the old lunch photo. Sacks zooms in on a name tag and realizes that the condition for that lunch was that people would consider donating to Hillary Clinton's campaign.
+Max: And he says, oh, so that's how he ended up in the F E C records as a Hillary donor, which the media has pointed out for years.
+Lena: Mystery solved.
+Max: And then Sacks asks the provocative question. Would Buffett have been as universally loved, especially in the press, if he'd been a Republican?
+Lena: And the answer around the table is basically no.
+Max: One of them says he'd have been called a "rapacious capitalist." But someone else adds nuance. It was a different era. A Clinton era Democrat was a moderate, pro worker, pro middle class, and they argue that's closer to what Republicans say they stand for now.
+Lena: My view, it's an untestable question. Buffett earned trust over sixty years of plain spoken letters, and he gave away more than sixty billion dollars. You can believe the press would have treated a Republican Buffett differently and still think most of his reputation was earned.
+Max: I'm with you. And honestly, the Chamath advice is the part I'll remember. Find your thing. Don't deviate. Have fun.
+Lena: That's a good last lesson.
+
+Max: Okay, let's wrap. What should people watch for?
+Lena: On Jensen. December seventeenth, Commerce Secretary Lutnick is supposed to testify before Senate Banking, with a possible subpoena if he doesn't show. And the committee hinted at subpoenas for Nvidia's board.
+Max: And for me, Chamath's diversification point. Watch what the big customers and suppliers say. If you hear more about running on different kinds of chips, that's the hedge he's talking about.
+Lena: On encryption. Watch whether any lab says publicly what it disclosed to the government. Right now the warning is loud and the details are missing. That gap is where the fear lives.
+Max: And whether the math claims hold up. Expert reviews of the matrix and Riemann papers, the exponential time result.
+Lena: And Bitcoin. Whether there's any serious movement on a post quantum upgrade plan, or just more price swings.
+Max: My bull take for the week. The besties are right that the pace of discovery is unlike anything we've seen. Proofs that would have been career defining are showing up in batches. That's thrilling.
+Lena: My skeptic take. Thrilling and checked are not the same thing. Right now the government says "no immediate threat," the experts say "something's coming," and the loudest voices say "it's already broken." Only one of those has evidence behind it, and it's the boring one.
+Max: The boring one usually wins.
+Lena: And Buffett would tell you, the boring one compounds.
+Max: That's the show. Episode three hundred is next week for the besties, so we'll see you then.
+Lena: Change your passwords. Update your phone. And maybe call your hero before it's too late.
+Max: See you next week.

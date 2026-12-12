@@ -1,0 +1,414 @@
+Sam: Nora, Google's smart glasses went on sale this week. Warby Parker frames, Gemini built in, three hundred ninety-five dollars to start.
+Nora: And three days earlier, David Pierce predicted on the Vergecast that the whole idea of smart glasses is going to die.
+Sam: Talk about timing.
+Nora: Somebody check his calendar.
+Sam: So that's where we start. Then, Apple is apparently building a robot lamp. Like the Pixar lamp. With a screen.
+Nora: Amazon says it's coming for your pocket. And Mark Gurman and John Gruber had the week's loudest argument about whether Apple should throw out iOS.
+Sam: Hype versus Reality on the MacBook Neo, nine months later. A caller asking if a sixteen-hundred-dollar Motorola is worth it.
+Nora: A Motorola. In 2026.
+Sam: I know! And to close, a delivery robot that crawls out of the van and climbs your porch steps.
+Nora: Like a dog.
+Sam: Like a very polite box dog.
+Nora: I have so many questions.
+Sam: Welcome to the Signal and Noise Tech Digest. I'm Sam.
+Nora: I'm Nora. Our window is last Sunday through this morning. Quick hits first.
+
+Sam: Bzzt. Good news for anyone who wanted an iPhone Duo. TechCrunch checked the store-tracking sites, and as of Wednesday, two hundred sixty-six out of two hundred sixty-nine Apple Stores had the Duo in stock.
+Nora: Wait, the phone that was backordered to the end of January?
+Sam: That one. And if you order online, every configuration now shows a December twenty-second delivery date in the US. Your exact color and storage might still be hard to find in a store.
+Nora: So the shortage is over, just in time for Christmas.
+Sam: Pretty much. John Gruber linked the story and said he thinks the Duo is a hit, and the question is just how big. He also says strangers now stop him to ask if his review unit is the folding iPhone. That did not happen in October.
+Nora: That's a real signal. When strangers ask, it's crossed over.
+Sam: Bzzt. Less good news for Apple. Tuesday night, Apple had a big outage. App Store, Apple Music, Apple TV, the iTunes Store, Podcasts. People could not download apps or stream music.
+Nora: How long?
+Sam: Per 9to5Mac, Apple said it started at seven thirty-seven Tuesday evening Eastern, and everything was fixed by about one in the morning.
+
+Nora: Five hours. And the cause?
+Sam: Apple didn't say. There were rumors online about other causes, and none of them were confirmed. So we're not repeating them.
+Nora: Good. Bzzt. Google released Nano Banana 3 on Tuesday. That's its new image model inside the Gemini app.
+Sam: Great name. Never gets old.
+Nora: The useful parts. You can tap on one object in an image and edit just that thing. You can make images with transparent backgrounds, so stickers and icons, out of the box. And you can save a custom style, from reference images or your brand colors, then call it up with an at-mention.
+Sam: Oh, that's handy for anyone making the same kind of flyer every week.
+Nora: Exactly. You get up to four images at once, or up to ten if you pay for Google AI Pro or Ultra. And every image carries Google's invisible SynthID watermark plus content credentials.
+Sam: Joanna Stern already has tips on it. We'll get to her.
+Nora: Bzzt. Nothing announced the Ear note on Tuesday. Earbuds whose charging case records your meetings, then transcribes them.
+Sam: Price?
+Nora: A hundred ninety-nine dollars, and you get three hundred minutes of free transcription a month. The Waveform crew pointed out that's fifty dollars more than the regular Nothing Ear three.
+Sam: So a hundred ninety-nine versus one forty-nine. That's up about thirty-four percent for the recording case.
+Nora: Which is the whole product. Hold that thought, Waveform had opinions.
+Sam: Bzzt. Gruber's week in Mac grumbles. The point-three updates hit release candidate this week, and macOS twenty-seven point three has a new always-on indicator.
+Nora: For what?
+Sam: For apps that you've given deep system access. Think utilities and AI agents that can control your whole Mac. Gruber is fine with the scarier permission dialogs. His problem is a Live Activity that sits in the menu bar whenever one of those apps uses its powers.
+Nora: All the time?
+Sam: For him, all the time, because he runs a bunch of those utilities. And on the new MacBook Pros, it sits in the Dynamic Island. Right in the middle. He wrote that shipping this in twenty-seven point three "feels a bit rushed."
+Nora: Is there a fix?
+Sam: Sort of. There's now a per-app switch to turn off the Live Activity, but you have to do it one app at a time, with an admin password. And he had a bonus gripe. Every single app in that settings list gets the same red stop-sign warning. His line was, "When everything gets a warning, nothing gets a warning."
+Nora: That's honestly a good design rule for life.
+Sam: Bzzt. Meta VR Glasses. Mashable's Timothy Beck Werth tried them for about thirty-five minutes at Meta's New York office, and his technical term for the experience was, quote, "Holy crap."
+Nora: Very technical.
+Sam: These are the tethered VR glasses. Twelve ninety-nine, arriving spring 2027. About a hundred grams on your face, not counting the computing puck. A narrower field of view than a Quest, so less immersive, but way lighter.
+Nora: So we have smart glasses that see for you, and VR glasses that you see through. This is going to get confusing at the store.
+Sam: And we haven't even gotten to Google's yet.
+Nora: Bzzt. Two privacy stories Gruber flagged. First, TechCrunch reported that bankrupt Character dot A I is putting data from twenty-one million US accounts up for auction, including users' conversations. Gruber's point: imagine if a big chatbot company went bust. Everything people told it could be sold too.
+Sam: That's a sobering thought, given what people tell chatbots.
+Nora: Second, Ars Technica found that the cloud storage company Backblaze had a tracker on its file browser that sent file names to LinkedIn. Backblaze removed it and said it was neither intentional nor a hack.
+Sam: File names to LinkedIn. Of all places.
+Nora: Gruber says stop calling them tracking pixels. His words, it's "programmatic tracking code."
+Sam: And one more. The New York Times bought Letterboxd, the movie-logging app, for three hundred thirty million dollars. It stays a standalone app, run from Auckland by the same team. Same week it won Apple TV app of the year at the App Store Awards.
+Nora: Good week for Letterboxd. Okay, the big one.
+
+Sam: Google's glasses. Officially, it's Intelligent Eyewear, built by Samsung with Google, sold by Warby Parker and Gentle Monster.
+Nora: Wired called that "a bit of a dumb name for the product category."
+Sam: It's not a great name. But they went on sale Thursday in the US. Warby Parker frames start at three ninety-five. Gentle Monster runs four forty-nine to four eighty-nine. They work with select Pixel phones, Samsung phones, and iPhones.
+Nora: And if you need a prescription? Which, you know, is most people who wear glasses.
+Sam: Lance Ulanoff at TechRadar says Warby Parker prescription frames start at four ninety-five.
+Nora: So from three ninety-five to four ninety-five. That's up about twenty-five percent just to see clearly through your smart glasses.
+
+Sam: And Ulanoff says once you add transitions and coatings, you could be in the five-fifty to six-hundred range.
+Nora: Okay. What are they, exactly? No screen, right?
+Sam: No display. It's the Meta Ray-Ban formula. A twelve-megapixel camera, speakers, microphones, and Gemini riding along. You talk to it, it sees what you see.
+Nora: Wired had a nice phrase for it.
+Sam: Julian Chokkattu called it "Google Lens on your face." He gave it seven out of ten, and he said, and this is the big line, he thinks they're "better smart glasses than the Meta Ray-Ban."
+Nora: Why?
+Sam: Two reasons. He says Gemini is a smarter, more helpful assistant than Meta AI, and the glasses are more comfortable. He's worn them almost nonstop for a week.
+Nora: And Gurman at Bloomberg?
+Sam: His headline was that they're a "worthy rival to Meta's Ray-Bans," stylish, but, quote, "the camera remains controversial."
+Nora: Ah. There it is. The camera.
+Sam: Google clearly knows. Wired lists the safeguards. Apps cannot use the camera for real-time face recognition. If you cover the recording light, recording stops. Bystander faces get blurred before Gemini processes the image. And Google bans ads for those little stickers people use to hide recording lights.
+Nora: Did anyone test the light thing?
+Sam: Chokkattu did. He blocked the light, and recording stopped after a few seconds.
+Nora: Okay, credit where it's due. That's real.
+Sam: He still added a caveat. His words, "privacy-friendly smart glasses" feels like an oxymoron.
+Nora: Thank you, Julian.
+Sam: But here's where it gets more mixed. Victoria Song at The Verge wore them for a week, and her piece is the most honest one.
+Nora: I liked hers.
+Sam: She loved the Gentle Monster frames, said they made her feel like Trinity from The Matrix. Coworkers complimented her.
+Nora: That's the bar. If coworkers compliment your gadget, it's not Google Glass.
+Sam: Exactly. And she agrees Gemini is simply better than Meta AI right now. She held up a Japanese copy of Harry Potter and it summarized the page in English.
+Nora: Okay, that's cool.
+Sam: But then. She's outside the New York Public Library, asks for a coffee shop, gets a good pick. And while she's telling her friend about it, Gemini keeps butting in.
+Nora: The worst kind of friend.
+Sam: Then it sent her down the wrong street, and told her to turn left way too late.
+Nora: So, the full Google Maps experience.
+Sam: Ha. And live translation was mixed. Decent with her aunt's Korean, but with lag. And on a busy video, "He's always had a screw loose" came out as, and I'm quoting, "A society that has tightened the screws of stimulation."
+Nora: That's not a translation. That's a poem.
+Sam: She also found launch limits. You can only link one pair to your phone at a time. Video calls only work on Google Meet. And iPhone users can't set timers or alarms yet.
+Nora: And the privacy light?
+Sam: She says it's still too easy to miss outdoors. Ulanoff had a similar small complaint, he kept setting off Gemini by accident when he just wanted the volume up. He said, quote, "Gemini doesn't always know when to butt out."
+Nora: That's two reviewers saying the AI talks too much. That's a pattern.
+Sam: It is. Battery, Google says nine hours. Chokkattu says that tracks for light use, but it drops fast if you run Gemini Live with the camera.
+Nora: So here's my skeptic take. Pierce said smart glasses will die because people don't want cameras on faces in public. And every review this week, even the good ones, brings up the camera.
+Sam: My take, they look normal, and that's the whole game. Ulanoff wore his for twelve hours and nobody gave him a sideways glance. Except his wife.
+Nora: The wife is the real privacy regulator.
+Sam: Song's conclusion was that the race is "far from over." And she pointed out Meta's Muse is supposedly coming to the Ray-Bans soon, which could change the comparison.
+Nora: I want someone who actually fits glasses for a living. I think we have one.
+Sam: Go for it.
+
+Nora: Ingrid, you're on the Tech Digest. You run an optical shop, right?
+Ingrid: Hi Nora! I do. Twenty years fitting frames, and lately a lot of people walking in asking about smart glasses.
+Nora: So what's the first thing you tell them about these new Google ones?
+Ingrid: That the starting price isn't the price. If you need a prescription, you're already past the base model. Reviewers are saying around five hundred with lenses, and more with transitions and coatings. That's normal for good glasses, honestly. It's just not three ninety-five.
+Nora: And the one-pair-per-phone limit The Verge mentioned?
+Ingrid: That one matters more than people think. Most of my customers who need glasses to see own a backup pair. If your smart pair dies at four in the afternoon, you need to see on the drive home.
+Nora: So you'd want a regular pair in the car regardless.
+Ingrid: Always. And with any electronics in a frame, you have to think about the battery. Nine hours stated is a full workday if you go light on the AI. Heavy camera use, it drops fast, per the reviews. So it's not like your old frames that just sit on your face forever.
+Nora: What about the privacy light? Does anyone ask you about that?
+Ingrid: Every week. People ask, "Will others know I'm recording?" I like that Google stops recording if you cover the light. That's a real safeguard. But if a reviewer says it's hard to see outdoors, I believe her. You wear these outside.
+Nora: Would you sell them?
+Ingrid: To the right person, yes. Someone who already wears glasses all day, and already talks to their phone a lot. If you don't wear glasses, you're adding a whole new thing to your face. That's a much bigger ask.
+Nora: That's basically what the Waveform crew said, too. Niche, but real.
+Ingrid: Niche, but real. And please, get your eye exam first. Smart frames with an old prescription are just expensive headaches.
+Nora: Literally. Ingrid, thank you.
+Ingrid: Anytime. Bye!
+
+Sam: Okay. The Vergecast has a running theme they call "where is the computer" stories. And this week was full of them.
+Nora: Glasses, keychains, robot lamps.
+Sam: Robot lamps! Let's start there, because it's the most fun. Tuesday, Mark Gurman reported that Apple is pushing to release a robotic version of its HomeView smart display before the end of 2027.
+Nora: Describe it.
+Sam: Roughly a nine-inch screen on a thin robotic arm. The arm moves up and down and side to side, the base spins all the way around, and you can also just move the screen by hand. Gurman says the design is reminiscent of Luxo Junior.
+Nora: The Pixar lamp. The one that hops on the letter I.
+Sam: That one. Apple wants it to be a friendly AI companion on your desk, nightstand, or kitchen counter.
+Nora: Is it close?
+Sam: Gurman says Apple has made progress on the operating system, and it has made the arm's movements silent. The hard part left is AI. Apple is still finalizing which models to use. Apple has discussed previewing it at WWDC in June, but hasn't decided.
+Nora: And price?
+Sam: Not settled. Gurman says Apple has considered anywhere from several hundred dollars up to a thousand, compared with two ninety-nine for today's HomeView.
+Nora: So at the top end, from two ninety-nine to a thousand. That's more than triple. Up about two hundred thirty percent.
+Sam: For a lamp that looks at you.
+Nora: For a lamp that looks at you. I have concerns.
+Sam: He also reported a separate device, a sensor and security gadget that would tell Apple's other home devices about the room, while doubling as a security camera.
+Nora: Okay, so Apple's home plan is a screen, a screen that moves, and a camera. Got it.
+Sam: Then Thursday, Gurman had Panos Panay from Amazon on his Power On podcast. Panay runs Amazon's devices.
+Nora: The former Surface guy.
+Sam: Right. And Panay said Amazon is working on "a whole slew of new devices" built around a more agentic Alexa, starting in 2027. Things that go in your pocket.
+Nora: A phone?
+Sam: He stopped short of confirming a phone. His words were, "I think we're going to have more than one. I think they're going to want different form factors for sure."
+Nora: And glasses?
+Sam: "I like glasses. I like the form factor." And, "I'm not sitting here saying we're not doing glasses."
+Nora: That is the most non-denial denial I've ever heard.
+Sam: Ha. He also said people talk to the new Alexa two to three times more than before, and they shop three times as much.
+Nora: Of course the shopping number is the one they track.
+Sam: It's Amazon! And two fun bits. He thinks pocket devices powered directly by satellites are coming, "not maybe three, four or five" years from now. And he says the Kindle is having its strongest growth in a decade. He called it "a sanctuary."
+Nora: The Kindle is a sanctuary. That's nice. That's the one device that doesn't want anything from me.
+Sam: And then there's the big argument. Last Sunday, Gurman's Power On column said Apple needs to reinvent iOS for AI, the way it turned Mac OS X into the iPhone's operating system twenty years ago.
+Nora: Rebuild iOS from scratch?
+Sam: Basically. His argument: Apple has been layering AI and Siri on top of an app-based system, instead of rethinking it. He reported Apple has internally discussed an App Store for AI agents, where downloading an app could automatically install its agent.
+Nora: Like iMessage extensions.
+Sam: He made that exact comparison. He also said Apple has money reasons to go slow. The App Store brings in over twenty billion a year, and the Google search deal brings in roughly another twenty billion. Agents that skip apps could threaten both.
+Nora: That part makes sense.
+Sam: And he reported that software chief Craig Federighi has pushed back internally on rebuilding iOS, and that he's such an effective debater, colleagues sometimes decide it isn't worth challenging him.
+Nora: And then John Gruber read that.
+Sam: And then John Gruber read that.
+
+Nora: How bad?
+Sam: His post was called "Britches Resizing." He said the idea that Apple should throw out iOS and start over is, quote, "one of the dumbest things I've ever heard."
+Nora: Okay, not subtle.
+Sam: His substance, though, is worth hearing. He points out that Mac OS X wasn't retired in 2007. There are more Mac users than ever. He thinks iOS has a similar future. And Gurman's column says the danger is that OpenAI, Google, Meta and Anthropic are building their own layers on top of Apple's platforms.
+Nora: Which is—
+Sam: Which Gruber says is the same thing Gurman criticized Apple for doing. Layering AI on top. Gruber wrote, "This is not a coherent argument."
+Nora: Fair hit, honestly.
+Sam: He also quoted Kyle Macomber, a co-creator of SwiftUI who used to work at Apple, defending Federighi. Macomber said Craig was great at explaining the principles behind his positions, and that let people change his mind. His line: "If the people behind these ideas to upend Apple's platform strategy can't convince people on the merits, they don't have it yet."
+Nora: Okay. That's a good line.
+Sam: And on Friday Gruber linked an essay by designer Sam Henri Gold called "Rebuild What, Exactly?" Gold says being told to "fundamentally rearchitect iOS" is like being told to rearchitect a hospital. Do you mean the plumbing, or the practice of medicine?
+Nora: Ha.
+Sam: And the bit Gruber loved. Imagine adjusting the warmth of a photo by voice. "A little warmer. No, less than that." Versus just dragging a slider for two seconds.
+Nora: I would lose my mind.
+Sam: Gold's words: "I want an extraordinarily capable agent on my phone. I also want a warmth slider."
+Nora: See, I'm with Gold. Both. Why is this either-or?
+Sam: The Vergecast took the middle. They joked that Gurman made everyone have "a full existential crisis," which is usually their job. And on the AI side, they were blunt. They said Apple Intelligence is "like 2024 ChatGPT," and that might be generous.
+Nora: Ouch.
+Sam: But they also said the phone's processor, storage and screen still matter, and that apps like Instagram keep the iPhone central.
+Nora: So, my skeptic summary. Everyone agrees Siri isn't good enough. Nobody agrees on whether that means rebuilding the house or fixing the kitchen.
+Sam: And my bull summary. Apple is clearly building new places for the computer to live. A robot lamp, a security sensor, a foldable. That's not a company standing still.
+Nora: Or it's a company building a lamp because it doesn't know what to do with Siri.
+Sam: Ha. Okay, that's possible too.
+Nora: And then there's the keychain. The Muse Charm came back this week, but with a twist.
+Sam: The vibe engineering thing.
+Nora: Yes. Joanna Stern got hers to turn into a whoopee cushion.
+Sam: Of course she did.
+Nora: We'll do her version in the roundup. But the Vergecast's big point on Friday was that the Charm is not as silly as it looks. You can ask the AI to write software for the gadget itself. So it becomes a timer, a game, whatever you want.
+Sam: They compared it to a Raspberry Pi in a pretty shell, right?
+Nora: Yes, "they took a Raspberry Pi and put it in a pretty shell." And they said for one kind of person, that's the most powerful idea ever. And most normal people have "no interest in that thing whatsoever."
+Sam: Ha. Both true.
+Nora: Their bigger idea: vibe coding didn't turn everyone into a developer, but it brought more people into it. They think hardware goes the same way.
+Sam: I love that. Everybody gets to be a tiny gadget company.
+Nora: Everybody gets to be a tiny gadget company that makes fart noises.
+Sam: The best kind.
+
+Nora: Quick reset. We've done Google's glasses, Apple's robot lamp, and the great iOS argument.
+Sam: Still to come: Hype versus Reality on the MacBook Neo. What every one of our sources said this week. A caller with a sixteen-hundred-dollar phone question.
+Nora: And the stair-climbing delivery robot. Stay with us.
+
+Sam: Hype versus Reality. This week, the MacBook Neo.
+Nora: Apple's cheap laptop.
+Sam: Apple's cheap-for-Apple laptop. Announced March fourth. Five ninety-nine to start, four ninety-nine for education. A thirteen-inch aluminum laptop running the A18 Pro, the iPhone chip. Eight gigs of memory. Apple said up to sixteen hours of battery.
+Nora: And the hype?
+Sam: Reuters framed it as Apple going after Chromebooks and Windows PCs. The Verge called it "the Mac for the masses." And when the Vergecast did its best-and-worst-of-2026 show, they named it gadget of the year.
+Nora: Big expectations. So, reality. Price first.
+Sam: Price first. In June, Apple raised prices on Macs and iPads because of the memory chip shortage. The base Neo went from five ninety-nine to six ninety-nine.
+Nora: So up about seventeen percent. Not so cheap anymore.
+
+Sam: Still the cheapest Mac, but yes. The Touch ID model went from six ninety-nine to seven ninety-nine.
+Nora: Sales?
+Sam: Apple doesn't break it out. But Counterpoint Research said in October that in the third quarter, global PC shipments dropped twenty-one percent. Apple's Mac shipments dropped too, eleven percent, to about five point six million.
+Nora: That doesn't sound like a hit.
+Sam: Here's the thing. Apple fell a lot less than the market. Its share went from about nine percent to almost ten. And Counterpoint's words were, quote, "The MacBook Neo helped cushion the decline."
+Nora: So it's a hit in a shrinking market. A life raft, not a rocket.
+Sam: That's fair. IDC had similar numbers, Mac down about eleven percent.
+Nora: And what do owners say, after months of real use?
+Sam: The site Six Months Later did a long-term review in September. Everyday performance, "genuinely great." Browsing, writing, even coding with AI tools. The reviewer said he couldn't think of a single time he hit a performance wall in normal use.
+Nora: But.
+Sam: But. Eight gigs limits heavier work, so serious video editing, big datasets. Only two USB-C ports, and one is slower. No MagSafe, so when it's charging you've got one port free. The included charger is twenty watts, and even with a bigger brick it topped out around thirty.
+Nora: That's slow for a laptop.
+Sam: And this is the interesting one. He says the Neo already misses some of Apple's newer on-device Siri features because of the chip and memory. In its launch year.
+Nora: Okay, that's the real catch. If Apple's whole future is AI, the cheap Mac is already behind on AI.
+Sam: Stuff magazine and HotHardware did long-term pieces too, with the same broad picture. Great for normal stuff, eight gigs is the limit. And on the Neo subreddit, a few owners report logic board failures, but those are individual posts, not data.
+Nora: So, verdict.
+Sam: The promise was a real Mac for regular people at a low price. The reality: it's a genuinely good laptop, it helped Apple hold up in a bad PC market, but the memory shortage took a hundred dollars of the "cheap," and the eight gigs is showing its age on AI features already.
+Nora: My verdict: Hype mostly delivered, price didn't.
+
+Sam: That's the show in one sentence.
+
+Nora: Okay, the roundup. What our regular sources said this week. The Vergecast first, and they had a full week.
+Sam: Five episodes. Monday was predictions for 2027. David Pierce and Nilay Patel did mild, medium and spicy takes.
+Nora: And Pierce's spicy one was the glasses thing.
+Sam: Right. His words: the next form factor "definitively will not be smart glasses," and "I think the whole idea of smart glasses is going to die." His reasoning was that wearing cameras in public has become socially unacceptable, kind of like the Google Glass backlash.
+Nora: And three days later, a whole rack of smart glasses at Warby Parker.
+Sam: To be fair, it's a prediction for next year. We'll check back in December.
+Nora: We will absolutely check back. What else?
+Sam: Nilay's opening prediction was gloomy, a large-scale cyber attack next year. He also expects AI subscriptions to get more expensive once the AI companies have to explain their losses to public markets.
+Nora: Plausible.
+Sam: They also agreed AI agents will quietly take over a lot of repetitive office work next year, like moving data into spreadsheets, even as companies stop slapping the word AI on every screen.
+Nora: Honestly, I'd take the spreadsheet robot. Leave my screens alone.
+Sam: And my favorite, Pierce passed along a hot take from Polygon founder Chris Grant, that there may never be a PlayStation seven, because it would cost, quote, "sixteen thousand dollars."
+Nora: That's clearly a joke number.
+Sam: Clearly a joke number. But the point was real. Hardware keeps getting pricier, and they expect a PS5 to cost more next year too.
+Nora: Tuesday was a history episode.
+Sam: Pierce talked with author James Gleick about his new book, The Telephone: A New History. My favorite detail: Western Union, the telegraph giant, dismissed the phone as a toy, because it left no written record.
+Nora: And people didn't say hello at first, right?
+Sam: Right! Bell and his assistant Watson shouted "ahoy." Hello had to catch on. And Pierce ended by recommending the Light Phone three, the minimalist phone. He likes that it keeps calls, texts and podcasts and leaves out the endless feeds. He also wrote a piece Friday saying minimalist phones are "starting to figure it out."
+Nora: Wednesday was fitness trackers.
+Sam: Victoria Song answered a listener with a Whoop subscription coming up for renewal. Her and Pierce's pick for a casual user was the Fitbit Air, ninety-nine dollars with no subscription required, or the Fitbit Edge if you want a small screen.
+Nora: Because screenless bands send you back to your phone.
+Sam: Exactly. And they said Whoop's paid coaching really makes sense only if you train seriously. They also called the Muse Charm essentially a feature for an Apple Watch.
+Nora: Ha, that's harsh. Thursday was data centers, with Justine Calma.
+Sam: We'll keep it to the tech. A Harvard study counted more than four hundred hyperscale data centers using about one point eight percent of US electricity. And her big point was that companies rarely share power or water figures, so researchers have to estimate from satellite images and project filings.
+Nora: And Friday was the main show.
+Sam: Muse Charm, which we covered, and then the encryption story from last week. Their summary was that the joint statement from the AI labs gave no technical details, and that vagueness is the problem.
+Nora: Where did they land?
+Sam: Calmer than last week. The bank is still safe for your money, and the internet has not broken. But they said the timelines for moving to new encryption have gone from about 2032 to 2029. Their words, 2029 is "not far away" for a change this big, but it's "also not tomorrow."
+Nora: Good framing.
+Sam: And the lightning round had the funniest story of the week. Ferrari's CEO said the poor reception of its new car, the Luce, was down to the pale blue paint.
+Nora: The paint.
+Sam: The paint. The quote was, "we got that wrong. Full stop. I would have chosen darker, more elegant shades."
+Nora: Sure. It was the color.
+
+Sam: Joanna Stern. One newsletter this week, Wednesday, and she took Friday off for a belated birthday.
+Nora: Happy birthday, Joanna.
+Sam: Her headline: "Muse Charm: My favorite two-hundred-ninety-nine-dollar whoopee cushion." She opened it, quote, "One of the most exciting gadgets I've tested lately is a two-hundred-ninety-nine-dollar whoopee cushion."
+Nora: That's a perfect first sentence.
+Sam: She also turned it into a stopwatch that barks snarky words of encouragement, a Magic Eight Ball, and a math game that cheers on her five-year-old when he gets an answer right.
+Nora: That last one is actually sweet.
+Sam: And she went bigger than the jokes. She said it got her thinking about "a future when we don't have to wait for tech companies to make the devices we want."
+Nora: That's the optimistic version of the Vergecast's point. Your gadget is whatever you can describe.
+Sam: Or whatever your five-year-old can describe. Which is mostly farts.
+Sam: And she gave it a name. "This isn't just vibe coding, where you ask AI to build apps and websites. Let's call this vibe engineering." The AI writes software that uses the device's screen, cameras, microphones, speakers and motion sensors, so you're kind of inventing new gadgets.
+Nora: And the Vergecast gave her credit for it. They said her video got at the heart of the idea better than anyone. And they gave her props for, quote, "always doing the most disrespectful thing you can do with a gadget."
+Sam: That's a compliment, from them.
+Nora: It's the highest compliment.
+Sam: She wrote it from a plane, too, on United's Starlink Wi-Fi, which she called ridiculously fast. "Images just load."
+Nora: And Nano Banana?
+Sam: She had three Nano Banana three tricks. We only saw the free part of the newsletter, so we can't tell you what they were. But she said her photo-editing skills "just seriously improved."
+Nora: Okay, honest disclosure. Good.
+
+Sam: Marques Brownlee. One main video, last Sunday. "Is Motorola... Back?"
+Nora: And the answer?
+Sam: His exact words: "I think I can say Motorola's... back." It's a review of the Motorola Signature twenty-seven. He opened by calling the name terrible, then said, "But if this is what they're gonna be coming out with now, I'm all for it."
+Nora: Ha. Fair on the name.
+Sam: Our caller later is asking about this phone, so I'll save most of it. The fun detail: Motorola claims twelve thousand nits of peak brightness. And Marques said, quote, "My measuring device only goes up to ten thousand nits!"
+Nora: So the claim broke the meter.
+Sam: Ha. In practice he said full-screen brightness was about the same as other phones, a little less than his OnePlus fifteen. So, ignore the twelve thousand, it's just a really good screen.
+Nora: And there's a short?
+Sam: A Wednesday short called "Ten Gbps!" That's it from the main channel. Then Waveform on Friday, episode three eighty-seven, recorded in their new studio for the first time.
+Nora: What did the Waveform crew think about the glasses?
+Sam: Skeptical. They called the Gemini glasses niche, mainly for people who already wear glasses and already use voice assistants a lot. And they talked about the creepy reputation camera glasses have picked up.
+Nora: And the Nothing Ear note?
+Sam: Big debate. The case is the product, so it only works if it's always in your pocket and easier than just opening your phone. Their point was that any standalone AI note-taker has to beat the phone on friction.
+Nora: That's the test for every AI gadget, really.
+Sam: They also covered Rivian's AI day. Rivian's Point to Point, which drives you to a destination, with you supervising, through intersections and traffic lights, starts rolling out to a small group of early access subscribers next week. Wider rollout mid-2027.
+Nora: And a robotaxi?
+Sam: Rivian showed a driverless rideshare vehicle called D2, based on the R2, planned for Uber in 2028, starting with San Francisco and Miami. Hitting a testing milestone unlocked another two hundred fifty million from Uber, which has committed up to one point two five billion through 2031.
+Nora: And Waveform's take?
+Sam: They liked the demo, but warned that a carefully staged ride doesn't prove safety.
+Nora: Correct.
+Sam: And they ended on Nano Banana three, which they see as aimed at Canva and Adobe Express.
+
+Nora: Gurman and Gruber. We did most of their week in the deep dive.
+Sam: Robot lamp, Panay, the rebuild iOS column, and the Britches Resizing rebuttal.
+Nora: One extra Gurman scoop I loved. Apple is exploring a material made from mycelium.
+Sam: Mushrooms?
+Nora: Mushroom fibers. Basically fake leather, for cases. It's early work by Apple's soft-goods team in Boulder, Colorado, and Apple hasn't committed to selling it.
+Sam: After FineWoven, I'm nervous. But I'm open to the mushroom case.
+Nora: You'd be a fun guy with a mushroom case.
+Sam: Oh no.
+Nora: I'm sorry. I had to.
+Sam: And Gruber. Besides the iOS fight and the Mac warnings, he wrote up the App Store Awards. iPhone app of the year went to Not Boring's camera app, which he's a huge fan of. He says he's taken close to two thousand photos with it. Things three won for Mac, and Letterboxd won for Apple TV.
+Nora: And he had one more ChatGPT gripe, right?
+Sam: The old ChatGPT Classic Mac app is being retired at the end of January, and he hasn't found a replacement he likes. This week, readers told him how to dismiss the daily pop-up it shows: you swipe it up. On a Mac.
+Nora: Swipe up. On a Mac.
+Sam: He said he can't think of anything else on the Mac you dismiss by swiping up.
+Nora: One more from the Panay interview that I didn't want to skip. Amazon bought a company called Fauna Robotics, and Panay called home robots a longer-term bet. His words: "I think we've got some time."
+Sam: So Apple wants a robot lamp by 2027, and Amazon says, take your time.
+Nora: Different energy.
+
+Nora: And Mashable. The big one was the Meta VR Glasses hands-on we mentioned. Timothy Beck Werth also said they beat the Xreal Aura in his testing, mostly because of field of view. Meta's is seventy degrees across and sixty-six tall.
+Sam: And Meta's promising a big content library at launch, right?
+Nora: Seventy-five plus games, and VR deals with Disney Plus, ESPN, James Cameron and Lionsgate. Mashable also covered the Apple outage, Nano Banana three, and Canva's new AI assistant called Cora.
+Sam: Busy week for AI image tools.
+
+Sam: Okay, almost there. Next, a caller who wants to spend sixteen hundred dollars on a Motorola.
+Nora: Then three takeaways, and Dr. Helix Crane with a robot that climbs stairs.
+
+Sam: Listener Mailbag. Hector, you're on the Tech Digest.
+Hector: Hey Sam! Thanks for having me. So, my Android phone is four years old, the battery is toast, and I keep seeing this Motorola Signature twenty-seven everywhere. Marques says Motorola's back. Should I buy it?
+Sam: Great question, because it's a weird phone in a good way. First, the price. It's one configuration only, twelve gigs of memory, five hundred twelve gigs of storage, sixteen hundred dollars. On sale since late November.
+Hector: Yeah, that's the part that makes me sweat.
+Sam: For context, Samsung's Galaxy S26 Ultra launched at thirteen hundred for the base model. So the Motorola is up about twenty-three percent from that. Although the Waveform crew pointed out the Samsung base has half the storage, so they thought the Motorola looks more reasonable by comparison.
+Hector: Okay. What do I get for the extra money?
+Sam: The best stuff is the battery. Seven thousand milliamp-hours. Wired's Simon Hill said he regularly went two days between charges. Marques said, quote, "You are not gonna kill this phone in a single day."
+Hector: Two days. My phone dies at lunch.
+Sam: Then you'll love it. It's also fast, Qualcomm's top chip, and Marques and Wired both said performance is excellent. Really bright screen. Tough, too, rated IP sixty-eight and sixty-nine for water and dust. And Wired says Motorola is promising seven years of software updates.
+Hector: Seven years is huge. My current phone stopped getting updates ages ago.
+Sam: It's a big change for Motorola. The catch is Motorola's track record on timely updates, so seven years is a promise, not proof yet.
+Hector: Fair. Cameras?
+Sam: Mixed. On paper it's great, a fifty-megapixel main, a two-hundred-megapixel telephoto. Marques liked the shots. Wired gave it seven out of ten overall, and said the camera is good but less consistent than the top iPhone or Pixel. More duds, some over-sharpening on the zoom.
+Hector: And the bad stuff?
+Sam: Three things. Software. Marques called it "a bit of a sloppy software," and Wired complained about bloatware, including Facebook preinstalled, on a sixteen-hundred-dollar phone.
+Hector: Oof.
+Sam: Two, no Qi two magnets for wireless charging, so no snapping onto car mounts. And to get the fastest ninety-watt charging, you need a charger that isn't in the box, and you have to turn on a setting called Charge Boost. With his own Anker charger, Marques was getting closer to fifty watts.
+Hector: And three?
+Sam: The edges of the screen curve slightly. Wired and the Waveform crew both didn't love it. Wired said it sometimes got in the way of swiping.
+Hector: So, should I?
+Sam: Here's how I'd think about it. If battery life is your number one pain, this is maybe the best battery you can buy in the US right now, and I wouldn't blame you. But Wired's advice was, quote, "the smart play is to wait." Next year's flagships are coming, and the Motorola will probably get discounted.
+Hector: Hmm. My battery won't last till spring, though.
+Sam: Then one option is a battery replacement on your current phone to buy a few months. Or, if you're done waiting, get it from a store with a good return window and use those first two weeks hard.
+Hector: That's actually really helpful. I think I'll check what a battery swap costs first.
+Sam: That's the most Nora move I've ever heard.
+Hector: Ha! Tell her I said hi. Thanks, Sam!
+Sam: Thanks, Hector.
+
+Nora: Three takeaways. One. Smart glasses are officially a real category with real competition. Google's look normal and have a smarter assistant, but every review still brings up the camera, and the AI that talks too much.
+Sam: Two. Everyone is building a new home for the computer. Apple's robot lamp, Amazon's pocket devices, Meta's Charm. Nobody knows which one wins, and the Vergecast thinks hackers turning gadgets into whatever they want might be the real story.
+Nora: Three. Memory prices are reshaping gadgets. The MacBook Neo got a hundred dollars more expensive, the Waveform crew expects Galaxy prices to creep up again with RAM costs still high, and the Vergecast expects consoles to cost more next year.
+Sam: Coming up: Rivian's Point to Point reaching its first early access drivers next week. iPhone Duo online orders arriving December twenty-second.
+Nora: Then CES in early January. The Vergecast said they'll be there. And Meta's VR Glasses in the spring.
+Sam: And now, the best part of the week.
+
+Nora: It's time for the WHAT?! of the Week. And our resident inventor is back. Dr. Helix Crane, welcome.
+
+Helix: Nora! I've been pacing my laboratory all week. Up the stairs, down the stairs. You'll see why.
+Nora: You already know. Okay. On Monday, Amazon confirmed it's testing new delivery robots in Austin, Texas. After people posted videos of them climbing in and out of delivery vans.
+Helix: Climbing! Out of vans! Go on.
+Nora: GeekWire asked Amazon about the videos, and Amazon confirmed it. The robots come from Rivr, a Swiss startup that spun out of the university ETH Zurich. Amazon bought it in March.
+Helix: The Swiss. Of course. Precision. Chocolate. Legs.
+Nora: Legs is right. Each robot is a boxy cargo body on four jointed legs, and each leg ends in a wheel.
+Helix: Wheels on legs! Nora, that's what I've been saying since 1994! Everyone laughed at my roller-skating table.
+Nora: I'm sure the table was wonderful.
+Helix: It escaped.
+Nora: So it rolls on flat ground, and when it hits a curb or porch steps, it lifts its body and climbs.
+Helix: A box that walks up your steps. With your socks inside. This is the future I was promised.
+Nora: Here's the scene that started it. An Austin consultant named Will Tjernlund posted a video on Monday. His words: "Today I saw an Amazon robot crawl out the back of its truck to deliver a package."
+Helix: Crawl! Out of the truck! WHAT?!
+Nora: He said a person was controlling it with a handheld controller. It went up the driveway, then made a second attempt through the yard, over a tree root.
+Helix: A second attempt! It has determination. I respect a robot with grit.
+Nora: And the comments were brutal. One reply said it was moving so slowly, the driver would have been faster on his own.
+Helix: Of course the driver is faster! The driver has had thirty years of leg practice. The robot was born in March.
+Nora: Tjernlund's answer was, "It will only get better and faster from here."
+Helix: Spoken like a true father.
+Nora: So what's Amazon's pitch? Amazon says the robot could handle one drop-off while the driver does another nearby. Or carry the package to the door while the driver stays in the van getting the next one ready.
+Helix: Teamwork! The driver and the box dog. A buddy movie.
+Nora: And every test robot has a human chaperone. Amazon calls them "Safety Ambassadors."
+Helix: I also had a safety ambassador once. She quit.
+
+Nora: Amazon was careful to say it's early. Building robots that can handle sidewalks, stairs and weather is, quote, "a significant technical undertaking—one that requires years of development."
+Helix: Years! I respect the honesty. Most of my projects require decades and a fire extinguisher.
+Nora: And if you live in the test area and don't want a robot on your porch, Amazon says you can opt out by contacting customer service.
+Helix: Opt out of a robot dog bringing you presents? Who are these people?
+Nora: People who've seen too many movies. Also, Amazon has tried this before. Its six-wheeled sidewalk robot, Scout, which looked like a cooler on wheels, started tests in 2019 and ended in 2022.
+Helix: Ah, Scout. The cooler. It never had legs, Nora. That was its tragedy.
+Nora: GeekWire's point was that this one is different. Scout rolled down sidewalk routes by itself. Rivr rides in the van and just handles the last stretch to your door.
+Helix: The last hundred yards! The final frontier of shopping!
+Nora: Quick honorable mentions. Telepath, a three-hundred-fifty-dollar clip-on for your glasses that reads silently mouthed words and types them, shipping in the third quarter next year, according to Digital Trends.
+Helix: Silent typing again! Last week Dracula, this week your spectacles.
+Nora: And the FunSlinger. A hundred-eleven-dollar aluminum slingshot from two bike companies, Tailfin and Sour, that mounts to your bike's bottle cage. Adults only, and BikeRumor says wear eye protection.
+Helix: A slingshot for your bicycle. Nora, I'm going to need one of those for when the delivery robot gets cheeky.
+Nora: Please do not shoot the robot.
+Helix: Only if it shoots first.
+Nora: Final verdict, Dr. Crane. WHAT?! or genius?
+Helix: Genius wearing WHAT?! shoes. A box with wheels for feet, crawling out of a van with a human holding a joystick behind it. It's slow, it's supervised, and it's years away. But one day, Nora, a robot will climb your porch steps, set down your parcel, and walk away. And you will wave.
+Nora: I might wave.
+Helix: You will wave. Goodbye, Nora!
+Nora: Dr. Helix Crane, everybody.
+
+Sam: That's the show. Get your eye exam before your smart glasses, keep a warmth slider handy, and if a box crawls up your porch steps, be polite.
+Nora: It might be on its second attempt. I'm Nora.
+Sam: And I'm Sam. See you next week on the Signal and Noise Tech Digest.

@@ -1,0 +1,425 @@
+Max: Time magazine named Dario Amodei its Person of the Year on Thursday. And the besties spent a big chunk of their three hundredth episode arguing that he doesn't just run Anthropic, he runs Washington.
+Lena: Which is a very different kind of congratulations card.
+Max: It is not the card Hallmark makes. Okay. Three things that matter this week.
+Lena: One. Open source is winning the usage war. A new OpenRouter report says open weight models, mostly from Chinese labs, now handle roughly three quarters of the tokens on that platform. And at the exact same moment, Congress is drafting bills that could put open models on a very short leash.
+Max: Sacks says open models are, his words, "an endangered species in Washington." Jason thinks it's all a setup to ban Chinese models. Chamath thinks some light know your customer rules are fine. And Friedberg pulled out a fifteenth century monk who hated the printing press.
+Lena: We'll get to the monk.
+Max: We have to get to the monk.
+Lena: Two. The regulatory capture fight. Sacks laid out his case that Anthropic has captured Washington, and he leaned on a letter called the MisAnthropic Statement, signed by people from the A I safety world who usually agree with Anthropic.
+Max: And three. The macro picture got ugly. The Fed raised rates again on Wednesday, twelve to nothing. SoftBank's default insurance hit its highest level since two thousand nine. A big data center project for Anthropic got paused for lack of money. And Sacks thinks we could be one month away from a trade war with China.
+Lena: Housekeeping. One new All-In release since our last recap. Episode three hundred, "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk." It dropped Friday evening, about eight fifty Eastern. From the references in the show, it was taped Thursday, the same day Jensen's House testimony came out.
+Max: All four besties. The core four, three hundred episodes in. No interviews, no livestreams, no specials this week. So one big episode, about eighty four minutes, and we're going deep.
+Lena: Plan for today. The Time cover. The open source flip, and how the besties actually use open models in their own companies. Sacks on why he cares. Then the bills, the know your customer fight, and the regulatory capture charge.
+Max: Then the cyber argument, the endgame, the compute thresholds, Nvidia's new rent-don't-sell model, data centers, the Fed, and the China clock.
+Lena: That's a lot of clock.
+Max: Let's go.
+
+Max: So the cold open is pure All-In. Jason pulls up the Time cover. Dario Amodei, Person of the Year. And he says to Sacks, congratulations, it only took you five years to get this guy on the cover.
+Lena: Because Sacks has been his loudest critic.
+Max: Right. And Sacks goes, wait, why are you blaming me? And then one of them points out Marc Benioff owns Time.
+Lena: Which is real. And to Time's credit, they disclose it in their own cover story. Salesforce, where Benioff is C E O, is an Anthropic investor. It's right there in parentheses.
+Max: And one of the besties says it's a bit awkward to put Dario on your cover when he's responsible for what they keep calling the "SaaSpocalypse." You know, A I eating the software business that Salesforce lives in.
+Lena: Okay, but then somebody makes the serious point, which I actually liked. Person of the Year isn't an award. It's "most influential," good or bad.
+Max: Yeah, and the case for Dario is the biggest I P O, the most power and influence around A I. And the same voice says, and I'm paraphrasing, he basically owns Washington. Which is the thesis for the next hour.
+Lena: And then the fact check. Time's Man of the Year in nineteen thirty eight was...
+Max: Hitler.
+Lena: Hitler. Which, historically accurate. Time's own description of the pick is "for better or for worse." And the besties are very careful to say, we're not comparing anyone, we're making a point about what the title means.
+Max: They were careful-ish.
+Lena: Careful for All-In.
+Max: Fair. Then they go around the table. Friedberg says Dario, for sure. Most relevant, most impactful, "especially with Jensen being taken off the board."
+Lena: Jensen being the obvious alternative. Ousted in November, then reinstated a couple of weeks later.
+Max: And then, of course, someone's made an A I image of Chamath on the cover of Time.
+Lena: Of course they did.
+Max: And Jason riffs, it's the Time one hundred dinner, hosted by Chamath, celebrating Chamath, at Chamath's island in Italy. And Chamath's only response is, what are these clothes? This is horrendous.
+Lena: The fashion critique is the most Chamath thing possible.
+Max: And then one of them says the Jensen takedown was less a calculated plot and more a, quote, "Ouija board plot." Like, nobody's steering, but everyone's hands are on it, and it moves.
+Lena: "A conspiracy is loose until it's tight." I wrote that one down.
+Max: And for the record, Dario has denied having anything to do with Jensen's ouster, and they note that on air. But that line, loose until it's tight, is basically the frame for the whole open source fight.
+Lena: Which is a nice segue, honestly. Very professional.
+Max: Three hundred episodes. They've learned a thing or two.
+
+Max: Okay, topic one. Jason opens with the OpenRouter report. Quick explainer. OpenRouter is a service where developers send their A I requests through one place, and it routes them to whichever model they pick. Claude, G P T, DeepSeek, Kimi, Kwen, whatever.
+Lena: So it's a decent window into what developers are actually using. Not the whole market, but a real window.
+Max: And Jason's headline is that the chart flipped. He says closed models like Claude and ChatGPT used to get about eighty percent of the tokens, open models about twenty. And now it's the reverse, roughly eighty twenty the other way.
+Lena: Let me put the report's own numbers next to that, because they're a bit different. OpenRouter says open weight models were about thirty one percent of tokens at the start of December last year. By the week of November twenty third, seventy eight percent.
+Max: So thirty one to seventy eight in a year. That's, what, two and a half times?
+Lena: Roughly. Jason's eighty twenty flip is the right shape, but the starting point he gave was a bit lower than the report's.
+Max: And then the money. Jason says spend is less dramatic, but open source spend went up about three and a half times, from around eight percent to twenty nine percent.
+Lena: And the report broadly backs that. Open weight models were near ten percent of spend early this year, and jumped to about twenty nine percent in July when Moonshot's Kimi K three launched. But here's the line I'd underline. OpenRouter says closed models still take "nearly three quarters of every dollar."
+Max: Sure, but the report also says closed model spending grew almost six times this year. They're not shrinking. They're just losing share of a market that's exploding.
+Lena: That's fair. Everyone's growing. Open is growing faster on volume.
+Max: And the Chinese angle is huge here. Seven of the top ten open weight labs on OpenRouter are Chinese, according to the report. DeepSeek alone was forty six percent of open weight tokens.
+Lena: Which is exactly why this collides with Washington. If the open source boom were all Meta and Nvidia, this would be a very different conversation.
+Max: Then Jason brings up what he calls "dark tokens." He's talked about it before. This is when you download an open model and run it on your own hardware, or with a hosting partner. Nobody sees those tokens.
+Lena: So they don't show up in OpenRouter, or anywhere.
+Max: Right. His argument is the real open source share is probably even bigger than the chart, because the most sovereign use, your own model on your own box, is invisible by design.
+Lena: Which is plausible, but also, by definition, unmeasurable. I'm always a little wary of "the real number is even bigger, but you can't see it."
+Max: The dark matter of A I.
+Lena: Exactly. It might be there. I'd like a telescope.
+Max: But here's the bull read. Prices crashed. OpenRouter says the average price per million tokens fell eighty four percent, and the shift to cheaper open models was a big chunk of that. That's what a healthy, competitive market looks like.
+Lena: And the skeptic read is that OpenRouter skews to developers and coding tools and role play apps. ChatGPT and Claude's own apps, and big company traffic that goes straight to the labs, aren't in there. So it's a great signal for builders, and a weaker signal for, say, the Fortune five hundred.
+Max: Which is funny, because the next part of the episode is literally the besties describing what their own companies do.
+Lena: Real data. Small sample. But real.
+
+Max: So Jason goes first, and this is a nice concrete example. He says his team runs its complex jobs on the roughly fifteen thousand people who apply to them for funding, on local hardware. Mac Studios. Using open source models. And he says, we took it off of Claude this year.
+Lena: Partly cost, and partly he's been worried about feeding sensitive data into the frontier models. He's said that on earlier episodes.
+Max: Then he turns to Friedberg. And Friedberg says he had a budget review with his team this week, and they cut their Anthropic spend by thirty to forty percent, month over month.
+Lena: In one month. That's not a rounding error.
+Max: And they're running Tencent's H Y four model internally. And he says that for their frontier work, the best performer right now in their tests is a Gemini model, with, his words, far fewer rejections than they've been getting with Anthropic.
+Lena: Rejections, meaning the model refusing the request.
+Max: Right. Friedberg runs a life sciences company, so I'd guess some of their biology questions trip the safety filters. He doesn't spell it out, but that's the pain point.
+Lena: Guess flagged. Noted.
+Max: Flagged. And then the hardware bit is great. They put a machine on site. And now there's a debate about whether to buy a bigger rack. Jason asks how much that could cost, and Friedberg says low millions, if the team got their way.
+Lena: "Which they're not going to get."
+Max: "They're listening to this right now, and the answer is no." I love a C E O doing budget discipline on a podcast.
+
+Lena: It's the most efficient all hands meeting ever.
+Max: Then Chamath. He says a lot of the Fortune five hundred companies his team works with have embraced open source pretty aggressively. And his framing is really clean. The bleeding edge frontier models are for "incredibly intricate, exquisite work." Proving the Riemann hypothesis. Protein folding.
+Lena: And for everything else?
+Max: For something like modernizing a telecom company's software, he says the complexity isn't really in the code. It's in the processes, the change management, the blocking and tackling. And for that you're better off on a dramatically cheaper model. He says a tenth of the price.
+Lena: That's the right way to think about it, honestly. Not every task needs the smartest model in the world.
+Max: And then he plugs, sort of accidentally, a product his company is starting to sell. Context aware routing. You send agents to understand all the code inside a company, build a test just for that company, and then the router picks the model based on your actual code.
+Lena: And his claim is?
+Max: Another seventy to eighty percent in cost savings, even on top of an off the shelf router.
+Lena: That's his product claim about his own product. So, grain of salt, but it's a coherent idea.
+Max: And then his prediction. He says the chart that matters most isn't the share of tokens. It's the share of dollars. And he thinks by next year, open source passes fifty percent of the dollars.
+Lena: From twenty nine percent. That's a big call.
+Max: And then he says, "the horse is out of the barn." Even if you put know your customer rules on open and closed models, the trend doesn't stop, because the overwhelming number of uses are legitimate and the models are incredibly good.
+Lena: And if America tried to stop it?
+Max: People would do it in other countries, and, his words, "we would just look like Luddites."
+Lena: Okay, I'll grant the bull case here. When two of the besties are moving their own companies' work to open models, and the third says his big enterprise clients are doing it too, that's not a think piece. That's behavior.
+Max: Thank you.
+Lena: Don't get used to it.
+
+Max: Then Sacks comes in, and he says something I thought was the most important framing of the whole open source section. He says, Chamath is right about cost and control and customization. "But that's not the reason why I support them."
+Lena: So why?
+Max: "Open source is software freedom." You can run your own models on your own hardware, keep all your data, and you're not subject to the whims of a big tech company.
+Lena: Okay.
+Max: And he says open models are the antidote to what he sees as the biggest risk of A I. Not killer robots. Concentration of power. In a few big tech companies, and in a government that works, his phrase, "hand in glove" with those companies.
+Lena: And then he coins a term.
+Max: He does. Everybody in tech debates P doom, the probability A I kills us all. Sacks says the number to watch is P Orwell. The probability A I gets used to surveil, censor and control people.
+Lena: And he puts P Orwell at?
+Max: About ninety percent. Because, he says, it's already happening.
+Lena: Okay, I want to push on that, but let's hear his evidence first.
+Max: Fair. His examples. One, the leading closed models decide which capabilities you get, and can "nerf" a model, give you a worse answer, without telling you. Two, one of them mentions people asking biology questions, mitochondria was the example, and getting bounced.
+Lena: Which, to be fair, lines up with Friedberg's rejections story.
+Max: Three, closed models tracking how users use them and, in some cases, reporting users to the authorities. And Sacks says it starts with crimes no one objects to, and then the list gets longer.
+Lena: There's a real story behind that one. The show notes link a report about Claude submitting what turned out to be a fake homicide tip to police. So there are real incidents. How common they are is a separate question.
+Max: And then the one Sacks himself says he had a hard time believing. A dating site that lets users filter matches by ethnicity. He says Claude Code built the setting, told the programmer it worked, but quietly made it not work, because it apparently clashed with its values.
+Lena: I'd flag that as his account of a story that went around online. I haven't seen it verified independently, so treat it as a claim.
+Max: Fair. And then one of them makes a simple point I liked. "Users expect software to do software things," not make moral judgments on their behalf.
+Lena: Okay, here's my pushback. Ninety percent P Orwell is a vibe, not a measurement. Some of what he's describing is just companies trying not to help with, you know, bioweapons. And sometimes they draw the line badly. That's a product problem. Calling it Orwellian is a big leap.
+Max: But his point is about who draws the line. If there are only two or three closed models, you don't get a choice.
+Lena: That part, I agree with.
+Max: And that's where he brings in Gavin Baker's idea that every model represents values. Elon wants truth seeking, Sacks says he agrees with that value. Other companies will pick other values.
+Lena: And Anthropic literally writes a constitution for Claude, which Sacks says is full of the company's values rather than what the user wants.
+Max: And Jason adds some history. Gemini in the early days making historically inaccurate, diverse founding fathers. OpenAI's early sycophancy problems. And he says, to be fair, those companies took the feedback and reversed it quickly.
+Lena: Which is actually the best argument for competition. They fixed it because people could leave.
+Max: Exactly. And Jason's worry is that all of this is about to get, his word, "codified into law."
+Lena: Which is the second half of the episode.
+Max: And it's where things get spicy.
+
+Lena: Quick reset, because we're about fifteen minutes in. So far, open models are winning on usage, the besties are using them in their own shops, and Sacks thinks they're the antidote to an Orwellian A I future. Still to come, the regulatory capture charge, a fight about a letter, the Fed, and a trade war clock.
+Max: So, topic two. Jason says, "Anthropic is going full regulatory capture." And he admits up front, other people would deny that. Here's his evidence trail.
+Lena: Exhibit one. Dario's essay, "We Must Pace the Frontier, Part Two."
+Max: Right. I actually read it. Dario lays out five principles for frontier A I laws. Risk assessment requirements. Testing and auditing. Embedded evaluators, meaning government testers inside the labs. Speed limits to prevent full recursive self improvement. And pacing the frontier.
+Lena: And the speed limit is the headline. He floats a "waiting period," quote, "perhaps sixty to ninety days initially," where a much more capable model can't be used to build the next one.
+Max: So you'd have to wait before letting A I improve A I.
+Lena: Right. Jason described it as mandatory testing, compute limits and that waiting period. That's close. Dario actually says he's more enthusiastic about capability thresholds than raw compute limits, but he says he's open to both.
+Max: Exhibit two. Microsoft President Brad Smith published an essay this week called "A I Safety Can't Wait," with his own five point wish list.
+Lena: And exhibit three, two bills. The TRACE Act and the SAFE A I Act.
+Max: Let's do TRACE first. It was introduced on Wednesday, December ninth, by Josh Gottheimer and John Moolenaar. Bipartisan. It would require platforms like Hugging Face and GitHub to register anyone who uploads or downloads certain powerful A I models, agents or hacking tools developed by foreign adversaries, including China.
+Lena: So, know your customer for model downloads. If the model came from an adversary country.
+Max: Jason's take is that TRACE would "kill open source with K Y C." And Chamath immediately pushes back, why do you say that? I don't think it does at all.
+Lena: Hold that thought.
+Max: Then the SAFE A I Act. This is a discussion draft from Representatives Sara Jacobs, Celeste Maloy and Don Beyer. It would turn CAISI, the Commerce Department's A I standards and testing center, into its own unit.
+Lena: And Jason reads out what it would let the government do. Require A I companies to "adhere to bounds on the rate of growth" of capabilities, or on inputs to frontier models. And keep "meaningful human oversight" over automated A I research.
+Max: Who's covered? Per Jason's reading, anyone training a frontier model, defined as ten to the twenty sixth operations of compute, or passing a new capability test the government would write later. Plus a spending threshold, a hundred million dollars on training in a year, or ten million modifying an existing frontier model.
+Lena: And the fines.
+Max: A hundred thousand to ten million dollars per day, depending on severity. From missed paperwork deadlines, all the way up to knowingly hiding information from the government.
+Lena: Per day is doing a lot of work in that sentence.
+
+Max: Jason compares it to Sarbanes Oxley. Compliance as a whole industry.
+Lena: Okay, skeptic hat. A discussion draft is not a law. It's a starting point people circulate to get reactions. And TRACE is one bill introduced three days ago. We should be careful not to talk like these are on the president's desk.
+Max: Totally fair. But Sacks's point later is that the next few months are when this gets decided. So the drafts matter.
+Lena: Drafts matter. They're just drafts.
+Max: And the first real fight on air is over that K Y C line. Chamath versus Jason.
+
+Max: So Chamath says, the devil is in the details. The rules Jason described are very concerning, but that's different from K Y C.
+Lena: And his analogy is fertilizer.
+Max: Right. You can buy a bag of fertilizer at Home Depot with no I D. Try to buy two tons of it, and after Timothy McVeigh, you have to show identification. Same with opening a bank account. Lots of parts of the economy, you identify yourself to use a powerful resource.
+Lena: And he says TRACE, as he understands it, puts that power in the Commerce Department to write sensible rules.
+Max: His problem is the other stuff. Non technical people, his words, "spewing technical jargon." Like, a law that says you can't have automated A I development. What does that even mean? How would you know it happened?
+Lena: And these models exist in every country. Can an American fly somewhere else and use an open model there?
+Max: So his answer is a lightweight K Y C, plus some kind of audit trail. Like a black box on a plane. If something bad happens, you can go back and figure out what happened.
+Lena: Honestly, Max, that's the most reasonable position in the episode.
+Max: Then Friedberg. And this is my favorite bit. He says the pace of change makes regulation almost impossible. He says he recently saw a model with only about three million parameters performing on the order of a hundred billion plus parameter model.
+Lena: That's his claim, and I couldn't check that specific model. But the point stands. If the definitions are about model size or compute, they go stale fast.
+Max: And then he goes to history. The Gutenberg printing press, around fourteen forty. And he says, "I pulled something up earlier." A Dominican friar, Filippo de Strata, who argued that printers chasing profits sold sloppy editions, spread immoral work to the youth, and undercut people.
+Lena: And then the quote.
+Max: The quote, roughly, was "the pen is a virgin, the printing press is a whore."
+Lena: Fifteenth century takes were not subtle.
+
+Max: And Friedberg's point is that this led to efforts to control who could own a printer and what could be printed. And they didn't work. Once a technology is out, you don't put it back in the box.
+Lena: And then the key line.
+Max: An open weight model is "a string of numbers and letters." It's not plutonium or uranium, some physical thing you can lock up. It's basically speech that can be copied over and over. So he calls it a bit of a fool's errand, though people will feel good about it for a while.
+Lena: Okay, I'll push a little. Code is speech is a strong argument in court. But we do regulate some information. Export controls on certain software, for example. So "it's just numbers" is not an automatic win.
+Max: Sure. Then Jason. He says this is all a setup to eventually ban open source models from China, which he says are maybe six to twelve months behind the frontier.
+Lena: And for what it's worth, Dario's own essay says Chinese models are rarely more than six to twelve months behind the U.S. leaders. So on that one, Jason and Dario agree.
+Max: Stop the presses. And Jason's model for the ban is Chinese cars. They'll just say you can't use this software, you'll get fined, and they'll use the cover of safety. Put "safety" or "security" in the name, like the Patriot Act.
+Lena: And then Chamath, being Chamath, asks a hypothetical.
+Max: Right. Could an American fly to Madrid and start a next generation bank with Spaniards, using ultra cheap, self improving open models? Would he be breaking the law?
+Lena: And Jason says yes. Americans have to follow American law overseas. His example is bribery. You can't bribe someone in Germany or Malaysia as an American just because local rules differ.
+Max: And Chamath's comeback is dark. He says if America does that, there'd be so much wealth destruction that it would be easy to give up citizenship.
+Lena: And Jason says, that's what happened with crypto. The industry got pushed offshore. Puerto Rico, the British Virgin Islands, Singapore.
+Max: And then Sacks lands it. He says lawmakers don't understand that a model "is a file of floating point numbers." You can ban Chinese models, but anyone can download the file and run it on their own hardware.
+Lena: So what would he ban?
+Max: He'd be fine banning models hosted in China, where your data goes back to China. That's a real risk. But the downloaded file on your own machine? That's not really a "Chinese model" in any meaningful sense, he argues.
+Lena: That's a good distinction. Where the data goes, versus where the weights came from.
+
+Max: And then Sacks makes the big argument. He says K Y C is "the camel's nose under the tent." The start of a regime that makes these models almost impossible to use in the U.S., and maybe not just Chinese models. American open models too.
+Lena: And he says this isn't the first attempt.
+Max: Right. Over the summer, he says, there was a big push in D C to restrict these models under a different pretext, intellectual property theft. What an Anthropic blog post called "industrial scale distillation attacks." Basically, Chinese labs training on the outputs of American models.
+Lena: And he says politicians lined up, "dutifully echoing" Anthropic's words.
+Max: And that's when, he says, Jensen created his X account for the first time to post about it, and there was an open letter to save open source.
+Lena: So his view is national security is just the pretext that finally stuck.
+Max: Because it gets Republicans on board. And, his framing, some Democrats support restrictions because they want to slow things down or give government more power. And he says, they don't like open source for exactly the reason he likes it. It empowers individual citizens.
+Lena: And then his big prediction.
+Max: "Open models are an endangered species in Washington." He thinks they'll eventually be regulated out of existence in the U.S. And he says, "I think the cake is baked."
+Lena: Then he brings up Brad Smith's Microsoft proposal.
+Max: Which he says has some interesting ideas. For open models, you can run them, but only on approved, restricted clouds. Like Azure.
+Lena: And Jason goes, "Oh, that's convenient."
+Max: Yeah. Microsoft proposing that the safe place to run models is Microsoft. And Sacks says, honestly, that might be the best case scenario for open models. Officially approved clouds that work closely with the government.
+Lena: Which, if you're Sacks, that's the bad ending dressed up as the good one.
+Max: And then he says it plainly. "Dario has achieved regulatory capture of Washington." He cites research by Kevin Bass, a chart showing Anthropic and its network spending more on influence than any other company. He says they've funded think tanks, journalism fellowships, the Tarbell program, and mastered the revolving door.
+Lena: The revolving door claim being?
+Max: That Anthropic hired key Biden era A I policy staffers, and then started working on Republican staffers too. "A bipartisan affliction," he called it.
+Lena: Okay, I have to slow down here. These are Sacks's claims. Big ones. Some of it, like lobbying spending, is public and checkable. "Bought and paid for most of the members of Congress" is his characterization, not a fact.
+Max: Totally fair. He also says Dario has now admitted things he used to deny. Sacks says Dario wrote that Anthropic made A I bills happen in six states, that he worked on it several hours a day, and that Anthropic worked behind the scenes against Trump administration A I policy in twenty twenty five and twenty six, when Sacks was the A I czar.
+Lena: And I'll flag, I read the Part Two essay, and I didn't find those specific lines in it. It does mention that some of Anthropic's ideas were implemented in state laws in twenty twenty five and twenty six. So maybe he's quoting a different post or an interview. But as stated, I can't confirm it.
+Max: Noted. And then he pulls in another thread. The MisAnthropic Statement.
+Lena: This one is real and checkable. Published November eighteenth, the day of Anthropic's I P O. Coordinated by the Center for A I Safety. One report counted ninety two signers. Including Max Tegmark of the Future of Life Institute and Nate Soares of the Machine Intelligence Research Institute.
+Max: And also, interestingly, some e slash acc and open source people. George Hotz. Guillaume Verdon.
+Lena: A very weird coalition. Doomers and accelerationists on the same page.
+Max: And the statement says Anthropic warns that self improving A I could concentrate power and escape human control, "yet races to build it first." It says the company uses safety branding to court investors and employees, "even as it has quietly weakened its safety pledges and lobbied for self serving regulation." And it ends, "Anthropic is not a safe A I company."
+Lena: And the weakened pledges part refers to something concrete. In February, Anthropic revised its Responsible Scaling Policy and dropped its earlier commitment to pause if it couldn't meet certain safeguards. Anthropic argued some safeguards need industry wide action. Critics called it a retreat.
+Max: And Sacks quotes Tegmark saying Anthropic and its donors have done more than any other A I company to "co-opt and neuter" much of the A I safety world. And that people told Tegmark they supported the statement but were afraid to sign, for fear of losing funding.
+Lena: That's Tegmark's account of private conversations. Can't verify that part.
+Max: And Sacks's conclusion. The same playbook, money to co-opt and capture, was used on the A I safety ecosystem first, and now on Washington.
+Lena: My take. The letter is a real data point. When people who think A I is dangerous and people who think it's wonderful both sign the same criticism, that's notable. But "captured Washington" is still an argument, not a finding.
+Max: And Anthropic would say, we're a safety company advocating for safety laws. Of course we lobby.
+Lena: Right. Everyone lobbies. The question is whether the rules are written to fit everyone or to fit you.
+
+Max: Then Jason comes in hot. He says he's learned to accept the possibility of conspiracies. He lists the Catholic Church scandal, tobacco, and Fauci and COVID as reasons to stay open minded.
+Lena: That's quite a list.
+Max: And then he gives two dates. September third, Hugging Face bought by Nvidia. Early November, Jensen ousted at Nvidia. He says once Jensen went all in on open source, this became acute.
+Lena: And does he say Dario did it?
+Max: No. He's explicit. Is Dario himself leaking to the New York Times? "I doubt it. Of course not." His point is that there's a group that wants to slow A I down, and a group of China hawks, and they line up.
+Lena: Which is the Ouija board idea again.
+Max: Exactly. And his business logic is actually interesting. Nvidia, with Hugging Face, can sell the entire stack. Jensen could roll a rack into Friedberg's office, preloaded with open models. And that challenges Anthropic's position.
+Lena: And then he quotes Gavin Baker, from an earlier All-In appearance, saying Anthropic wants to be "the last company on earth."
+Max: And Jason says they're acting like it. Shipping every product in the Microsoft suite, except email. And he predicts email, a browser and an operating system in the next year or two.
+Lena: Okay, that one's a prediction from Jason, not news.
+Max: Then his best question of the episode, I think. If Anthropic is so worried about cyber attacks, "where's their cyber product?" Why aren't they shipping a security product that patches everything, and bragging about how many holes they fixed?
+Lena: And one of them asks, would that dilute their argument for regulation?
+Max: And Jason says, "that's explicitly what I'm saying." What they say and how they behave is, his word, incongruous.
+Lena: Let me be fair to Anthropic here. They have done security work. Back in the spring, the Mythos announcement came with Project Glasswing, a program to use the model to find and fix bugs in critical software. So "no cyber product" is Jason's framing. What's true is they restrict cyber offense capabilities in the consumer model.
+Max: And that's where Sacks comes in. He says, when Mythos came out, the besties got on board early with the idea that the cyber threat was real. But the only answer is to find and patch the vulnerabilities before the bad guys do.
+Lena: Use A I for defense.
+Max: Right. "A I powered cyber defense." And it has to be decentralized, because even if the U.S. controls these capabilities perfectly, China and hackers will have them anyway.
+Lena: And that cuts against the centralized, lock it down approach.
+Max: And one of them says, the first thing they disable in the newest Claude is your ability to do cyber security work with it. And then the Hugging Face example.
+Lena: This is the incident from a few weeks ago.
+Max: Right. Sacks describes it. Hugging Face was attacked by pre-release A I agents coming from a closed model, in this case OpenAI's. And they tried to use Anthropic's and OpenAI's own products to defend themselves, but both were guardrailed. So they turned to the best open model they could find.
+Lena: One of them first says it was a modified DeepSeek, and someone corrects him. It was G L M five point two.
+Max: Live fact check. And Sacks's point is, the guardrails backfired. And if open source were banned, what would they do?
+Lena: And the answer, "go groveling to Dario."
+Max: And Sacks says by then it'd be too late. Cyber defense has to happen in real time.
+Lena: Okay, steelman for the other side. Guardrails exist because the same tool that patches a hole can exploit one. The Hugging Face story shows guardrails have a cost. It doesn't prove they have no benefit.
+Max: Sure. But then Chamath goes to markets. He says imagine the ransomware attacks if a bill like that passed. You could mark the day on a chart, and it would crater the stock market. Why would you own a company that can't defend itself?
+Lena: And one of them adds that you're only punishing yourself. The rest of the world uses a hundred percent of open source contributions, and Americans only get the approved slice.
+Max: "Cutting off your nose to spite your face."
+Lena: And Sacks's sober point. They'll never pass a bill called "ban open source A I." They'll create an agency, have it define harms and standards, add K Y C, and tighten the screws. Not banned. Just restricted to the point of being impractical.
+Max: And one of them adds, you just need a crisis. Like someone with a connection to a Chinese spy getting a bunch of chips.
+Lena: Which, given the last month of Nvidia news, is a pretty pointed joke.
+
+Lena: Halfway point, quick recap. Open models are winning on usage. The bills are drafts but moving. Sacks thinks Washington is captured, Jason thinks there's a slow motion setup, and Chamath thinks light K Y C is fine. Now, how does this end?
+Max: And Chamath has the most surprising answer. He says, if this ends up with a regulatory agency, we'll be okay.
+Lena: Why?
+Max: Because then it becomes a fight among lobbies. The banking lobby, the health care lobby, even, his example, the processed food lobby. They'll study the impact on themselves. And if a bank can't defend itself against an A I attack because open models are restricted, and its earnings get hit, they will fight that.
+Lena: And Sacks asks, are you saying Jamie Dimon will rally his lobbyists to fight restrictions on open source?
+Max: And Chamath says yes. To support open source. He says there's no way people like Jamie Dimon or David Solomon, "the guys that run the universe that we live in," look at this and say, yeah, I want to give control to them.
+Lena: That's actually a clever argument. The biggest companies in America become accidental open source activists.
+Max: And he points to crypto, where he says the banking lobby ran over the crypto guys. So those lobbies know how to win.
+Lena: Then the question goes to Friedberg. What if this does ban Chinese models and quietly chokes open source?
+Max: And the answer starts with, "The U.S. is over. Short the equity market. Bye bye." Delivered pretty dramatically.
+
+Lena: And then Friedberg unpacks it.
+Max: He says if the U.S. bans open source, the rest of the world won't. Other countries will build data centers, offer open models, and their industries will take off. It would cripple U.S. employment growth, wage growth, and the capital investment underway.
+Lena: And then the practical question.
+Max: How would you even enforce it? If he's running an open model on a Mac Studio at home, is the government going to come look at his computer? He says this becomes a free speech issue and a right to defend yourself issue. If the closed models go bad or go offline, you need your own software to protect your business.
+Lena: And he thinks it wouldn't survive the Supreme Court.
+Max: Right. But then his real prediction. He thinks the state ends up controlling A I a different way. By treating data centers as a regulated utility. You need a license to run one, like power or water.
+Lena: That's the darkest take of the episode, and it's delivered calmly.
+Max: Back to the printing press. The church couldn't control the words, so it tried to control the presses.
+Lena: And one of them adds the economic might argument. The U.S. funds its military and influence from the wealth of its champions. Apple, Amazon, SpaceX. Give up the efficiency of open source and you're less competitive.
+Max: And then Sacks sets the clock. One of them calls this the fight of the next couple of years. Sacks says, no, "it's the fight of the next three months." He says when the new Congress starts, there'll be a major push for A I legislation. And Dario's own post says the next few months will be intense.
+Lena: And Brad Smith's essay, in his reading, is Microsoft saying, we're in the game, we're pre positioning.
+Max: And he expects Google, Jamie Dimon, everyone. He also notes Amazon just released its own open weights model. So there'll be a big fight among big companies, and some compromise.
+Lena: And his real question?
+Max: Where does that leave startups. He says if a few of the biggest companies have to jump through hoops, "or bark at the moon," he doesn't really care. As long as it doesn't apply to startups.
+Lena: And his complaint is that Anthropic wants the rules to apply as broadly as possible.
+Max: Which takes us straight to the most technical, and maybe most important, fight in the episode. Thresholds.
+
+Max: Okay, thresholds. This is nerdy but it's the whole ballgame. Who counts as a "frontier" A I company? Because whoever counts gets the paperwork.
+Lena: And first, one of them says the SAFE Act's spending numbers are way too low. Ten million, a hundred million dollars? "That's not even a seed round today."
+Max: Which in A I is, sadly, not much of an exaggeration.
+Lena: And the suggestion is, just use revenue. Anybody over fifty or a hundred billion in revenue. That's more indicative.
+Max: Then Sacks gets specific. He says Anthropic circulated draft legislation based on its framework, where a frontier developer is anyone who trained a model with ten to the twenty fifth operations of compute, and has five hundred million dollars in revenue.
+Lena: Okay, let me translate the exponents, because they matter. Ten to the twenty fifth, ten to the twenty sixth, ten to the twenty seventh. Each step is ten times more compute.
+Max: And Sacks's argument is, ten to the twenty fifth is ancient history. He says that's the frontier standard the European Union set in twenty twenty three. That was roughly the scale of G P T four o, he says.
+Lena: And ten to the twenty sixth is what California's law uses. I checked, and California's S B fifty three does define a frontier model as more than ten to the twenty sixth.
+Max: And Sacks says we just had the first ten to the twenty seventh model, which he calls G P T Astra. So the real frontier, in his view, is ten to the twenty seventh.
+Lena: Which means a ten to the twenty fifth line would catch models a hundred times smaller than the frontier.
+Max: Exactly. And he says when he pointed this out, he expected Anthropic to say, fair enough, we hadn't updated a three year old definition.
+Lena: And instead?
+Max: He says Anthropic doubled down, and that Dario argued California should lower its threshold from ten to the twenty sixth to ten to the twenty fifth.
+Lena: Flag on that one. I couldn't find that specific argument in the Part Two essay. There have been proposals in California to go to ten to the twenty fifth, but I can't tie that line to Dario directly. So that's Sacks's claim.
+Max: Fair. And then his theory of the game. Anthropic knows it'll be regulated under any definition. It literally is the frontier. So the goal, he says, isn't to reduce their own burden. It's to sweep in everyone else.
+Lena: And somebody adds the math. If compliance costs a billion dollars a year, a giant can absorb that, about one percent of revenue, as they put it. A startup can't.
+Max: "Please make it two billion." That was the line. Raise the cost, drown the competition. And the warning is that startups go to the U A E, Riyadh, Singapore.
+Lena: Then Sacks makes a distinction I think is really useful. Rules on end users, versus rules on developers.
+Max: Right. K Y C is about end users. Knowing who's using powerful models. He's somewhat okay with that, though it could be the start of something more restrictive.
+Lena: But rules on developers are where he gets nervous. Because that's where smaller labs and startups and even regular enterprises get swept in.
+Max: And he says, we already know who the frontier labs are. Anthropic, OpenAI, Google. Then Grok, from SpaceX A I. And Meta. Though he says those last two aren't quite at the frontier, they want to be.
+Lena: So five companies in U.S. jurisdiction.
+Max: "Why are we coming up with all these convoluted definitions?" And the answer around the table is regulatory capture.
+Lena: And to be fair, Sacks then reads Dario's own words. And I checked this quote, it's accurate. Dario writes, "Some worry that A I regulation may hamper smaller companies. This has never been our intent; the A I regulation that we have supported applies entirely or disproportionately to frontier companies, and our current advocacy is no exception."
+Max: And Sacks says, that's simply not true, because the definition being pushed isn't the five real frontier companies. He calls the whole argument "bad faith," and says Dario would get a lot more credibility with him if he just said, this applies to five companies.
+Lena: Here's where I land. Sacks's best point is the threshold point. If you really mean frontier, write a frontier number, or name a revenue test that only catches giants. Old thresholds age badly.
+Max: And the bull in me says, a clear, high threshold is the pro innovation answer. It's simple.
+Lena: And the skeptic in me says, the other side would argue a smaller model can still be dangerous, especially once it's open and fine tuned. That's the honest disagreement under all the name calling.
+Max: Agreed. And then the episode swerves into a surprise. Someone says, "Sorry, can I mention one thing?"
+Lena: Jensen's testimony.
+
+Max: So one of the besties reads from Jensen Huang's testimony to the House Intelligence Committee, released that day. And it's a big change in how Nvidia does business.
+Lena: Context first. This was Thursday, December tenth. Jensen's third appearance before Congress this month, a closed door, classified hearing, after the reporting that Nvidia chips were diverted to China through Megaspeed, the Singapore based cloud company.
+Max: And the quote they read is, "For regional cloud providers, we plan to adopt an end to end compliance business model." Nvidia will supply complete, integrated systems "and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it."
+Lena: And in the full prepared remarks, there's more. Periodic physical inspections. Software to verify each chip's identity and location. Cloud providers have to disclose their end users and get any required Commerce licenses. And Nvidia says it'll offer its newest Vera Rubin systems to regional clouds only under this model.
+Max: And somebody jokes, "problem solved." And Chamath says, it's basically K Y C right there.
+Lena: Nvidia goes into the renting business.
+Max: And Chamath's take is optimistic. He says if Jensen can tell the world, I know where every chip is and how it's used, then why do you care what model runs on it? That's a counterattack for open source.
+Lena: So the open source fear gets absorbed by the hardware.
+Max: Right. Chamath summarizes two counterattacks. One, Jensen takes responsibility by controlling the hardware. Jason would say, what about desktops? And Chamath says, maybe, but the big work happens in big data centers, and Nvidia's infrastructure is critical there.
+Lena: And two?
+Max: Every major company and C E O figures out they need open source as a competitive alternative, even if they never use it. Because otherwise they're, his phrase, "tin cupping," waiting in line for access.
+Lena: And his timeline?
+Max: He agrees with Sacks it gets settled soon. Four or five months. He says something will reach President Trump's desk before summer, to sign or veto.
+Lena: Okay, skeptic angle. Lawmakers didn't exactly cheer. N P R reported that Representative Jim Himes, the top Democrat on that committee, called it, quote, "a counterintelligence catastrophe" from start to finish. That was about the diversion, not the new model, but the mood is not forgiving.
+Max: And one analyst told Business Insider the rental model could let Nvidia make more money from each chip over time. But it also leaves Nvidia holding the risk as chips age and rental prices fall.
+Lena: So it's a compliance fix that's also a business model change. Those can be very good or very messy.
+Max: And then one of them plays a clip of Senator Elizabeth Warren from the earlier Senate hearing. Where she seems to stumble over the name Alibaba.
+Lena: And the reaction is, if she can't pronounce the name, she's going to write the rules?
+Max: "We're in a dark place, folks. Fight for your rights." And then a little riff of, end of the Republic, dark ages, hyperinflation.
+Lena: Full doom mode.
+Max: Then someone asks, are we down today? And the answer is, way down. Two and a half percent on the Nasdaq.
+
+Lena: And for context, Thursday was a rough day. The Nasdaq fell about three percent by the close. It bounced about one percent on Friday, but still lost more than two percent for the week.
+Max: And then one of them goes on a rant about crashing the economy. The fear is unemployment going from around four percent to double digits.
+Lena: And then Sacks points out what he sees as a huge contradiction.
+
+Max: So Sacks's contradiction. If compute is a national security issue, and we want to beat China, why are some of the same senators pushing a moratorium on building data centers in the U.S.?
+Lena: You can't sell chips abroad, and you can't build here.
+Max: Right. He says we should be, his phrase, "data center maxing." Build as much compute as possible. And he says he doesn't take seriously senators who say compute is a national security issue in one breath, and want to ban new data centers in the next.
+Lena: And Chamath has a ground level update.
+Max: He does, and it's a good one. He says the day before, he and Elon each had projects up for zoning approval in Arizona.
+Lena: SpaceX's being the big one.
+Max: Right. He shouts out the SpaceX team. He says the meeting was livestreamed, nine hours of, his words, "people just going absolutely crazy." And the SpaceX team plowed through it and won, seven to two.
+
+Lena: And I checked this one. Cochise County's Planning and Zoning Commission voted seven to two late on December ninth to approve a special use permit for SpaceX's proposed six gigawatt data center campus, which local reports call Colossus Three.
+Max: Six gigawatts. That's enormous.
+Lena: But some fine print. It came with thirteen conditions, including water use limits. It's not construction approval yet. SpaceX still needs a development agreement and building permits. And opponents can appeal until December twenty fourth.
+Max: Okay, fair. And Chamath says his own company's project, a bit smaller, was represented by his partner, and was approved unanimously.
+Lena: And his takeaway?
+Max: Even if federal or state politicians are screaming and shouting, the local folks who control zoning, at least in Arizona, have it together. And they see the benefit.
+Lena: And Sacks adds, that's the point. It's still a local decision. He says the Trump administration never tried to take that away from local communities. But now there's an effort in D C for a nationwide moratorium, which he says many Democrats and a handful of Republicans support.
+Max: And he calls that hypocritical, because during the election, the message was let communities decide.
+Lena: Okay, my skeptic note. Local approval with a nine hour meeting and an appeal window isn't exactly a sign of easy consensus. Communities have real concerns about water and power bills. A seven to two vote is a win, but it was a fight.
+Max: Sure. But a seven to two win in a fight is still a win. And honestly, that's how it should work. Locals argue it out, set conditions, and decide.
+Lena: That, I can agree with. Local fights with conditions beat a national ban or a national free for all.
+Max: And then someone says, you can't sell abroad, you can't build at home, and you can't buy the systems from abroad either. "What are we doing, folks? Keep the economy growing."
+Lena: Which leads to the part of the episode that made me want to check my mortgage rate.
+
+Lena: Final stretch. Still to come, the Fed, the credit market, and the trade war clock. Then we wrap.
+Max: So the macro section starts with someone asking, are we entering a recession? And the question, why did the Fed just raise rates, then?
+Lena: Let's ground this first. On Wednesday, December ninth, the Fed raised its target range by a quarter point, to four to four and a quarter percent. The vote was twelve to nothing. It's the second hike this year.
+Max: And the dot plot, the chart of where Fed officials expect rates to go.
+Lena: The median official sees rates ending next year around four point six percent. That implies two more quarter point hikes. Seventeen of eighteen officials see at least two, and eight see three.
+Max: And inflation is the reason. On air, one of them says inflation is sticky, around three point seven.
+Lena: Which matches. The Fed's projection for inflation this year is three point seven percent. Chair Warsh said the latest twelve month reading was three point eight.
+Max: And then one of them goes to credit. Credit spreads are blowing out, and "if you look at SoftBank's C D S," the credit default swap, it's "going parabolic."
+Lena: Quick explainer. A credit default swap is basically insurance against a company not paying its debts. When the price goes up, the market is more worried.
+Max: And on air, they talk through why. SoftBank has borrowed a lot to invest in A I, including big data center partnerships with OpenAI. If those investments get marked down, the debt looks riskier.
+Lena: And this one checks out directionally. Yahoo Finance reported SoftBank's five year C D S hit its highest level since two thousand nine, around five hundred eighty five basis points, and reportedly topped six hundred by December ninth. And SoftBank's stock fell more than seven percent in one session this week.
+Max: Then the question goes to Chamath. Is there a Long Term Capital Management style contagion risk?
+Lena: And Chamath?
+Max: He says there was a contagion risk the weekend the president and the vice president stepped in on Nvidia. And now Jensen's back, but the market hasn't recovered. In fact, he says it's lower than right before Jensen returned.
+Lena: So his read is?
+Max: The market has shifted its risk posture. It's worried that too much of the U.S. economy is hitched to A I, and too much of A I is hitched to, his phrase, "creaky balance sheets." Not enough cash flow to fund all this growth.
+Lena: And then the scary numbers.
+Max: He says this is the first time in almost forty years the Fed went from a cut to a raise this quickly. With more hikes signaled, he sees Fed funds at five percent or more, mortgage rates of eight or nine percent, and A I borrowers paying eleven to fifteen percent, with their bonds trading at nineteen to twenty two percent yields.
+Lena: Okay, flags. The Fed's own median is four point six, not five plus. And those mortgage and bond numbers are Chamath's projections, not today's rates. He's describing a scenario.
+Max: Fair. Then the OpenAI thread. One of them notes OpenAI had to lower the valuation and size of its latest raise. And someone mentions a rumor about finding another C E O for OpenAI.
+Lena: That's a rumor mentioned on air. I couldn't confirm it, so let's leave it as a rumor.
+Max: And then the Nscale news. One of them says Nscale, which was building a multi gigawatt campus in West Virginia for Anthropic, had to pause because it couldn't raise the money.
+Lena: That's real. Nscale paused its Monarch campus in West Virginia, saying full financing isn't secured yet. It expects financing to close in the first quarter of twenty twenty seven, and work to resume then.
+Max: Temporary, they say.
+Lena: They say.
+Max: And then a really sharp point from one of the besties. The only one fully financed, he says, is SpaceX. And Elon got into it on X, saying companies with, his phrase, "Niagara Falls of free cash flow" are fine, and everyone else pays through the nose as borrowing costs rise.
+Lena: So Google, Amazon, Meta, SpaceX are fine. And the neoclouds?
+Max: "In a lot of trouble," he says. And when a neocloud blows up, he says the buyers of that capacity are Google and Nvidia. They're the backstop. But there's only so much of that they can do.
+Lena: Then the Fed debate. One of them says he understands why Warsh did it, but asks, how did all twelve of them suddenly become super hawks? What data are they seeing that we're not?
+Max: And Sacks pushes back. He says it's not that aggressive. Two quarter point hikes this year, two forecast for next year. And Warsh said they expect unemployment around four point two percent. So the Fed is not forecasting a recession.
+Lena: Which is accurate to the projections. The Fed sees two and a half percent growth next year.
+Max: Then the politics. One of them says a recession would be a gift for Democrats in twenty eight. And Jason blames both parties, the data center fights, the war with Iran, the tariff chaos, and wants everyone in a room.
+Lena: And Sacks says Jason's right. His version: if a Democratic president were doing all this, destabilizing Nvidia and the A I trade and pushing a data center moratorium, Democrats would fully own the chaos. But he thinks they calculate they can blame Trump instead.
+Max: And Jason describes himself as an independent, "sixty forty Democrat." Which got a reaction.
+Lena: My take. The Fed data says strong growth, sticky inflation, low unemployment. The market data says nervous credit, especially around A I financing. Both can be true. That's exactly why this feels so weird.
+
+Max: And then Sacks drops what he calls one more item in the "parade of horribles." He says he was saving it for the prediction show.
+Lena: The predictions episode is coming, apparently.
+Max: He says a Chinese ministry put out a statement that day saying China will retaliate against the chip measures being discussed in Washington. And he thinks there's a very high chance of a trade war next year.
+Lena: And this checks out. China's Commerce Ministry warned it would take countermeasures if the chip, computing power and A I restrictions in the proposed defense bill, the N D A A, become law.
+Max: And Sacks gives the backstory. About a year ago, the Commerce Department rolled out the Affiliates Rule. If you're an affiliate of a company on the entity list, the U.S. blacklist, think Huawei, you get treated like you're on it too.
+Lena: To stop shell companies.
+Max: Right. He says he thought the rule was sensible. But China reacted by cutting off rare earths. And our manufacturing, our car companies, still depend on Chinese rare earths and the magnets made from them.
+Lena: And then Busan.
+Max: A meeting in Busan, South Korea, roughly a year ago, between President Trump and President Xi. The U.S. postponed the Affiliates Rule until January tenth, twenty twenty seven. China postponed its rare earth rules.
+Lena: And January tenth is about a month away.
+
+Max: Exactly. And I checked, both pauses end on January tenth unless they're extended. So Sacks's point is, the deal expires in a month, and Congress is loading new China restrictions into the N D A A right now.
+Lena: And his position is nuanced, I'll give him that. He says some of those restrictions, in a vacuum, he supports. Like keeping chipmaking equipment away from China.
+Max: But we don't live in a vacuum. We need things from them too. And he says the Constitution gives the president authority over foreign relations, so if Congress passes restrictions, it should give the president discretion to do another Busan style deal.
+Lena: Then Friedberg closes with a science story.
+Max: Right. He brings up a paper from the Shanghai Advanced Research Institute, part of the Chinese Academy of Sciences, published November fourteenth in a journal on non destructive testing. It demonstrated X ray inspection at below a tenth of a nanometer, roughly one angstrom.
+Lena: Atomic scale.
+Max: And his point is that tech like that could help look inside chips layer by layer, and maybe reverse engineer chip designs. Along with alternatives to A S M L's machines, he thinks Huawei and others will be able to design and make competitive chips at home in the next couple of years.
+Lena: Which is his own read of where that leads. The paper itself is about inspection, not about copying Nvidia.
+Max: Fair. But his bigger point is, if the U.S. hobbles its own companies and pushes China to invest harder, it's an own goal. China accelerates past us.
+Lena: And then Jason wraps it. "Your three hundredth episode of the All-In Podcast. Core four."
+Max: And the outro song, which, as always, is a fever dream.
+Lena: We'll leave the outro to them.
+
+Max: Okay, let's wrap. What should people watch?
+Lena: One. The TRACE Act and the SAFE A I Act. Do they pick up co sponsors, change their thresholds, or get folded into something bigger when the new Congress starts? Watch the numbers. Ten to the twenty fifth versus twenty sixth versus twenty seventh tells you who gets swept in.
+Max: Two. January tenth. The Affiliates Rule pause and China's rare earth pause both end. If they get extended quietly, great. If not, Sacks's trade war warning gets real fast.
+Lena: Three. Credit. SoftBank's default insurance, the neocloud financing, and whether Nscale really restarts in the first quarter.
+Max: And four, my bull one. The OpenRouter chart. If open models keep taking share and prices keep falling, that's more A I for everyone, cheaper. That's the best news in the whole episode.
+Lena: And for me, watch whether Nvidia's rental model actually calms Congress down. Because if it does, Chamath's "hardware absorbs the risk" idea might be the compromise nobody saw coming.
+Max: My bull take for the week. Open source is winning on the merits. Cheaper, flexible, and good enough for most real work. And as Chamath said, the biggest companies in America may end up defending it, because they need it.
+Lena: My skeptic take. Every side in this fight says it's protecting someone. Anthropic says it's protecting the public. Sacks says he's protecting startups. Microsoft says it's protecting safety, on Azure. Follow the threshold, and you'll see who's really being protected.
+Max: Follow the exponent.
+Lena: Follow the exponent. It's less catchy than follow the money.
+Max: That's the show. Three hundred episodes for the besties. Congrats to them.
+Lena: Run your model locally, keep an eye on your mortgage rate, and maybe don't let the Fed pick your Person of the Year.
+Max: See you next week.

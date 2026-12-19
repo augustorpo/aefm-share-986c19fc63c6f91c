@@ -325,5 +325,18 @@
     "guid": "aefm-share-techdigest-2026-12-12-24bcf08d",
     "chapters_url": "https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-12-12-24bcf08d/chapters.json",
     "transcript_url": "https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/techdigest-2026-12-12-24bcf08d/transcript.txt"
+  },
+  {
+    "title": "The Lutnick Rally, a $220 Billion Bet, and Buffett's Last Will",
+    "description": "Max and Lena unpack a wild week from the All-In crew — weaving together David Friedberg's Wednesday one-on-one with Amazon CEO Andy Jassy and Friday night's Episode 301 (\"Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will\").\n\nThis week's three big themes:\n1. The Lutnick Rally & Chip-Smuggling Hearing: Commerce Secretary Howard Lutnick's defiant Senate Banking Committee testimony sparked a 12% single-day bounce in Nvidia and added $1.5 trillion to the Nasdaq 100. Max and Lena separate real media overreach from what the besties glossed over — including Lutnick blaming Treasury/USTR's \"trade team\" more than three dozen times and AG Todd Blanche pushing back on his indictment remark. Former trade-compliance attorney Fiona MacLeod (fictional call-in) joins to break down the legal chasm between a private corporate \"no-sell\" list and Commerce's federal BIS Entity List.\n2. Escape Velocity vs. Amazon's $220 Billion Hardware Bet: Chamath and Friedberg argue AI has reached recursive self-improvement (citing Anthropic's report of replicating 31 days of March work in 3.8 hours in October, alongside METR's ~1.9x R&D acceleration study) and ask whether hardware makers are over-earning. Forty-eight hours earlier, Andy Jassy detailed Amazon's $77B quarterly / $220B annual CapEx bet, $580B backlog, $25B+ AWS AI run rate, and $1T AWS vision — plus Amazon's new 1.1T-parameter open-weights reasoning model, Ergo, data-center power and water myths, and near-term cybersecurity risks.\n3. Who Controls the Spoils of Capitalism: After Jassy warned that New York City's Delivery Protection Act could force Amazon's delivery operations outside the five boroughs, the NYC Council passed Intro 518 by 41-8 — triggering an explosive on-air clash between Jason Calacanis and Friedberg (\"Communist Calacanis\"). Then the besties turn on Warren Buffett's newly public $160B Douglas County probate will, with Sacks calling it \"obituary-maxing,\" Chamath blasting the scale of personal gifts, and Friedberg proposing to revoke tax-exempt status for all nonprofits and universities.\n\nAll-In episodes covered (window: Dec 13–19, 2026):\n- Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon & the Data Center Fight (Wed Dec 16, 2026)\n- E301: Lutnick Testifies, Market Rallies, RSI Potential, Buffett's Leaked Will (Fri Dec 18, 2026)\n\nSignal & Noise — All-In This Week (Public Edition). Figures cited from hosts and guests are presented as their claims, with public fact-checks noted on air.",
+    "date": "2026-12-19",
+    "folder": "all-in-weekly-2026-12-19-be1c9644",
+    "file": "all-in-weekly-2026-12-19-be1c9644.mp3",
+    "length": 37141862,
+    "duration": "01:01:54",
+    "pub_iso": "2026-12-19T08:10:50-05:00",
+    "guid": "aefm-share-all-in-weekly-2026-12-19-be1c9644",
+    "chapters_url": "https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-12-19-be1c9644/chapters.json",
+    "transcript_url": "https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-12-19-be1c9644/transcript.txt"
   }
 ]

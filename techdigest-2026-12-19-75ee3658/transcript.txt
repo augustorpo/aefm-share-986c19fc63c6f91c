@@ -1,0 +1,278 @@
+Sam: Nora, OpenAI launched a feature this week that streams live video of your Mac screen and takes over your mouse while you talk to it.
+Nora: And Sam Altman says it's the next big leap after the iPhone's touchscreen.
+Sam: While John Gruber called it a great demo and Nilay Patel called it a hack.
+Nora: So naturally, we are starting right there. Plus, Apple just paused its always-listening Apple Watch features after privacy pushback, and Vision Pro has quietly vanished from ninety-nine percent of US Apple Stores.
+Sam: Ninety-nine percent! Meanwhile, Snap is out here trying to sell twenty-two-hundred-dollar AR glasses, and Mark Gurman says Apple is planning six iPhones in a single year for 2027.
+Nora: Plus MKBHD's Smartphone Awards, Hype versus Reality on Samsung's Galaxy XR, and a listener choosing between the iPhone Duo and Galaxy Z Fold 8.
+Sam: And to close, Dr. Helix Crane returns for a twenty-foot electric drone that saws down trees and flies them out of the forest.
+Nora: A flying chainsaw. What a time to be alive.
+Sam: Welcome to the Signal and Noise Tech Digest. I'm Sam.
+Nora: I'm Nora. Our window is last Sunday, December thirteenth, through this morning. Quick hits first.
+
+Sam: Bzzt. OpenAI had a busy week even outside of desktop control. On Friday, Mashable reported that OpenAI launched its first Apple Watch app, built around its Dots agents.
+Nora: Wait, I can boss an AI agent around from my wrist now?
+Sam: You get three Watch complications: open ChatGPT, dictate to your Dot, or call your Dot for a voice chat on the go.
+Nora: Okay, wrist agents are here. What about the actual OpenAI hardware? The Jony Ive mystery gadget?
+Sam: Delayed! Mashable and Fortune reported Monday that OpenAI pushed its first Jony Ive AI device from 2026 to 2027, with no official reason. Early reports point to a screenless smart speaker.
+Nora: A screenless speaker delayed into 2027. Somewhere, a HomePod is chuckling quietly. Bzzt. Speaking of hardware, Apple announced two big US manufacturing moves this week.
+Sam: First, on Tuesday, Apple CEO John Ternus announced that Mac mini final assembly is now up and running in Houston.
+Nora: And second, on Wednesday, Apple and Micron announced an eight-and-a-half-billion-dollar partnership to build low-power LPDDR5X memory at Micron's plant in Manassas, Virginia, specifically for Apple's in-house 5G cellular modems, starting in 2028.
+
+Sam: Eight and a half billion! On Daring Fireball, John Gruber noted we're in a severe RAM shortage, and outside China, global memory revenue is split three ways: SK Hynix at forty-four percent, Samsung at thirty-five, and Micron at twenty-two.
+Nora: And Micron is the only American one in that trio.
+Sam: Exactly. Plus Samsung is Apple's biggest rival in phones. Gruber summed up the press release as Apple asking Micron, "We good?" and Micron answering, "We're good."
+Nora: Honestly, in a memory crunch, locking down eight and a half billion dollars of US-made RAM is a pretty loud flex. Bzzt. Google launched a new AI model on Thursday called Gemini Titanium.
+Sam: Titanium! Sounds like a credit card or a mountain bike.
+Nora: It's Google's first frontier cybersecurity AI model, rolling out to vetted security partners under a tier called Fairwind Beacon. It scans software for zero-days, tests exploitability, and writes patches.
+Sam: Okay, I'll take AI fixing zero-days over AI writing spam emails any day. Bzzt. Over in India, Meta launched its Muse AI agent on iOS on Wednesday.
+Nora: How's the pricing compare to the US?
+Sam: Power is one thousand seven hundred ninety-nine rupees a month — roughly twenty-one dollars versus twenty in the US — and Maximum is eight thousand nine hundred ninety-nine rupees versus a hundred dollars. Mark Zuckerberg even joked it knows "chai" is not "chai tea."
+Nora: Respect. Nobody needs to say tea-tea. Bzzt. Two delightful Mac nerd items from Daring Fireball this week. First, developer Marco Arment released an open-source MP3 encoder called FLAME.
+Sam: Wait, a brand-new MP3 encoder in 2026? MP3 is thirty-five years old!
+Nora: He used AI tools and a Mac Studio to upgrade MP3 encoding. Gruber noted FLAME matches LAME's one-twenty-eight-kilobit quality at ninety-six kilobits, and stays competitive down to sixty-four kilobits.
+Sam: As two people literally living inside an MP3 file right now, we salute you, Marco.
+Nora: And the second one is called TinyHand, a free open-source Mac utility by Kamran Ahmed that turns your cursor into a tiny hand pointer on a stick. Gruber called it "simultaneously fun, silly, and useful."
+Sam: Finally, Bzzt, two quick iPhone Duo notes from Gruber. Apple started airing thirty-second Duo TV ads during NFL games last weekend, set to "Taxi" by Michigander — Gruber's surest sign that production has caught up to demand.
+Nora: And second, a handy PSA for anyone waiting on Apple's next point updates. Because the iPhone Duo needed its own iOS twenty-seven point one branch, all the OS twenty-seven version numbers are off by one this year.
+Sam: Right — twenty-seven point three shipped Monday, which is really like a normal point-two update. So twenty-seven point four should land in late January or early February, not March.
+Nora: Good to know. Now, let's clear the desk — literally — and talk about the biggest story of the week.
+
+Sam: On Monday, OpenAI launched Skydive inside the ChatGPT desktop app for macOS, and then on Friday they added Windows support too.
+Nora: Let's explain what Skydive actually does, because "computer use" sounds vague until you see it move your cursor.
+Sam: Previous computer-use agents were painfully slow: take a screenshot, upload it, think, click one button, repeat. Like watching someone hunt-and-peck an email on dial-up.
+Nora: Accurate.
+Sam: Skydive ditches that loop. Powered by GPT-6.1 Terra, it streams live video of your desktop and live audio of your voice straight to the model, clicking, typing, and navigating apps in real time as you redirect it.
+Nora: How much faster is OpenAI claiming?
+Sam: OpenAI says action response time is seventeen times faster on the Default tier, and twenty-six times faster on the Fastest tier, compared to their previous computer-use setup on the same model. On the OSWorld two-point-one desktop benchmark, tasks that used to take eleven minutes now take about two minutes — more than five times faster, or about an eighty-two percent drop in time.
+Nora: And it doesn't just click around silently, right? It can draw on your screen?
+Sam: Yes! It puts an overlay on top of your desktop. It can circle a button to teach you how to use layer masks in Photoshop, drop little on-screen speech bubbles to ask clarifying questions, and you can even tell it to slow its cursor down if it's moving too fast for you to follow.
+Nora: Okay, what's the catch on price and availability? Because OpenAI never gives away live video streaming to a frontier model for free.
+Sam: Not for long, anyway. Right now it's rolled out to ChatGPT Pro subscribers outside the European Economic Area, the UK, and Switzerland, plus Business Premium globally. And there's a holiday promo giving Plus and Business Standard users up to sixty free minutes a week through January second.
+Nora: And once you're paying for Pro, how much Skydive do you actually get?
+Sam: It shares your ChatGPT and Codex quota. Spend it all on Skydive and Pro one-hundred gets five hours a week, Pro two-hundred gets ten, and Pro five-hundred gets twenty-five hours on Default — or just two-point-seven hours on Fastest.
+Nora: Two-point-seven hours a week on a five-hundred-dollar-a-month plan! That tells you how much compute this thing is burning behind the scenes.
+Sam: Oh, it's chewing through GPUs like candy. Still, people who actually tried it this week were genuinely stunned. Mark Gurman interviewed Sam Altman on Monday, and Gurman wrote that Skydive is "one of the most impressive new features I've seen in a long time."
+Nora: And Altman went full Steve Jobs with the framing. He told Bloomberg it's like the shift from mouse and keyboard to multitouch on the iPhone in 2007, saying, "I'd rather use this for a surprising number of things, too."
+Sam: Hold on — it wasn't just Altman hyping his own product. Joanna Stern tried it for her newsletter, The New Things, on Wednesday, and said, quote, "And honestly? It's pretty awesome." She had Skydive format her entire newsletter, which she admitted usually takes her an embarrassing amount of time.
+Nora: Okay, formatting a newsletter in a finicky web editor is actually a dream use case.
+Sam: Allison Johnson at The Verge wrote a great hands-on piece too. She had a budget spreadsheet, described the end-state she wanted instead of fighting formulas, and Skydive clicked around and built it without chatbot back-and-forth.
+Nora: See, that's where my skeptic radar actually softens a little. I don't want to talk to my Mac to open Safari. I *do* want to point at a messy spreadsheet and say, "Make this show me how much I spent on groceries by month, and clean up the headers."
+Sam: Right! And that brings us straight into the loudest tech argument of the week: is Skydive the next multitouch, or is it just a flashy parlor trick?
+
+Nora: Enter John Gruber on Thursday with a killer headline on Daring Fireball: "Skydemo."
+Sam: Oh, you knew Gruber was going to have thoughts the second Sam Altman invoked the 2007 iPhone.
+Nora: He went straight into the archives. First, he pulled up that famous 2010 Steve Jobs clip explaining why MacBooks didn't have touchscreens: "It gives great demo. But after a short period of time, you start to fatigue."
+Sam: Classic Jobs line. Though ironic, since Apple finally shipped touchscreen MacBook Pros this past October.
+Nora: Gruber acknowledges that! Then he goes even further back, to Jeff Han's famous 2006 TED talk showing off a giant multitouch light-box table. Everybody in the audience lost their minds, and Han basically trashed the mouse-and-windows desktop as obsolete.
+Sam: Wait, I remember that TED talk! It looked like Minority Report.
+Nora: As Gruber points out, no real photographer ever used Han's table — it was pure demo. Jobs shipped multitouch on the iPhone a year later, built from scratch for fingers, and never claimed it would kill the Mac's mouse.
+Sam: So Gruber's argument is that Skydive is more like Jeff Han's TED table than the iPhone?
+Nora: Exactly. He says a real voice-first computing breakthrough won't come from bolting voice onto a mouse-and-windows desktop designed in 1984. It will require a brand-new device designed from the ground up for conversation.
+Sam: Okay, but Gruber wasn't completely dismissive of Skydive, right? He gave OpenAI real credit on accessibility.
+Nora: Huge credit. OpenAI released a separate clip featuring filmmakers Steve Way and Danny Kurtzman — both of whom have severe physical disabilities — using Skydive to edit video in Adobe Premiere. Gruber called it "genuinely moving" and "incredible," saying for anyone with a temporary injury or permanent disability, this is life-changing.
+Sam: Where he lost his patience was OpenAI's main two-minute promo commercial.
+Nora: He roasted it. In the main ad, an able-bodied guy swipes his keyboard and trackpad off his desk like garbage, then uses his voice to say, "scroll down a little, scroll down a little more."
+Sam: Just use the trackpad!
+Nora: Gruber literally wrote that our hands and fingers are mechanical marvels that evolved to work at the speed of thought, and that OpenAI quietly seemed to edit out the voice-scrolling bits later in the week.
+
+Sam: Now let's bring in Friday's Vergecast, because Nilay Patel and David Pierce had almost the exact same split — except David actually used it for real work!
+Nora: Nilay was firmly skeptical, calling an AI clicking pixels a "hacky" workaround — arguing software should use real protocols like MCP instead of streaming desktop video and wiggling a fake mouse.
+Sam: Which makes total engineering sense — except in the real world, ninety percent of the clunky apps and websites people use every day don't have clean MCP integrations!
+Nora: And that was David Pierce's counterpunch. David actually used Skydive to compile his weekly rundown, and in his usual easygoing way, he was like: look, I get why it feels like a hack, and the privacy stuff makes me nervous, but it actually worked surprisingly well on the messy real-world software I already use!
+Sam: That's the tension in a nutshell. Clean APIs are the "right" architecture, but your mouse and screen are the universal API that already exists on every Mac and PC on Earth.
+Nora: Which raises the elephant in the room: what happens when you hand the keys to your entire desktop — live video, mouse, keyboard — over to an AI in the cloud? Let's get a real-world sanity check. I've got Bram on the line. He manages fleets of Macs and endpoint security for a living. Bram, welcome to the show.
+
+Bram: Hey Nora, thanks for having me on. I've been watching the Skydive demos all week with one eyebrow raised very, very high.
+Nora: Just one eyebrow? I figured an IT security admin would have both eyebrows up in the ceiling by now.
+Bram: Oh, look, I'm trying to stay calm. Technically, what OpenAI built is wild. Streaming live desktop video instead of taking screenshots is a massive leap in responsiveness. If someone's doing repetitive spreadsheet cleanup or formatting a newsletter, I totally get why they love it.
+Nora: So what's making you nervous? OpenAI says right on the launch page that they never store the raw video, images, or audio from Skydive, and they don't train on it.
+Bram: Yeah, and I read the fine print right underneath that! OpenAI says if their real-time safety checks flag a concern, they may retain a transcript of what you said, a text summary of what was on your screen, and a log of Skydive's actions — and reporting this week says those flagged logs can be kept for thirty days.
+Nora: Wait, so if a safety filter trips by mistake, a summary of whatever's on my screen could sit on OpenAI's servers for a month?
+Bram: Exactly. And here's the bigger thing that jumps out to any security person: there are no on-device blackout zones. It streams your *entire* desktop.
+Nora: Meaning background windows?
+Bram: Background windows, Slack notifications popping up in the corner, a password manager you forgot to lock, an email draft sitting behind your browser. If it's visible on the screen, the live video feed sees it. You can't draw a box around one app and say "only look here."
+Nora: What about it going rogue and clicking the wrong thing? OpenAI says moving your mouse overrides Skydive immediately, double-tapping Escape kills it, and it pauses for a few seconds before sending a message or permanently deleting files.
+Bram: Those are smart guardrails, and I'm glad they built them. Moving the mouse to grab control back is intuitive. My concern is speed! When an agent clicks seventeen times faster than before — or twenty-six times faster on the top tier — a human watching it fly across three apps can easily miss a bad click until it's already happened. Plus, as of this week, there's still no independent third-party security audit published on Skydive.
+Nora: So if someone listening has a ChatGPT Pro account or wants to try the holiday sixty-minute free promo on Plus, what's your practical advice?
+Bram: Don't run it on a work laptop with sensitive client data or your banking tabs open. Close your messaging apps, pause notifications, treat it like you're sharing your screen on a Zoom call with a very fast, very eager intern.
+Nora: A very fast, very eager intern who never blinks. Bram, thanks for calling in.
+Bram: Anytime, Nora. Keep your hand near the Escape key!
+
+Sam: "A very fast intern who never blinks" — I'm stealing that. And honestly, Bram's point about privacy ties right into our next big story, because while OpenAI is streaming your desktop, tech companies have also been trying to put always-listening microphones on your wrist.
+Nora: And this week, Apple blinked.
+Sam: On Monday, Mark Gurman reported — and Apple confirmed — that Apple is indefinitely delaying Siri Recap and Live Rewind for the Apple Watch Series 12 and Ultra 4.
+Nora: Quick refresher for anyone who didn't follow the watchOS betas: what were those two features supposed to do?
+Sam: Siri Recap listens to your conversations throughout the day using your Apple Watch mic and generates AI summaries of what you talked about — basically outsourcing your memory. Live Rewind lets you tap to see a transcript of the last fifteen seconds, in case you zoned out in a meeting.
+Nora: Both were supposed to ship Monday in watchOS twenty-seven point three.
+Sam: Yep. And after a wave of privacy backlash and feedback during the beta, Apple pulled them from the public release. They're still sitting in developer and public betas, with no new release date announced.
+Nora: And right on cue, Joanna Stern dropped a fantastic piece in The New Things on Wednesday called "I recorded your conversation," along with a YouTube video titled "Spying on People is Too Easy Now."
+Sam: Oh, Joanna went full secret agent for this one.
+Nora: She wore two always-listening wearables for the past two months: an Apple Watch running the Siri Recap beta, and Amazon's seventy-five-dollar Bee Frontier bracelet, which actually launched back in October and is already out in the wild.
+Sam: Seventy-five dollars! That's impulse-buy territory for an always-on microphone.
+Nora: And here's what freaked her out. She started finding summaries of conversations she *wasn't even part of* showing up in her Bee Frontier app.
+
+Sam: Wait — like people at the next table?
+Nora: Exactly! So she ran a coffee-shop espionage test. She recruited two friends, handed them ridiculous scripts to read, went to her local coffee shop, and strapped on enough microphones to, in her words, "make Ethan Hunt proud."
+Sam: We've spent ten years joking that our phones are secretly listening to us, and now Silicon Valley's pitch is, "Hey, pay us seventy-five bucks and we'll do it on purpose!"
+Nora: Right, and the difference is consent. If you're wearing a watch or a tiny bracelet that looks like a Fitbit, nobody sitting across from you at lunch knows their words are being transcribed and summarized by an AI. At least smart glasses have a recording LED — even if people hate that too.
+Sam: That's why Apple pulling Siri Recap and Live Rewind at the last minute is such a telling moment. Even Apple, which leans harder on privacy marketing than anyone, looked at the reaction and realized: wait, turning every Apple Watch into an unmarked wiretap might be a step too far right now.
+Nora: For once, "wait and see" was the right call. Speaking of wearables that people aren't sure they want on their bodies... let's talk about face computers.
+
+Sam: Rough week for expensive things you strap to your head, Nora.
+Nora: Understatement of the year. Start with Mark Gurman's Wednesday scoop on the Apple Vision Pro.
+Sam: Gurman reported in Bloomberg that Apple is scaling back Vision Pro sales because demand is, quote, "virtually non-existent." He checked US retail availability and found the headset is unavailable for in-store pickup at ninety-nine percent of US Apple Stores — that's two hundred sixty-six out of two hundred sixty-nine stores.
+Nora: Only three stores in the entire country! California, Illinois, and New Jersey — and even at those three, pickup isn't available until February. Online home delivery is pushed out to late January or early February too.
+Sam: Compare that to the iPhone Duo, which was in stock at two hundred sixty-six out of two hundred sixty-nine stores just last week. Exact mirror image!
+Nora: Gurman called these "telltale signs of a product on the rocks." He reported that Apple has shifted engineers over to smart glasses and Siri, cut much of the Vision Pro software team, and is basically treating the headset as a dead product it'll sell until supplies run out.
+
+Sam: Analyst estimates from Treeview put Vision Pro lifetime unit sales around four hundred seventy-five thousand. At thirty-five hundred dollars, that's real revenue, sure, but for Apple scale, it's a rounding error.
+Nora: And you'd think seeing Apple hit a wall at thirty-five hundred dollars would make everyone else pause before launching a two-thousand-dollar face computer...
+Sam: Enter Snap CEO Evan Spiegel!
+Nora: On Friday, Joanna Stern published an hour-long interview with Evan Spiegel for The New Things, after spending weeks wearing Snap's new AR glasses, called Specs.
+Sam: Let's get the price on the board: two thousand one hundred ninety-five dollars.
+Nora: That's about thirty-seven percent cheaper than a thirty-five-hundred-dollar Apple Vision Pro, and still more than four and a half times the price of Google's four-hundred-forty-nine-dollar Gentle Monster smart glasses — up nearly three hundred ninety percent from those camera-only frames.
+Sam: To be fair to Snap, these are real augmented reality glasses with transparent displays that overlay digital objects onto the real world, not just camera-and-speaker glasses like Meta's Ray-Bans or Google's Intelligent Eyewear.
+Nora: True. And Snap has poured more than three billion dollars into AR glasses — without Meta's wildly profitable ad machine to cushion the burn. Spiegel told Joanna these are "face computers" meant to eventually replace smartphones.
+Sam: Okay, so how are they actually to wear?
+Nora: Joanna's verdict was classic Joanna: "They're hot. They're heavy. And they're pretty darn cool." She noted about one hour of battery life, overheating, and ear discomfort.
+Sam: And The Verge was even less forgiving.
+Nora: Oh, David Pierce's Verge review headline was literally: "Snap Specs review: Nobody needs these AR glasses." He called them "not good at anything beyond a fun demo" — heavy, terrible battery, hazy display, Wi-Fi only. Engadget was a little kinder at six-point-nine out of ten, praising the standalone AR tech while dinging all the bugs.
+Sam: Notice the theme running through our whole episode? "Not good at anything beyond a fun demo." "It gives great demo." One-hour battery life for twenty-one ninety-five. People don't want a demo on their face; they want something light enough to wear all day that doesn't cook their temples.
+Nora: Which is why Apple is pivoting hard to lightweight smart glasses — right into Mark Gurman's 2027 roadmap. Quick reset: we've covered Skydive, Apple's Watch listening pause, and Vision Pro vanishing from stores. Still ahead: MKBHD's Awards, Samsung Galaxy XR, our Mailbag, and a tree-chopping drone. First, Apple's 2027.
+
+Sam: On Sunday, Mark Gurman dropped his big annual preview in Bloomberg's Power On newsletter, and his headline did not hold back: "Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday."
+Nora: Standard disclaimer before we dive in: this is Bloomberg reporting on Apple's internal roadmap, not official Apple announcements, and plans can always slip. That said, Gurman's track record on Apple's next-twelve-months lineup is pretty strong.
+Sam: And the sheer volume here is wild. Start with iPhones. Gurman says Apple plans to launch six new iPhones in a single calendar year — more than ever before.
+Nora: Six?! Walk me through the calendar, because that sounds like Samsung's lineup from 2014.
+Sam: In the first half of 2027, Apple reportedly launches the regular iPhone 18, the budget iPhone 18e, and the iPhone Air 2. Then in the fall, for the iPhone's twentieth anniversary, it skips nineteen and drops three flagships: the iPhone 20 Pro, the iPhone 20 Pro Max, and the iPhone Duo 2.
+Nora: Skipping nineteen just like they skipped nine for the iPhone X in 2017. That tracks. What's special about the iPhone 20 Pro?
+Sam: Gurman says the 20 Pro models are planned with nearly invisible bezels — finally getting close to that all-glass slab Apple has chased for a decade.
+Nora: Okay, six iPhones is just the warm-up. What else is on this 2027 list?
+Sam: Four brand-new AI hardware categories. First, Apple's first smart glasses — likely unveiled at WWDC in June 2027 and shipping late in the year, driven by Siri. Second, the robotic HomeView smart display on an arm we talked about last week. Third, AirPods with built-in camera sensors to feed Visual Intelligence. And fourth, an in-home security and sensor hub.
+Nora: AirPods with cameras. I'm trying to picture myself explaining to my barista that my earbuds are looking at the menu for me.
+Sam: Look, if you don't wear glasses, camera AirPods are Apple's way of giving Siri eyes without putting frames on your face. Though after the Siri Recap Watch delay this week, Apple is going to have to nail the privacy story on every single one of those.
+Nora: What about Macs, iPads, and Watches?
+Sam: All getting major moves too. Gurman says Apple packs all its 2027 iPad launches into the first half — an iPad Pro refresh, an OLED iPad Air, and the first base-model iPad update in two years. Macs move to the M7 chip family — base, Pro, and Max in 2027, with the M7 Ultra waiting until 2028 — plus updates to the MacBook Air, MacBook Neo, and an entry-level MacBook Pro in the PROLED XDR design.
+Nora: And Apple Watch?
+Sam: Full redesigns across the Series, Ultra, and SE — the first major Apple Watch redesign since 2018.
+Nora: Finally! The Watch has looked basically the same for eight years. And on the software side, Gurman also flagged something really interesting for iOS 28, codenamed Bell, and macOS 28, codenamed Poppy.
+Sam: Yes! A big multitasking and app-switching rethink, designed specifically to take advantage of bigger screens like the iPhone Duo and next year's larger Pro models. Right now the Duo does side-by-side apps, which falls way short of iPadOS windowing. Gurman expects better picture-in-picture, new swipe gestures, and maybe even floating windows at WWDC in June.
+Nora: That makes so much sense. If the iPhone Duo is already winning Phone of the Year with basic side-by-side multitasking, imagine what happens when iOS 28 actually unlocks that seven-point-six-inch screen.
+Sam: Speaking of Phone of the Year — let's check in on Marques Brownlee and the Waveform crew!
+
+Nora: MKBHD dropped two huge videos in our window, plus the final Waveform podcast of 2026. Let's start with Wednesday's annual tradition: Smartphone Awards 2026!
+Sam: Every December, the phone nerds gather around the fireplace for Marques's trophies. And this year's Phone of the Year went to... the iPhone Duo!
+Nora: Which is fascinating, because in the exact same video, he gave Best Foldable to the Samsung Galaxy Z Fold 8!
+Sam: Right! And John Gruber even linked Marques's video on Friday, calling Marques "a generational talent" and basically the only cross-platform phone reviewer he trusts. Gruber admitted he personally prefers the Duo *least* among iPhones, yet agreed it had to be Phone of the Year because it's a genuine game-changer.
+Nora: Let's rattle off the rest of MKBHD's 2026 winners, because there are some great picks in here. Best Big Phone went to the Xiaomi 18 Pro Max. Best Camera and Best Battery both went to the Oppo Find X10 Pro Max.
+Sam: Best Feature went to the Privacy Display on the Samsung Galaxy S26 Ultra — which makes the screen unreadable from side angles without sticking a dim plastic film on your glass. Best Value was the Nothing Phone 4B, Best Design was the Nothing Phone 4A Pro, and Most Improved was the Motorola Signature 27 — the phone we just talked about last week!
+Nora: And the dreaded Bust of the Year?
+Sam: The Pixel 11 Pro. Ouch. Sorry, Google.
+Nora: Okay, now let's talk about the *other* MKBHD video — the one that just dropped last night, titled "I'm Sorry for Starting This," which already blew past a million views.
+Sam: Yeah, this one actually made me sit up. Marques announced he is done interviewing tech CEOs.
+Nora: Done completely? He's interviewed Elon Musk, Bill Gates, Satya Nadella, Mark Zuckerberg, Sundar Pichai, Tim Cook!
+Sam: That's why he titled it "I'm Sorry for Starting This." He said he helped kick off this whole YouTube trend of big tech CEO sit-downs, and over time they morphed into heavily scripted PR exercises where executives dodge every real question. He called his 2024 Tim Cook interview the "final boss" of non-answers.
+
+Nora: Honestly, good for him. Watching a CEO smile for twenty minutes and say "we're so excited about what's coming next" tells you nothing.
+Sam: Marques said going forward, he'd much rather interview the engineers, designers, and people actually close to the product than the CEOs at the top. That's a win for viewers.
+Nora: Meanwhile, on Friday's Waveform episode three-eighty-eight, Marques, Andrew, David, Ellis, and Adam wrapped up the year with the Waveform Awards — their informal awards for the best and worst tech stories of 2026.
+Sam: My favorite category was Marques's "Totally Saw That Coming" award. His nominees were: The Browser Company sunsetting Arc after promising they wouldn't sunset Arc, Instagram trying long-form video again, ads arriving in ChatGPT, and OnePlus leaving.
+Nora: Wait, the Browser Company sunsetting Arc actually won one of their self-inflicted awards too! Ellis joked, "You don't want Arc. You want an AI browser owned by Atlassian."
+Sam: Brutal. And accurate. Let's swing over to The Vergecast and Daring Fireball to round out the rest of our core sources.
+
+Nora: The Vergecast had a really fun final week of 2026. Monday was their holiday White Elephant gift exchange, and Tuesday David Pierce and Dominic Preston built their "ultimate 2026 smartphone" — Voltron-style, picking the best part from every phone of the year.
+Sam: Let's compare their Frankenstein phone to MKBHD's awards! What did they pick?
+Nora: Camera went to the Vivo X300 Ultra. Display went to Samsung's S26 Ultra — again, that Privacy Display is winning everybody over. Software went to Pixel's Rambler AI, and design went to the Oppo Find X9.
+Sam: Notice how almost all the wildest hardware picks — Vivo, Oppo, Xiaomi — are phones you can't easily walk into a US carrier store and buy.
+Nora: Every single year! Then Wednesday, David and Travis did a listener mailbag episode titled "Do you really want to talk to your computer?" digging into Nilay's big question: is AI like Windows — foundational infrastructure you build new things on top of — or like multitouch, an interaction layer that changes how we use everything?
+Sam: Thursday, Hayden Field joined David to ask if we're hitting an inflection point where AI shifts from raw model warfare to actual product management. And Friday was their last Friday episode of 2026 — skipping the political hearing segments, they had that great Skydive debate we covered, plus a look back at their 2026 predictions, where David admitted they did, quote, "medium."
+Nora: Including noting that Siri is still a work in progress, Waymo hit some safety setbacks, and Apple surprised everyone with how big a year it had.
+Sam: Which is the perfect bridge to John Gruber's written Daring Fireball posts this week — because Gruber had a hilarious rant on Monday about Siri AI.
+Nora: Oh, "By the Way, Those Siri AI By-the-Way's Suck."
+Sam: Right! Gruber says he's actually pretty happy using the new Siri AI for simple facts since WWDC in June, *except* it keeps tacking on a boilerplate disclaimer to about half his chats. He asked Siri, "How tall is Caitlin Clark?" Siri answered, "Caitlin Clark is listed at six feet tall," with links to Wikipedia and WNBA dot com — completely accurate! And then right underneath: "By the way, I'm an assistant powered by AI and may make mistakes. Always verify important details."
+Nora: On Caitlin Clark's height?!
+Sam: Gruber called it "loser energy." He said save the warning for when someone asks if they should quit their job or get bangs — echoing his line from last week: if everything gets a warning, nothing gets a warning.
+Nora: He also linked two great camera reviews of the iPhone Duo this week — one from Halide developer Ben Sandofsky and one from photographer Tyler Stalman — because readers keep emailing him worried about the Duo's camera.
+Sam: Yeah, the gist from both photographers is: yes, the iPhone 18 Pro has a bigger sensor, a variable aperture, a telephoto lens, and ProRAW and Apple Log 2. The Duo doesn't have those. *But* for everyday 1x and 2x photos, the Duo's main camera is genuinely great, and you can still shoot standard Bayer RAW with third-party apps like Halide.
+Nora: Keep that camera nuance in your pocket, because it's going to come right back in our Listener Mailbag in a few minutes. First, it's time for Hype versus Reality — and since Vision Pro is vanishing from stores and Snap is asking twenty-two hundred bucks for Specs, let's check in on the *other* big headset launched a little over a year ago.
+
+Sam: Samsung's Galaxy XR headset! Remember the hype when this thing went on sale on October twenty-first, 2025?
+Nora: Oh, I remember the pitch verbatim. Samsung and Google teaming up to launch Android XR, Gemini baked into every corner, gorgeous micro-OLED displays — three thousand five hundred fifty-two by three thousand eight hundred forty pixels per eye — Snapdragon XR2 Plus Gen 2 chip, and the killer headline: seventeen ninety-nine ninety-nine!
+Sam: Roughly half the price of Apple's thirty-four ninety-nine Vision Pro — about forty-nine percent less! Everyone said, okay, maybe thirty-five hundred was too steep, let's see what happens when Samsung and Google undercut Apple by almost half.
+Nora: So here we are, fourteen months later, checking the receipts from 120Hertz, BestInXR, and Treeview's Q3 2026 XR market report. How did reality treat the Galaxy XR?
+Sam: First, the price. Over a full year after launch, Samsung's US price hasn't budged a penny. Still seventeen ninety-nine ninety-nine — a zero percent price drop.
+Nora: Wait, and remember: that's three times the price of a five-hundred-ninety-nine-dollar Meta Quest 3 — two hundred percent more! And you don't even get controllers in the box.
+Sam: Nope! Samsung sells the controllers separately for two hundred forty-nine ninety-nine, and the travel case is another two hundred forty-nine ninety-nine. So if you want the full kit, you're right back over two thousand dollars.
+Nora: Second, availability. How many countries can you actually buy a Galaxy XR in, fourteen months after launch?
+Sam: Three.
+Nora: Three?!
+Sam: The United States, South Korea, and the United Kingdom — which wasn't even added until July of this year at sixteen ninety-nine pounds. Rumored launches in Germany, France, and Canada never materialized.
+Nora: And the sales numbers?
+Sam: Samsung has never disclosed official unit sales — which is usually your first clue. Analyst estimates from Treeview put Galaxy XR lifetime sales at roughly seventy thousand units, with about forty thousand shipped in 2025.
+Nora: Seventy thousand units worldwide. To put that in perspective, Treeview estimates Meta's Ray-Ban smart glasses sold roughly six and a half million units in their second generation's first year. That's nearly a hundred times more glasses than Galaxy XR headsets.
+Sam: Now, to be completely fair to Samsung and Google, they didn't abandon the people who *did* buy one. Let's give credit where it's due.
+Nora: Yeah, the software update story is actually pretty solid. In December 2025 they added PC Connect for pulling Windows desktops into the headset, Travel Mode for planes and trains, and Likeness avatars. Then in April 2026 Google added automatic 2D-to-3D conversion, pinned wall apps, over a hundred native XR apps, Android Enterprise and Knox support, and Samsung committed to five years of software updates — through 2030.
+Sam: Five years of support on a niche headset is genuinely commendable if you're a pro or enterprise buyer.
+Nora: Sure, and the hardware is still sharp — five hundred forty-five grams on your face plus a three-hundred-two-gram external battery pack, good for about two to two-and-a-half hours.
+Sam: So what's the Hype versus Reality verdict?
+Nora: The verdict is clear: Galaxy XR proved that the problem with Vision Pro wasn't just the thirty-five-hundred-dollar price tag. Even at nearly half the price, with Google's Gemini on board, mainstream buyers still don't want a heavy, tethered headset for eighteen hundred dollars.
+
+Sam: And notice how fast Google and Samsung read the room! This month, Android XR pivoted right into everyday glasses starting at three ninety-five. The headset was the beta test; the glasses are the actual bet.
+Nora: Smart pivot. Now let's open up the phone lines for our Listener Mailbag! Sam, you've got Tessa on the line with a classic holiday dilemma.
+
+Sam: Hey Tessa, welcome to the Signal and Noise Tech Digest! What are you shopping for?
+Tessa: Hey Sam! Okay, so I watched MKBHD's Smartphone Awards this week, and now I am more confused than before I clicked play.
+Sam: Let me guess — because he gave the iPhone Duo Phone of the Year, and then turned around and gave Best Foldable to the Samsung Galaxy Z Fold 8?
+Tessa: Yes! How can the Phone of the Year be a foldable, and *not* win Best Foldable? I've been holding onto my old phone for three years, I want to treat myself to a big folding phone for the holidays, and I'm genuinely torn between those two. Should I buy one of them, and which one?
+Sam: Totally fair question. First, price: the iPhone Duo starts at one thousand nine hundred ninety-nine dollars for two hundred fifty-six gigs, topping out at thirty-one ninety-nine for two terabytes.
+Tessa: Two grand to start. And the Samsung?
+Sam: The Galaxy Z Fold 8 starts at one thousand eight hundred ninety-nine dollars for two hundred fifty-six gigs — so a hundred dollars, or about five percent less at retail. *However*, Samsung's been running roughly two-hundred-dollar holiday discounts, bringing it down near sixteen ninety-nine. That's about fifteen percent cheaper than the Duo.
+Tessa: Three hundred bucks in my pocket is nothing to sneeze at. Are they both actually in stock if I want one before New Year's?
+Sam: Good news there — the Duo used to be backordered to late January, but as of last week it's in stock at almost every US Apple Store, and online orders are shipping in days. The Z Fold 8 is easy to find too.
+Tessa: Okay, so why did Marques split the awards? What am I giving up if I pick the Duo?
+Sam: Three things. First, camera: photographers Ben Sandofsky and Tyler Stalman confirmed this week the Duo's main 1x and 2x camera is great, and apps like Halide shoot Bayer RAW — but there's no telephoto lens and no ProRAW. The Z Fold 8 has a telephoto.
+Tessa: I take a lot of photos of my kids' soccer games, so zoom actually matters to me. What's number two?
+Sam: Unlocking. The Duo uses Touch ID on the power button. Apple just added front-camera face unlock in iOS twenty-seven point three, which Joanna Stern loves — though it won't work for Apple Pay and asks for your finger every forty-five minutes.
+Tessa: Good to know. And number three?
+Sam: Multitasking. Samsung has had eight generations to polish foldable multitasking on Android — split screens, floating windows, the whole deal. That's why MKBHD gave the Z Fold 8 Best Foldable as a pure foldable machine. On the Duo, you get side-by-side apps, which works, and Gurman just reported Apple is planning a big multitasking overhaul in iOS 28 next year, but today Samsung is ahead there.
+Tessa: Wait, then why did the Duo win Phone of the Year?
+Sam: Because for iPhone users, it's a durable seven-point-six-inch mini iPad in your pocket without leaving iMessage or your Apple Watch. Even Joanna Stern bought one with her own two thousand dollars after a mixed first review.
+Tessa: Okay, so if I'm already deep in Apple with an Apple Watch and family iMessage chats, switching to the Z Fold 8 is going to be a headache even if it's fifteen percent cheaper.
+Sam: Bingo. On Android or platform-agnostic — especially if you want telephoto zoom for soccer and the lower price — get the Z Fold 8. Deep in Apple? The Duo is the one that changes how you use your phone.
+Tessa: That actually makes the decision way easier. Thank you, Sam!
+Sam: Thanks for calling in, Tessa — enjoy whichever fold you pick!
+
+Nora: That really is the cleanest way to frame it. If you're already in Apple's ecosystem, you don't buy a Z Fold 8 to save three hundred bucks and then spend six months fighting green bubbles and replacing your Apple Watch.
+Sam: And if you *are* on Android, paying a hundred to three hundred dollars more for a Duo with fewer multitasking tricks and no telephoto lens makes zero sense.
+Nora: Also, small sanity check for anyone else listening: you don't *have* to spend two thousand dollars on a phone! The iPhone 18 Pro and Samsung S26 Ultra are still fantastic normal slabs for way less money.
+Sam: Wise words from the skeptic chair. Now, before we wrap up for the week, it is time for our favorite corner of the show: WHAT?! of the Week! And I hear the faint sound of buzzing rotors and a chainsaw in the hallway...
+Nora: Oh boy. Step aside, Sam, let me bring in Dr. Helix Crane.
+
+Nora: Dr. Helix Crane, welcome back to the studio. Please tell me you did not park a forestry vehicle in the lobby.
+Helix: Ah, Nora! Of course not! Why would I park on the *ground* like some nineteenth-century lumberjack when the sky is completely free of parking meters?
+Nora: Oh no. You saw the New Atlas and TechRadar stories from Wednesday, didn't you?
+Helix: I didn't just see them, Nora — I wept tears of pure, carbon-fiber joy! A Swedish company called AirForestry has built my dream machine!
+Nora: Let's give listeners the actual facts before you strap rockets to a pine tree. AirForestry, founded in 2020 in Sweden, has built a massive, heavy-lift electric drone designed to thin managed production forests from the air — without ever touching the ground.
+Helix: A twenty-foot-wide flying lumberjack! Six point two meters across! Tell the people how it works, Nora — give them the drumroll!
+
+Nora: Okay, here is how this real, actual machine works. First, it hovers right over a selected tree in a managed forest. Then it lowers a one-hundred-thirty-two-pound — sixty-kilogram — harvesting tool shaped like a tight ring right down around the top of the trunk.
+Helix: A metal collar of destiny!
+Nora: As that ring slides down the trunk, it strips all the branches right off the tree. When it hits the bottom, it deploys a saw, cuts the trunk at its base, holds onto the entire tree, and then the twenty-foot drone lifts the whole thing straight up into the sky and flies it away to a drop-off zone!
+Helix: It plucks trees out of the Earth like a giant electric seagull stealing a french fry! Think of the majesty! No giant diesel tractors crushing the soil! No roots squashed! Just a serene, twenty-foot carbon-fiber UFO descending from the heavens, giving a pine tree a quick haircut, sawing off its ankles, and abducting it!
+Nora: "Abducting it" is definitely the vibe of the video. One commenter on New Atlas literally wrote that watching it looked like "Terminator 7."
+Helix: Oh, people are always so dramatic! Look at the environmental pitch, Nora! Traditional forest thinning requires two huge diesel machines — one to cut, one to haul — which compact the soil and damage surrounding trees. AirForestry says their flying harvester causes zero soil damage, zero diesel emissions, and can boost forest stand growth by eight percent!
+Nora: And to be fair, they actually hit a real milestone this year: for the first time, the system autonomously harvested a tree in a real Swedish forest, lifting roughly two hundred kilograms.
+Helix: See?! Proof of concept! Tomorrow, managed timber farms; next Tuesday, I'm using one to trim my neighbor's hedge from three hundred feet!
+
+Nora: Yeah, let's pump the brakes with a few real-world caveats, Helix. First, TechRadar pointed out that while the drone itself can physically fell and lift a tree, the AI software meant to autonomously analyze the forest and pick which trees to cut hasn't actually left the test field yet.
+Helix: Minor software patch! Just connect it to ChatGPT Skydive — what could possibly go wrong?
+Nora: Please never say "connect the flying chainsaw drone to ChatGPT Skydive" out loud ever again. Second, there's no commercial pricing announced yet, and lifting two hundred kilograms means it's strictly for thinning smaller trees in managed production forests — not giant multi-ton old-growth pines.
+Helix: Fine, fine, so it won't airlift a redwood. Yet! Give me six more rotors and a slightly irresponsible battery pack, Nora, and we'll move Yosemite two miles to the left!
+Nora: On that terrifying note, Dr. Helix Crane, thank you for joining us — and please keep your rotors below the ceiling fan on your way out.
+Helix: Up, up, and timber, Nora!
+
+Sam: "Up, up, and timber." I think that's going on a coffee mug.
+Nora: Just make sure it's not delivered by a twenty-foot drone. What a week to close out the pre-holiday stretch — ChatGPT taking over your mouse, Apple pulling back on always-listening Watches and Vision Pro, Snap's twenty-two-hundred-dollar Specs, Gurman's massive 2027 Apple roadmap, and MKBHD hanging up his CEO-interviewing cleats.
+Sam: Everything we mentioned — including links to the reviews, demos, and caveats — is right there in the show notes.
+Nora: Enjoy the holidays, keep your hand near the Escape key if you try Skydive, and we'll talk to you next week.
+Sam: See you next Saturday!

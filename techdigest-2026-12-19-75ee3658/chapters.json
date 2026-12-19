@@ -1,0 +1,65 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Cold open"
+  },
+  {
+   "startTime": 81.5,
+   "title": "Quick hits"
+  },
+  {
+   "startTime": 342.3,
+   "title": "Top story: ChatGPT takes your mouse"
+  },
+  {
+   "startTime": 560.1,
+   "title": "Skydemo vs. the future of computing"
+  },
+  {
+   "startTime": 777.3,
+   "title": "Call-in: Bram on giving AI your desktop"
+  },
+  {
+   "startTime": 952.6,
+   "title": "Always-listening wearables hit a wall"
+  },
+  {
+   "startTime": 1126.7,
+   "title": "Face computers: Vision Pro vanishes, Snap tries $2,195 Specs"
+  },
+  {
+   "startTime": 1341.6,
+   "title": "Deep dive: Apple's 2027 product frenzy"
+  },
+  {
+   "startTime": 1559.8,
+   "title": "Source roundup: MKBHD & Waveform Awards"
+  },
+  {
+   "startTime": 1759.7,
+   "title": "Source roundup: Vergecast & Daring Fireball"
+  },
+  {
+   "startTime": 1955.1,
+   "title": "Hype vs. Reality: Samsung Galaxy XR, one year later"
+  },
+  {
+   "startTime": 2183.1,
+   "title": "Listener Mailbag: iPhone Duo vs. Galaxy Z Fold 8"
+  },
+  {
+   "startTime": 2376.0,
+   "title": "Mailbag verdict"
+  },
+  {
+   "startTime": 2430.7,
+   "title": "WHAT?! of the Week: The 20-foot tree-chopping drone"
+  },
+  {
+   "startTime": 2673.0,
+   "title": "Wrap-up"
+  }
+ ]
+}

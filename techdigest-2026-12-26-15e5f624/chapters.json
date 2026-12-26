@@ -1,0 +1,49 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Cold open"
+  },
+  {
+   "startTime": 98.0,
+   "title": "Quick hits"
+  },
+  {
+   "startTime": 301.4,
+   "title": "Top story: Seventeen AI agents get married"
+  },
+  {
+   "startTime": 729.7,
+   "title": "Call-in: Inside the AI agent wedding"
+  },
+  {
+   "startTime": 984.7,
+   "title": "Deep dive: The OnePlus 16 you cannot buy"
+  },
+  {
+   "startTime": 1291.2,
+   "title": "Apple's packed 2027 and the great RAM squeeze"
+  },
+  {
+   "startTime": 1603.3,
+   "title": "The Vergecast and the ghost of the headphone jack"
+  },
+  {
+   "startTime": 1853.7,
+   "title": "Hype vs. Reality: Samsung Galaxy Ring"
+  },
+  {
+   "startTime": 2128.4,
+   "title": "Listener Mailbag: Pixel 11 holiday deal"
+  },
+  {
+   "startTime": 2375.7,
+   "title": "WHAT?! of the Week: The EV-plugging garage robot"
+  },
+  {
+   "startTime": 2655.4,
+   "title": "Wrap-up"
+  }
+ ]
+}

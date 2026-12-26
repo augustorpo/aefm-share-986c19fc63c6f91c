@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Three Things That Matter This Week"
+  },
+  {
+   "startTime": 233.4,
+   "title": "Inside the 700-Agent OpenAI Hack"
+  },
+  {
+   "startTime": 676.4,
+   "title": "Guardrails, Virtue Signaling, and Anthropic's Pretraining Block"
+  },
+  {
+   "startTime": 1114.5,
+   "title": "Call-in: Defending Against Agent Swarms When Guardrails Lock You Out"
+  },
+  {
+   "startTime": 1475.4,
+   "title": "Nvidia's $13 Billion Bet and the Senate Antitrust Wall"
+  },
+  {
+   "startTime": 1998.0,
+   "title": "The Open-Source Price War: 78% of Tokens, 29% of Spend"
+  },
+  {
+   "startTime": 2470.0,
+   "title": "US vs. China, the Compute Gap, and the American Open-Source Comeback"
+  },
+  {
+   "startTime": 2826.0,
+   "title": "Jensen's Chaotic 60 Days and the Case for Loyalty"
+  },
+  {
+   "startTime": 3146.9,
+   "title": "$399 Robot Ducks, Local AI, and Apple's Moment"
+  },
+  {
+   "startTime": 3589.1,
+   "title": "The Bottom Line: Who Owns the Open Stack?"
+  }
+ ]
+}

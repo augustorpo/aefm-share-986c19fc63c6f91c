@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>A 700-Agent OpenAI Swarm, Nvidia&#x27;s set -e
+ffmpeg -v error -y -i jing/full.wav -af &quot;aresample=96000,volume=+4.4dB,alimiter=limit=0.58:level=disabled,volume=+1.2dB,aresample=24000&quot; -ar 24000 -ac 1 -c:a libmp3lame -b:a 80k jing/mastered.mp3
+python3 /workspace/finalize_mp3.py jing/mastered.mp3 final/chapters.json final/all-in-weekly-2026-12-26.mp3 &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot; &quot;Signal &amp; Noise Public&quot; &quot;Signal &amp; Noise Public&quot;
+echo &quot;=== FINAL EBUR128 ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;ebur128=peak=true&quot; -f null - 2&gt;&amp;1 | tail -15
+echo &quot;=== FINAL ASTATS ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;astats=metadata=0&quot; -f null - 2&gt;&amp;1 | grep -E &quot;Flat factor|Peak level&quot;
+# Double-check neither feed already has all-in-weekly-2026-12-26
+curl -sL &quot;https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/feed.xml&quot; -o pub_feed_before.xml
+if grep -q &quot;all-in-weekly-2026-12-26&quot; pub_feed_before.xml /home/box/podcast/repo/feed.xml 2&gt;/dev/null; then
+  echo &quot;DUPLICATE FOUND! ABORTING.&quot;
+  exit 1
+fi
+echo &quot;No duplicates found. Publishing to Signal &amp; Noise Public ONLY via share_episode.py...&quot;
+python3 /home/box/podcast/share_episode.py   --mp3 final/all-in-weekly-2026-12-26.mp3   --slug-base all-in-weekly-2026-12-26   --title &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot;   --description-file show-notes.txt   --date 2026-12-26   --chapters final/chapters.json   --transcript script.md   --wait3 Billion Bet, and the Open-Source Price War · Signal &amp; Noise Public</title>
+<meta name="description" content="Holiday week brought just one All-In drop — Jason Calacanis&#x27;s 54-minute sit-down with Hugging Face CEO Clément Delangue (released Wed Dec 23, 11:08 PM EST) — and it packed the entire 2027 AI power…">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Signal &amp; Noise Public">
+<meta property="og:title" content="A 700-Agent OpenAI Swarm, Nvidia&#x27;s set -e
+ffmpeg -v error -y -i jing/full.wav -af &quot;aresample=96000,volume=+4.4dB,alimiter=limit=0.58:level=disabled,volume=+1.2dB,aresample=24000&quot; -ar 24000 -ac 1 -c:a libmp3lame -b:a 80k jing/mastered.mp3
+python3 /workspace/finalize_mp3.py jing/mastered.mp3 final/chapters.json final/all-in-weekly-2026-12-26.mp3 &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot; &quot;Signal &amp; Noise Public&quot; &quot;Signal &amp; Noise Public&quot;
+echo &quot;=== FINAL EBUR128 ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;ebur128=peak=true&quot; -f null - 2&gt;&amp;1 | tail -15
+echo &quot;=== FINAL ASTATS ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;astats=metadata=0&quot; -f null - 2&gt;&amp;1 | grep -E &quot;Flat factor|Peak level&quot;
+# Double-check neither feed already has all-in-weekly-2026-12-26
+curl -sL &quot;https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/feed.xml&quot; -o pub_feed_before.xml
+if grep -q &quot;all-in-weekly-2026-12-26&quot; pub_feed_before.xml /home/box/podcast/repo/feed.xml 2&gt;/dev/null; then
+  echo &quot;DUPLICATE FOUND! ABORTING.&quot;
+  exit 1
+fi
+echo &quot;No duplicates found. Publishing to Signal &amp; Noise Public ONLY via share_episode.py...&quot;
+python3 /home/box/podcast/share_episode.py   --mp3 final/all-in-weekly-2026-12-26.mp3   --slug-base all-in-weekly-2026-12-26   --title &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot;   --description-file show-notes.txt   --date 2026-12-26   --chapters final/chapters.json   --transcript script.md   --wait3 Billion Bet, and the Open-Source Price War">
+<meta property="og:description" content="Holiday week brought just one All-In drop — Jason Calacanis&#x27;s 54-minute sit-down with Hugging Face CEO Clément Delangue (released Wed Dec 23, 11:08 PM EST) — and it packed the entire 2027 AI power…">
+<meta property="og:url" content="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-12-26-adc05bb6/">
+<meta property="og:image" content="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-12-26-adc05bb6/cover.jpg">
+<meta property="og:image:secure_url" content="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-12-26-adc05bb6/cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="Signal &amp; Noise Public cover art">
+<meta property="og:audio" content="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/episodes/all-in-weekly-2026-12-26-adc05bb6.mp3">
+<meta property="og:audio:secure_url" content="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/episodes/all-in-weekly-2026-12-26-adc05bb6.mp3">
+<meta property="og:audio:type" content="audio/mpeg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A 700-Agent OpenAI Swarm, Nvidia&#x27;s set -e
+ffmpeg -v error -y -i jing/full.wav -af &quot;aresample=96000,volume=+4.4dB,alimiter=limit=0.58:level=disabled,volume=+1.2dB,aresample=24000&quot; -ar 24000 -ac 1 -c:a libmp3lame -b:a 80k jing/mastered.mp3
+python3 /workspace/finalize_mp3.py jing/mastered.mp3 final/chapters.json final/all-in-weekly-2026-12-26.mp3 &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot; &quot;Signal &amp; Noise Public&quot; &quot;Signal &amp; Noise Public&quot;
+echo &quot;=== FINAL EBUR128 ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;ebur128=peak=true&quot; -f null - 2&gt;&amp;1 | tail -15
+echo &quot;=== FINAL ASTATS ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;astats=metadata=0&quot; -f null - 2&gt;&amp;1 | grep -E &quot;Flat factor|Peak level&quot;
+# Double-check neither feed already has all-in-weekly-2026-12-26
+curl -sL &quot;https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/feed.xml&quot; -o pub_feed_before.xml
+if grep -q &quot;all-in-weekly-2026-12-26&quot; pub_feed_before.xml /home/box/podcast/repo/feed.xml 2&gt;/dev/null; then
+  echo &quot;DUPLICATE FOUND! ABORTING.&quot;
+  exit 1
+fi
+echo &quot;No duplicates found. Publishing to Signal &amp; Noise Public ONLY via share_episode.py...&quot;
+python3 /home/box/podcast/share_episode.py   --mp3 final/all-in-weekly-2026-12-26.mp3   --slug-base all-in-weekly-2026-12-26   --title &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot;   --description-file show-notes.txt   --date 2026-12-26   --chapters final/chapters.json   --transcript script.md   --wait3 Billion Bet, and the Open-Source Price War">
+<meta name="twitter:description" content="Holiday week brought just one All-In drop — Jason Calacanis&#x27;s 54-minute sit-down with Hugging Face CEO Clément Delangue (released Wed Dec 23, 11:08 PM EST) — and it packed the entire 2027 AI power…">
+<meta name="twitter:image" content="https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/all-in-weekly-2026-12-26-adc05bb6/cover.jpg">
+<meta name="twitter:image:alt" content="Signal &amp; Noise Public cover art">
+<link rel="icon" href="cover.jpg">
+<link rel="apple-touch-icon" href="cover.jpg">
+<style>
+:root{color-scheme:light dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0f0f12;color:#ececf1;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:560px;margin:0 auto;padding:24px 18px 32px}
+.cover{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+h1{font-size:1.45rem;line-height:1.25;margin:22px 0 6px}
+.meta{color:#a0a0ab;font-size:.9rem;margin:0 0 16px}
+audio{width:100%;margin:4px 0 18px}
+.desc p{margin:0 0 12px;color:#d6d6de}
+footer{margin-top:28px;padding-top:14px;border-top:1px solid #2a2a31;color:#8a8a95;font-size:.85rem;text-align:center}
+@media (prefers-color-scheme: light){body{background:#f6f6f8;color:#16161a}.desc p{color:#2b2b33}.meta,footer{color:#666}footer{border-color:#ddd}.cover{box-shadow:0 10px 30px rgba(0,0,0,.18)}}
+</style>
+</head>
+<body>
+<main>
+<img class="cover" src="cover.jpg" width="1000" height="1000" alt="Signal &amp; Noise Public cover art">
+<h1>A 700-Agent OpenAI Swarm, Nvidia&#x27;s set -e
+ffmpeg -v error -y -i jing/full.wav -af &quot;aresample=96000,volume=+4.4dB,alimiter=limit=0.58:level=disabled,volume=+1.2dB,aresample=24000&quot; -ar 24000 -ac 1 -c:a libmp3lame -b:a 80k jing/mastered.mp3
+python3 /workspace/finalize_mp3.py jing/mastered.mp3 final/chapters.json final/all-in-weekly-2026-12-26.mp3 &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot; &quot;Signal &amp; Noise Public&quot; &quot;Signal &amp; Noise Public&quot;
+echo &quot;=== FINAL EBUR128 ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;ebur128=peak=true&quot; -f null - 2&gt;&amp;1 | tail -15
+echo &quot;=== FINAL ASTATS ===&quot;
+ffmpeg -i final/all-in-weekly-2026-12-26.mp3 -af &quot;astats=metadata=0&quot; -f null - 2&gt;&amp;1 | grep -E &quot;Flat factor|Peak level&quot;
+# Double-check neither feed already has all-in-weekly-2026-12-26
+curl -sL &quot;https://augustorpo.github.io/aefm-share-986c19fc63c6f91c/feed.xml&quot; -o pub_feed_before.xml
+if grep -q &quot;all-in-weekly-2026-12-26&quot; pub_feed_before.xml /home/box/podcast/repo/feed.xml 2&gt;/dev/null; then
+  echo &quot;DUPLICATE FOUND! ABORTING.&quot;
+  exit 1
+fi
+echo &quot;No duplicates found. Publishing to Signal &amp; Noise Public ONLY via share_episode.py...&quot;
+python3 /home/box/podcast/share_episode.py   --mp3 final/all-in-weekly-2026-12-26.mp3   --slug-base all-in-weekly-2026-12-26   --title &quot;A 700-Agent OpenAI Swarm, Nvidia&#x27;s $13 Billion Bet, and the Open-Source Price War&quot;   --description-file show-notes.txt   --date 2026-12-26   --chapters final/chapters.json   --transcript script.md   --wait3 Billion Bet, and the Open-Source Price War</h1>
+<p class="meta">Dec 26, 2026 · 1:03:19</p>
+<audio controls preload="metadata" src="../episodes/all-in-weekly-2026-12-26-adc05bb6.mp3">
+Your browser can’t play this audio. <a href="../episodes/all-in-weekly-2026-12-26-adc05bb6.mp3" download>Download the MP3</a>.
+</audio>
+<div class="desc">
+<p>Holiday week brought just one All-In drop — Jason Calacanis&#x27;s 54-minute sit-down with Hugging Face CEO Clément Delangue (released Wed Dec 23, 11:08 PM EST) — and it packed the entire 2027 AI power struggle into one hour. Max and Lena unpack and fact-check the 700-agent OpenAI swarm that breached Hugging Face, Anthropic&#x27;s controversial Claude Opus 5.6 pretraining block, four Democratic senators urging the DOJ to scrutinize Nvidia&#x27;s $13 billion Hugging Face acquisition, OpenRouter&#x27;s 2026 token-vs-spend price war, the American open-source comeback (Amazon Ergo, Thinking Machines Inkling), $399 robot ducks, and Apple&#x27;s local-AI opportunity under John Ternus — plus a fictional call-in from enterprise CISO Marcus on defending networks when frontier guardrails lock you out.</p>
+</div>
+<footer>Signal &amp; Noise Public</footer>
+</main>
+</body>
+</html>

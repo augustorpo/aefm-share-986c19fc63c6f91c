@@ -1,0 +1,348 @@
+Sam: Nora, Marques Brownlee finally got his Tesla Cybercab, and then he shipped the self-driving car home in a trailer.
+
+Nora: The future of transportation, riding home in an ordinary trailer. Happy New Year, by the way.
+Sam: Happy New Year! And yes, on New Year's Eve he posted a photo of the gold two-seater sitting inside an enclosed truck, captioned, alright, time to bring it home. This is the Signal and Noise Tech Digest, I'm Sam—
+Nora: And I'm Nora. So start from the beginning. This car was tied to a bet, right?
+Sam: A two-year-old bet. When Tesla unveiled the Cybercab back in October 2024, no steering wheel, no pedals, Marques said he'd shave his head on camera if Tesla made one publicly available for under thirty thousand dollars by the end of 2026.
+Nora: And Tesla opened invite-only orders in November at just under thirty thousand.
+Sam: Just ten dollars under. Plus a required monthly subscription for the autonomy software, and his window sticker added a destination fee that pushed the total about five percent over the base price before tax.
+Nora: Which is a pretty strong argument for keeping your hair.
+Sam: That's what he argued at first. He said invite-only doesn't really count as publicly available. But then he said he'd honor the spirit of the bet, and he took delivery in Austin on Tuesday. By his count, he's the third private owner.
+Nora: Okay, so what's the car actually like?
+Sam: We only have the write-ups of his video on X, from NetInfluencer and TechBooky, because he hasn't put the longer review on YouTube yet. He says Tesla's software is by far the best point-to-point full self-driving tech. But—
+Nora: There's always a but.
+Sam: He was told at delivery that the car intentionally avoids highways, won't go over fifty miles an hour, won't drive in heavy rain, and won't drive below twenty-eight degrees Fahrenheit.
+Nora: So it's fine in Austin, until it rains in Austin. Or until Austin has one of its surprise cold snaps.
+Sam: He basically said the same thing. A glimpse of the future, incredibly impractical right now, and obviously buggy. Not really ready for regular people, which, as he pointed out, is why regular people can't buy it yet.
+Nora: Even inside Austin, did it get him where he wanted to go?
+Sam: Not always. TechBooky reported that it repeatedly routed him to a parking lot across the street from his hotel. He showed how you can use the app to manually move the car short distances, because there's no steering wheel or pedals.
+Nora: That's the last fifty feet problem. The car says, we've arrived! And you're looking at your hotel across four lanes of traffic.
+Sam: Right. And he did like the ride itself, the comfortable seats and the central screen. Plus, Marques lives in New Jersey, not Austin, and New Jersey gets a bit more cold weather.
+Nora: Hence the trailer. If you're shopping for a car like this someday, or even a used or refurbished one, I'd look hard at the subscription terms. The software is what makes the car a car.
+Sam: Yeah, TechBooky noted that the Cybercab won't operate without an active paid autonomy subscription. Tesla has said broader sales should scale up this year.
+Nora: I do give Tesla some credit for being upfront about the limits. I'd rather hear all of that at pickup than find out on the highway.
+Sam: Agreed. And there was a deadline, December thirty-first, for the bet. As for his hair, he promised a longer Cybercab video on YouTube, so I suspect we'll get our answer there. I don't want to guess.
+Nora: I'm just saying, if he uploads that video wearing a beanie, we'll know something.
+Sam: And this whole week, between Christmas and New Year's, was pretty quiet, honestly. Marques didn't upload a new video to his main YouTube channel, and Waveform hasn't had a new episode since its year-end awards show on December eighteenth.
+Nora: Let them rest. We still have plenty. Joanna Stern made her predictions for 2027, Google retired an AI photo feature, and later we'll find out whether a twenty-thousand-dollar home robot can actually load the dishwasher.
+Sam: And Dr. Helix Crane is coming back for a robot you control with your brain.
+Nora: Of course he is. I told him not to bring any headgear. He brought a helmet with a satellite dish.
+
+Nora: Let's do some quick hits. I want to start with a small funeral.
+Sam: Oh no. Not another gadget.
+Nora: A feature. Mashable reported on Wednesday that Google is shutting down Camera Coach on Pixel phones at the end of January.
+
+Sam: Camera Coach! The thing that tells you how to frame your photo?
+Nora: That's the one. It gives AI tips on composition, zoom, lighting, that sort of thing. Google introduced it with the Pixel 10, in a livestream with Jimmy Fallon, no less. And now Google told 9to5Google it saw limited use.
+Sam: To be fair, when you finally get everyone to stand still for a family photo, the last thing you want is your phone saying, actually, could you crouch a little lower?
+Nora: Exactly. Take the picture, Sam. Before the dog leaves.
+Sam: So what happens to people who liked it?
+Nora: It works until January thirty-first on Pixel 10 and Pixel 11. After that, Pixel 11 owners still have Magic Capture, which picks good still frames out of a video. Google says it's fixing a major issue with that feature, by the way.
+Sam: It's a reminder that a feature you buy a phone for can disappear later.
+Nora: And that brings me to PlayStation, because some features arrive whether you want them or not. Mashable looked at PlayStation's updated privacy policy. The day after Christmas, users got an email saying Sony had changed it.
+Sam: But the change itself happened back in September, right?
+Nora: September twenty-ninth, almost three months before the email. The new wording says PlayStation may use personal information to develop and train artificial intelligence and machine learning models.
+Sam: Does it say which information?
+Nora: No, and it doesn't say whether training has already started. The policy covers a lot, though: messages, what games you play, in-game actions, even account details. Mashable couldn't find a way to opt out entirely. You can still tighten some privacy settings on the console.
+Sam: PlayStation said the update was meant to make its policy more consistent across regions.
+Nora: Sure. I'd just like the heads-up to come before the change, not three months after.
+Sam: Okay, happy news to lift the mood. Samsung rumors.
+Nora: You get very excited about rumors of a rectangle.
+Sam: A horizontal camera rectangle! Mashable rounded up the latest leaks on the Galaxy S27 Ultra. Samsung hasn't confirmed any of it, and the phones are expected in February. Leakers expect four phones this time instead of three, adding a Galaxy S27 Pro.
+Nora: And fewer cameras?
+Sam: Reportedly three instead of four. The three-times telephoto would go away, leaving a two-hundred-megapixel main camera, a fifty-megapixel telephoto, and a fifty-megapixel ultrawide.
+Nora: I'd want to see pictures before deciding that's an upgrade. A better main sensor can replace a weaker zoom lens, but sometimes less is just less.
+Sam: And one leaker agrees with you. Ice Universe reportedly says the digital three-times zoom would be noticeably worse than the old dedicated telephoto lens. The same leaker says Samsung may drop the laser autofocus module.
+Nora: Oh, no.
+Sam: On the other side, the battery is rumored to be bigger, and the selfie camera would go from twelve to sixteen megapixels. All rumors until Samsung gets on stage. There are also fun color names. Raspberry, Pink Vanilla...
+Nora: That's a dessert menu.
+Sam: I'll have the Raspberry Ultra with a side of Privacy Display, please. Speaking of buying things, we have a listener question later about virtual-screen glasses, so stick around for that.
+Nora: Can I do one app? There's an invite-only social app called Frenzy that's been number one on Apple's free app chart. Mashable wrote about it Tuesday.
+Sam: The one with no ads and no algorithm?
+Nora: No ads, no influencers, no endless algorithmic feed. Just your friends. It's photos, voice notes, and a bunch of silly minigames. You can raise a virtual pet together, and dress it in tiny overalls.
+Sam: Oh, I want a tiny overalls pet.
+Nora: Hold on, there's also an optional feature where close friends can track each other's bowel movements.
+Sam: I'm sorry?
+Nora: Optional! Very optional, I hope. Anyway, the co-founder says they got to the top of the chart with zero marketing spend. It's invite-only, and some users complained they had to invite four friends to get in.
+Sam: That's how it grows. Your friends are already there, so you're more likely to stay.
+Nora: They say daily active users went from twenty thousand to more than three hundred thousand in a few weeks. That's fifteen times as many.
+Sam: My question is always how an app with no ads pays for itself.
+Nora: There's a safety detail in Mashable's piece too. Anyone who joins through your personal invitation link automatically becomes your friend. So if you post that link publicly, a stranger could see your friends-only posts and message you.
+Sam: That's worth knowing. Send invites to actual friends, not to the entire internet.
+Nora: Look at you, asking my question. I'm so proud.
+Sam: I've learned from the best. Let's finish quick hits with some robot sports.
+Nora: Robots have a league now?
+Sam: Mashable covered a Tesla video on New Year's Day where two Optimus Gen 3 robots play soccer. A Tesla engineer said they practice once a week, and that the two robots were acting on their own using their internal vision sensors. The reviewer compared their skill level to kids under eight.
+Nora: Under eight is generous if they're all just chasing the ball in a clump. Which, honestly, is also what people do at under eight.
+Sam: And on New Year's Eve in Singapore, Unitree's dancing robots shared a lineup with the K-pop star Taemin.
+Nora: See, they're expanding. First sports, then entertainment. Next they'll start a podcast.
+Sam: They can try. Our microphones are safe.
+Nora: Before we move on, I have a tiny gadget for you. Jackery's little Explorer 100D is finally available to buy, according to Mashable. The reviewer likes that it's about two pounds and can charge three devices at once.
+Sam: Two pounds? That's basically a power bank in a costume.
+Nora: A fairly capable costume. She recharged an old Pixel 8 about four times with it. It's ninety-nine dollars at Walmart when it's in stock. But there's no regular wall outlet, only USB ports.
+Sam: So it charges your phone and laptop, but it won't run a camping blender.
+Nora: Were you planning to bring a blender camping?
+Sam: Smoothies don't make themselves, Nora.
+
+Sam: Nora, quick test. What's your resolution for 2027?
+Nora: To spend less time listening to strangers talk to their AI assistants on the train.
+Sam: Well, I have bad news. Joanna Stern published her 2027 predictions in her New Things newsletter on Tuesday, and her first one is that this will be the year of yap.
+Nora: The year of yap?
+Sam: A phrase she picked up from the Machine Gods podcast. She expects a lot more people talking out loud to their gadgets. She says in 2026 AI got out of the chat box, and this year it's coming for everything else.
+Nora: I mean, I get the appeal. Dictating a note while you're cooking is great. But when the whole train car is dictating—
+Sam: It's a lot. And Joanna expects companies to build more ways to talk to AI privately in public. She tried earbuds earlier that can pick up the faintest whisper, and she thinks Apple will get into whispering too. Apple bought a company last year, Q.ai, that develops technology for understanding whispered speech.
+Nora: Before Apple understands my whispers, could it understand my regular voice?
+Sam: That's exactly her complaint! She says voice-to-text on iOS has gotten really bad, and apps like Wispr Flow are doing a much better job.
+Nora: Finally, someone said it. I dictated "see you at dinner" the other day and my phone wrote "sea otter thinner."
+Sam: Did you send it?
+Nora: I sent it. Now I have a reputation.
+Sam: Her second prediction is a big wave of AI gadgets that aren't phones. Earbuds with cameras, for one. She expects Apple to release AirPods with tiny cameras so Siri can see what you see.
+Nora: Do you actually want more gadgets, though? Every year I get a new device, and every year I need a new charging cable for it.
+Sam: I want fewer gadgets that do more. But I'd try camera earbuds if they could, say, tell me which way the bus is coming without me pulling out my phone.
+Nora: And what if they tell you the wrong bus?
+Sam: Then I'd have a lovely, unexpected tour of the city.
+Nora: AirPods that see. So now I have two eyeballs in my ears.
+Sam: And she made her annual joke that this will definitely be the year Siri gets better. She admitted Siri did improve last year, just not enough to stop her yelling at it. The day before, she joked on X that she'd been wrong about Siri again.
+Nora: Consistency. I respect that.
+Sam: She also mentions OpenAI's long-awaited gadget from Jony Ive. She says all signs point to a small doughnut-shaped speaker. Joanna herself is holding out for an AI bagel.
+
+Nora: A bagel would at least serve breakfast. What about glasses?
+Sam: She expects Apple to release its own camera-equipped AI glasses sometime this year, competing with Meta and Google, and to make privacy its main selling point. Funny enough, Joanna rang in the new year on X with what she called an exclusive first look at the hottest smart glasses of 2027. No cameras, no AI, no LED indicator.
+Nora: Ordinary glasses!
+Sam: Just glasses.
+Nora: I've always wanted a pair.
+Sam: And Amazon's side of this is interesting too. Mashable tried Kindle Mode on the new Alexa tablets. Those now run Android instead of Amazon's own Fire tablet software. When you open a book, the tablet silences notifications, warms up the screen, and saves battery.
+Nora: Does it turn the tablet into a Kindle?
+Sam: The reviewer said not quite. There's still glare from the glass, and it's an awkward shape to hold for reading. But it's a nicer reading experience.
+Nora: That's a pretty honest verdict. Okay, what's Joanna's third prediction?
+Sam: Less fun. She calls it the year of AI chaos. She's less worried about AI ending the world than about it causing trouble here and now. More sophisticated scams, more expensive mistakes by AI agents, more big outages.
+Nora: Especially with agents talking to other agents, like the ones we covered last week.
+Sam: Right, she says one occasionally confused assistant is hard enough. A whole swarm can share information and pile up each other's mistakes.
+Nora: Or throw a wedding.
+Sam: Or throw a wedding, yes. Microsoft's AI chief, Mustafa Suleyman, published his own list the same day, fifteen predictions for AI in 2027, and Mashable covered it. He predicts more than a hundred thousand humanoid robots will ship this year.
+Nora: A hundred thousand?
+Sam: That's the prediction. He also expects agents that can earn money and pay for their own computing, and he warns about major AI safety incidents. It's a forecast, so we'll see how it holds up.
+Nora: I'll believe the robot forecast when I see one robot consistently putting a mug in the dishwasher.
+Sam: She did. She collected some of the most unusual Christmas gifts people posted online. Some real, some AI-generated. One person pictured a giant Nvidia AI supercomputer under the tree.
+Nora: Hope there was a power plant in the stocking.
+Sam: That's almost exactly what Joanna wrote. And after nearly giving up on AI-generated gifts, she said an AI-assisted family tree made for a grandfather actually won her over.
+Nora: Aw. Okay, that's a good use. I'll allow it.
+Sam: She's heading to CES next week too, so we'll hear what she finds there. Those home robots are a good tease for Hype versus Reality. But first, let's bring in someone who thinks about voice interfaces. Nora, I'll take this call.
+
+Sam: We have Nadia Rahman on the line. Nadia works on voice recognition for consumer devices. Nadia, welcome, and happy New Year.
+Nadia: Happy New Year, Sam. Thanks for having me.
+Sam: So, Joanna Stern thinks 2027 is the year everyone starts talking to their gadgets. Are you ready for that?
+Nadia: Professionally, yes. As a person who rides the bus, I'm a little less sure. But the interesting technical question is how you talk to a device without broadcasting your calendar to everyone around you.
+Sam: Which is where whispering comes in.
+Nadia: Exactly. Whispering is harder for a computer than it sounds. When you speak normally, your vocal cords vibrate and give the sound a lot of structure. A whisper is mostly breathy noise, and it's quiet, so background noise covers it up easily.
+Sam: So you need microphones really close to your mouth?
+Nadia: That helps a lot. Earbuds are a good place for them. You also need to train the system on whispered speech specifically, which is why companies have been buying that expertise.
+Sam: And even regular dictation still messes up. Joanna says iPhone dictation has gotten worse.
+Nadia: People notice dictation errors immediately because the text is right there in front of them. And expectations have gone up. If a dedicated dictation app cleans up your sentences and removes the ums, then the built-in keyboard feels worse by comparison, even if it hasn't changed much.
+Sam: Do you think voice will replace typing?
+Nadia: Replace? No. Add to it, sure. Typing is private, and it's precise when you're editing. Voice is great for getting a first draft out or asking a quick question while your hands are busy. I think the best devices will let you switch between the two without thinking about it.
+Sam: Now, the other trend is devices that can see as well as hear. Camera earbuds, camera glasses...
+Nadia: That's where I want clear signals. If a device is recording, the people around the wearer should be able to tell. A tiny light that's hard to see in daylight isn't much of a signal. And it's interesting that some companies are going the other way and selling glasses with no camera at all.
+Sam: What about the people who deliberately cover those recording lights? Joanna mentioned that's already happening with some AI glasses.
+Nadia: That's a sign that a tiny indicator alone can't carry the whole burden. The rules have to come partly from the device maker, like disabling the camera if the light is covered, and partly from social habits. If you're about to record someone, you ask.
+Sam: Right, a lot of people seem to like that idea. Mashable's reviewer picked a pair of display glasses as his favorite this week, partly for that reason.
+Nadia: There's room for both. Some people want to capture everything hands-free. Others just want a screen or an assistant.
+Sam: Let me ask about those AI agents talking to each other. Is that something you'd let near your own devices?
+Nadia: With limits. I'd start by giving an agent access to one specific thing, like a shared packing list, rather than my whole email and calendar. And for anything that spends money or sends a message to someone else, I'd want it to ask me first.
+Sam: So, trust but verify.
+Nadia: Or, in the first few months, verify and then slowly trust.
+Sam: Last question. If you could give listeners one tip for the year of yap?
+Nadia: Read your voice dictation before you hit send. Especially anything involving sea otters.
+Sam: You heard the earlier part of the show!
+Nadia: I did. No further comment.
+Sam: Nadia Rahman, thanks so much for calling in.
+Nadia: Thanks, Sam.
+
+Nora: It's time for Hype versus Reality. And Sam, I know you've been waiting to order a robot butler.
+Sam: Not a butler. A roommate who happens to do chores.
+Nora: Then let's talk about Neo, the humanoid robot from 1X. In late 2025, 1X opened preorders for twenty thousand dollars, and promised deliveries would start in 2026.
+Sam: And this is the robot that went viral in Joanna Stern's video loading a dishwasher.
+Nora: Yes. Except when Joanna tested it then, a human wearing a VR headset was remotely controlling it. That was actually a big part of the plan: people would remotely operate the robots in customers' homes, and the robots would learn from that.
+Sam: Which always sounded a little creepy to me. Is there a stranger looking through my robot at my fridge?
+Nora: Same. Joanna put down a two-hundred-dollar deposit herself, and still doesn't have one. This week, 1X announced that deliveries have begun. So technically, it made the 2026 deadline.
+Sam: Technically?
+Nora: The first deliveries are only going to friends and family of the 1X team who already had preorders. All in the San Francisco Bay Area, near the company's service centers. The plan is to expand to Los Angeles this year.
+Sam: And the first owners are basically testers. 1X says they're getting an early version, with access to developer tools, and giving the company direct feedback. I saw their own website basically says, if you have a preorder and you're friends with someone on the team, give them a call.
+
+Nora: It's honest, at least. More than ten thousand people reserved a Neo in the first five days, according to 1X. But where you live matters more than when you ordered.
+Sam: So who's next in line?
+Nora: Developers, starting this year, and only if they have a preorder and an approved application. After that, everyone else. 1X lists that timeline as still to be shared. The company told Joanna it wouldn't move on until it's happy with the first group, and it wouldn't say how many robots have shipped.
+Sam: Okay, but there is real progress here. 1X says Neo is now fully autonomous. It's dropped remote control as a core part of the product. According to its release notes, the robot maps the space, recognizes objects, and tries the task using the computer onboard.
+Nora: Tries is the key word. The CEO's own statement says the robot can enter a space, map it, navigate, converse, and attempt tasks. The release notes say task success still varies with complexity and environment.
+Sam: And a spokesperson told Joanna that longer, harder tasks are more likely to fail.
+Nora: Right. Joanna's comparison was basically Tesla's self-driving, only with your good china.
+Sam: That's fair, but think about how much has changed in a year. Going from a person in a headset puppeting the robot to the robot doing anything on its own is a big step. Even Joanna called it big progress for one of the leading home humanoids.
+Nora: I'll give them that. Cutting out the remote operator does address one of the big privacy concerns. And 1X says the deposits are refundable if people want to cancel.
+Sam: 1X also announced new hands for Neo this year, with a design that uses tendons, a bit like a human hand. The company describes it as approaching human-level dexterity.
+Nora: The company describes it that way, yes. I'll wait for someone outside the company to watch those hands pick up a wet glass.
+Sam: Then there's the end of the announcement, where 1X wrote that humanity's role as the bootloader for this artificial life is coming to an end.
+Nora: Yes, and Joanna replied, in essence, how about we start by loading a glass into the dishwasher?
+Sam: Have we heard anything from independent reviewers about the new autonomous version?
+Nora: Not yet. It's only with friends and family, so everything we know about the current robot comes from 1X. Joanna expects more companies to test robots in real homes this year, because getting data from unfamiliar houses is one of the hardest problems in robotics.
+Sam: So, verdict?
+Nora: The hype was a twenty-thousand-dollar household helper arriving in 2026. The reality is a small, early test with the company's friends and family, and a robot that attempts chores. The technology moved forward, and the consumer product is still waiting.
+
+Sam: More hype than reality for now, with a real step forward.
+Nora: And it's a useful test for anything we see at CES next week. Ask three questions. Can I buy it now? Who else has used it? And what happens when it fails?
+Sam: Can I add a fourth? Does it do laundry?
+Nora: You can add it. The answer will probably still be no.
+Sam: Deal.
+Nora: If you're one of the people waiting, check where the nearest service center is before you check your place in line.
+Sam: I'm going to go make friends at 1X.
+
+Nora: Let's head over to Apple world. MacRumors noted on New Year's Day that CarPlay Ultra didn't expand to any new vehicles during all of 2026.
+Sam: That's the version that takes over all the screens in the car?
+Nora: Yes. Apple first previewed it in 2022 and launched it in May 2025. It's still limited to select Aston Martin models.
+Sam: So if I want CarPlay Ultra, I just need to buy an Aston Martin.
+Nora: Easy. Right after you buy your camping blender. Coming up, we'll also answer whether you should buy a pair of glasses that give you a giant virtual screen. Meanwhile, John Gruber was back writing on Daring Fireball this week.
+Sam: After taking Christmas week off. And he came back for the lock screens.
+Nora: He really did. He picked up a post from MB Bischoff pointing out that you still cannot rearrange custom lock screens on the iPhone. Ever since Apple introduced them in iOS 16, they're stuck in the order you created them.
+Sam: That's true! I have a work one, a weekend one, and one that's just a picture of my sandwich.
+Nora: Why do you have a lock screen of your sandwich?
+Sam: It was a very good sandwich. Anyway, when I swipe between them, the sandwich is in the middle, and I just have to live with it.
+Nora: Gruber says he assumed Apple would add rearranging later. It's now more than four years, and he sees it as Apple losing its grip on basic interface design. It's a mild annoyance, but almost everyone customizes their lock screen.
+Sam: Then later that same day he added that you can't reorder StandBy faces either. That's the mode where your iPhone turns into a clock or photo frame while it's charging sideways.
+Nora: He did offer a little hope. Apple Watch faces couldn't be reordered at first either. Then Apple let you do it from the iPhone app, and eventually you could drag them around on the watch itself.
+Sam: So there's a path. He also wrote on New Year's Eve about those little red notification badges.
+Nora: Oh, I mute all of mine.
+Sam: All of them? Even your messages?
+Nora: Especially my messages. Just kidding. Mostly.
+Sam: He shared a list from Michael Lopp called the Ten Badge Commandments. Things like: only badge an icon for something the user needs to act on, never for ads; make it take one click to clear a badge; and let users hide badges completely.
+Nora: Reasonable commandments.
+Sam: Gruber actually says he's okay with Apple using badges in Settings to mention things like AppleCare or a subscription offer, because some people find that useful. His problem is that those badges can take a lot of clicks to dismiss, and sometimes they won't go away at all.
+Nora: He had a mystery badge too, didn't he?
+Sam: Yes. On one of his iPads, the puzzles section of Apple News showed a red seven for weeks. He didn't know what it counted, it didn't appear on his other devices, and he couldn't clear it. Then one day it just vanished.
+Nora: And that also annoyed him?
+Sam: A little less, but yes.
+Nora: You know, I'd love a settings page that's just a list of every red badge on your phone and a button that says, clear all of these.
+Sam: Apple, if you're listening. Now, Gruber also shared a thoughtful post about Siri Recap and Live Rewind from Steven Aquino at Curb Cuts.
+Nora: These are the Apple Watch features that summarize conversations and let you go back and see what someone just said.
+Sam: Right. Aquino argued that most of the coverage focused on privacy and left out how useful these features are for people with disabilities. One blind writer said Live Rewind lets her double-press the Digital Crown to go back and read what someone said, even if she wasn't already transcribing. Another blind user said Siri Recap has become one of the most useful accessibility tools on his wrist, but leaving it on all day used up his Apple Intelligence allowance.
+Nora: That's a practical detail people should know about.
+Sam: Gruber's take was that Apple maybe should have introduced these as accessibility features. He also pointed out that Apple Watch has had Voice Memos since 2019, which can record full audio, while Siri Recap makes summaries without saving audio, and Live Rewind only transcribes the last fifteen seconds.
+Nora: I see his point, but the person on the other side of the conversation may not know either one is running. I'd still want everyone to be clear about it.
+Sam: Fair. He wrote about a more serious privacy story, too. Anthropic disabled an undocumented data-collection component in its Claude desktop app for Mac and Windows after a researcher discovered it.
+Nora: What did that component collect?
+Sam: According to the reporting Gruber shared, it checked for more than a hundred and twenty kinds of system data. An Anthropic engineer said it was only enabled for some accounts, as a test to identify people reselling access to Claude. Gruber's argument was that the app shouldn't be observing things on your computer beyond itself and what you've asked it to do.
+Nora: And it's been turned off now.
+Sam: There was another AI story Gruber linked, from the New York Times. The Times reported that teams inside SpaceX had compared Grok's answers with Anthropic's models for over a year, and sometimes fed Anthropic's answers into Grok, to improve Grok at programming. Anthropic took steps to stop it.
+Nora: That's called distillation, right? Using one model's outputs to train another.
+Sam: Exactly. Elon Musk attacked the newspaper over the story. Gruber's own point was a bit different. He said he understands why AI companies don't want competitors learning from their models, but those same companies trained on huge amounts of books, code, and other writing without asking permission.
+Nora: It's a hard argument to make consistently in either direction.
+Sam: And it's becoming a practical question for ordinary users too, because more and more apps want to use your data to train AI. Which, as we heard with PlayStation, isn't always something you get to decide.
+Nora: That's my New Year's resolution for the whole tech industry. Use plain language, and tell people before you change things.
+Sam: Yes, it has.
+Nora: What about Mark Gurman? Did he have a holiday scoop for us?
+Sam: No new Apple scoops this week. He said on X that he was on holiday break, and that he'll be covering CES next week, with a special Power On podcast filmed there. His newsletter comes back on Sunday, January tenth.
+Nora: He did post about AI tools, though.
+Sam: He did. On Monday he wrote that Grok Bot is good, but not good enough, in his view, to pay eight hundred dollars a year. He said the three-hundred-dollar annual plan gives you very little usage. Eight hundred is about a hundred and sixty-seven percent more than three hundred.
+Nora: That's a steep jump.
+Sam: And he said he likes the multi-agent feature a lot, but even on the cheaper plan he thought his usage ran out too quickly. He mentioned he's running seven agents.
+Nora: Seven? Joanna warned us about swarms.
+Sam: Gurman also expects Apple to eventually move further toward an AI-focused iPhone interface and toward building apps by describing them to AI. He posted that he expects some critics to suddenly agree once Apple announces something like that at a future developer conference.
+Nora: We'll hold everyone to it. And The Vergecast?
+Sam: The Vergecast was quiet this week too. The latest episode is still the headphone jack holiday special from December twenty-first, which we talked about last week. I imagine David Pierce has recovered from that Santa blanket by now.
+Nora: I hope he's keeping it. It could become a family heirloom.
+
+Nora: Time for the Listener Mailbag. Colin is calling from Cork. Hi Colin!
+Colin: Hi Nora! Happy New Year. So, I travel a lot for work, mostly by plane and train, and I spend whole evenings in hotel rooms working on a small laptop. I've been looking at the Xreal 1S glasses. Should I buy them?
+Nora: Good timing. Mashable's Timothy Werth published his pick for the best smart glasses he tested on New Year's Eve, after trying dozens of pairs, and the Xreal 1S came out on top. He says they're especially good for travelers and people who multitask.
+Colin: What do they actually do? I've seen so many kinds of smart glasses, I can't keep them straight.
+Nora: These are augmented reality display glasses. They put a big virtual screen in front of you. Xreal describes it as a massive five-hundred-inch virtual display. You plug them into another device, like a laptop, a handheld game console, or a tablet.
+Colin: So they don't work on their own.
+Nora: No, they're tethered. And they're not the kind of glasses you'd wear walking around town all day. That's different from camera glasses like Meta's Ray-Bans, which take photos and talk to an AI assistant.
+Colin: That's fine, honestly. I'm not looking for a camera on my face.
+Nora: That's one reason the reviewer likes this category. He prefers display glasses partly because they raise fewer privacy concerns for the people around you. He actually wrote that article while wearing these, keeping his chat and email in the corner of his eye.
+Colin: Can you keep the screen in one place, or does it move when you turn your head?
+Nora: You can do either. You can anchor the display so it stays put, or have it follow your eyes. They have Sony micro-OLED screens, and the sound is by Bose. The refresh rate is normally ninety hertz, up to a hundred and twenty.
+Colin: And the price?
+Nora: They retail for four hundred forty-nine dollars, and Mashable says you can often find them for three ninety-nine. That's fifty dollars off, or about eleven percent.
+Colin: Okay, that's not nothing, but it's not a second laptop either.
+Nora: Exactly. For comparison, Mashable's favorite gaming glasses from last year's CES, the ROG Xreal R1, are selling for around eight hundred fifty dollars. That's more than double the discounted price of the 1S, roughly a hundred and thirteen percent more.
+Colin: Wow. And would the 1S work for gaming too?
+Nora: They can show games, but the reviewer says the 1S are optimized for both work and entertainment, and they're not his top pick if gaming is your main thing. Mashable picked a different pair, the Viture Beast, for gaming.
+Colin: Hmm. What are the downsides, then?
+Nora: The cable is the obvious one. You need a compatible device to drive them, so check that your laptop or phone can send video over its USB-C port before you buy. Also, a virtual screen is still a screen right in front of your eyes. Some people love that for hours, and others find it tiring.
+Colin: I don't want to be the person on the plane wearing goggles for six hours.
+Nora: There were probably more people than you think. Another thing to consider is that CES starts this coming week, January sixth through ninth, and Mashable says dozens of new glasses will be announced there. Not every announcement means you can buy something right away, but prices on existing models sometimes move.
+Colin: So should I wait?
+Nora: If your next trip is tomorrow, and you find them at the lower price, I think it's a solid buy for what you described: movies, a second screen for email, working in a hotel. If you can wait a week or two, see what shows up at CES. And wherever you buy, check the return policy, because fit and comfort are really personal.
+Colin: And if I'm buying for travel, is there anything I'd need besides the glasses?
+Nora: Mainly the cable and a device that works with them. Since the glasses depend on that connected device, think about how long your laptop or phone battery lasts, too. And on a plane, I'd bring regular headphones if you want to block out engine noise.
+Colin: Good point. Last question. If I mostly want to read, would these be good for books?
+Nora: I wouldn't buy them mainly for reading. An e-reader is simpler and you can use it anywhere. These make the most sense when you want a big screen for video, work, or a second display. Your use case fits that pretty well.
+Colin: That's helpful. I'll wait through CES, unless I see the sale price and get impatient.
+Nora: Very reasonable either way. Thanks for calling, Colin.
+Colin: Thanks, Nora!
+
+Sam: Colin is going to have a very large screen on a very small airplane. Let's wrap up the news with three takeaways before we get to our closer.
+Nora: Takeaway one. Demos and early deliveries are still early. Marques got a self-driving car with a long list of restrictions, and 1X started delivering home robots, but only to friends and family.
+Sam: Takeaway two. Check what your devices are doing in the background. Google is removing a Pixel camera feature at the end of January, and PlayStation changed its privacy policy months before emailing users.
+Nora: Takeaway three. If you're shopping with holiday gift cards, compare the discount with what you'll actually use. Mashable flagged Amazon's Echo Dot Max at fifty dollars, down fifty-eight percent from its usual hundred and twenty. It's a good music speaker according to their testing, and it works as a smart home hub.
+Sam: You're really going to let me get away with only one deal?
+Nora: Fine, one more. Mashable checked back on last year's CES favorites. Lego's Smart Play sets start at just twenty dollars and are easy to find. Meanwhile, Roborock's stair-climbing robot vacuum still hasn't been released to the public, almost a year later.
+Sam: That's a good CES lesson. Some things ship, some things stay demos. There was also a lovely one. Tombot Jennie is a robotic puppy originally designed to give companionship to people with dementia. It's been showing up at CES for years. This week Tombot said the first ones will ship in early 2027 to a select group of people on the waitlist.
+Nora: How many people are waiting?
+Sam: More than twenty-five thousand, according to Mashable. Tombot didn't say when it expects to get through that backlog.
+Nora: Twenty-five thousand people waiting for a robot puppy. I admit that's adorable.
+Sam: If only all CES robots were that easy to like.
+Nora: I'm curious about the simpler gadgets too. Ahead of CES, there's been talk of a phone with a black-and-white screen that looks like paper, and AI glasses that weigh about nineteen grams without lenses and have no camera. Not everything needs to add another camera.
+Sam: And LG is bringing a walking version of its home robot, which rolled around on wheels last year. Motorola has confirmed it will unveil a wide foldable phone. There's going to be a lot to talk about.
+Nora: Especially if that walking robot can finally do your laundry. Anyway, mark your calendars: CES 2027 runs January sixth through ninth in Las Vegas, with announcements starting Monday, January fourth. Mark Gurman's newsletter returns January tenth. Pixel Camera Coach goes away January thirty-first. And Samsung's Galaxy S27 phones are expected sometime in February.
+Sam: Still to come, right after this: Dr. Helix Crane wants to move a robot with the power of his mind.
+Nora: He's already trying. My coffee cup hasn't moved.
+
+Nora: And now it's WHAT?! of the Week. Joining me is our resident inventor, Dr. Helix Crane. Doctor, are you there?
+Helix: Don't speak, Nora. I'm sending you my greeting telepathically.
+Nora: I don't hear anything.
+Helix: Excellent. Then it's working on a frequency beyond sound.
+Nora: Or you're on mute.
+Helix: ...Unmute. There we are.
+Nora: This week's pick was announced on Monday by Emotiv and Donut Robotics. At CES next week, they're going to show a humanoid robot controlled by a person's brain signals. No voice commands, no joystick, no touchscreen.
+
+Helix: At last! The interface I have been waiting for since I tried to install a touchscreen on my toaster.
+Nora: The humanoid is called the cinnamon 2.
+Helix: The cinnamon 2? From a company called Donut Robotics?
+Nora: And before you ask, no, the announcement does not say whether it tastes like cinnamon.
+Helix: You took away my first question. My scientific process is ruined.
+Nora: Donut Robotics is a Tokyo company. It's been doing trial deployments of cinnamon 2 for inspection and security at major construction sites in Japan.
+Helix: A construction site protected by a robot named Cinnamon. I would break in just to ask for a pastry.
+Nora: Here's how it works. The operator wears an Emotiv EPOC X headset. It's non-invasive, meaning nothing goes into your head. It measures the brain's electrical signals, and machine learning turns the operator's trained intentions into commands for the robot.
+Helix: Trained intentions. Very important. You cannot simply think about lunch and expect the robot to fetch a sandwich.
+Nora: What would happen if you did?
+Helix: In my lab? The robot brought me every sandwich in the building. Including one from 2019. We don't discuss that sandwich.
+Nora: They say voice commands get lost on loud worksites, and handheld controllers tie up a worker's hands. So they're starting with loud worksites, and then looking at healthcare and assistive settings. Down the line, Donut Robotics says it hopes people who are bedridden or have limited mobility could work through a robot remotely.
+Helix: Now that is genuinely wonderful. Jokes aside, giving someone back the ability to move around and do physical work would be extraordinary.
+Nora: It could also help in places where people need both hands free. Imagine an inspector on a noisy construction site, holding tools, and sending a robot ahead to check something.
+Helix: Or a chef, with both hands covered in dough, directing a robot to open the oven.
+Nora: That chef could also just use a foot pedal.
+Helix: Nora, foot pedals are so last decade. Unless they're mind-controlled foot pedals. Write that down.
+Nora: Meanwhile, the live demos are scheduled for Wednesday and Thursday of CES, at one in the afternoon Pacific time, at the Venetian Expo in Las Vegas.
+Helix: And how much for one brain-controlled cinnamon roll?
+Nora: No price and no sale date in the announcement. It's a demonstration of the partnership, not a product you can order.
+Helix: Will it read absolutely everything in my mind?
+Nora: The companies describe turning each operator's trained intentions into commands. So these are specific commands the system has learned to recognize, not a device that reads all your private thoughts.
+Helix: Good. Because some of my thoughts are about where I hid the leftover cake in your studio fridge.
+Nora: The what?
+Helix: Nothing. Brain privacy. Very important.
+Nora: I'm checking that fridge after this.
+Helix: While you're there, save me a slice. And if Donut Robotics does sell one, I'm ordering the frosted edition.
+Nora: There's a brain theme building ahead of this CES, actually. Another company, Synavelle, said this week it will show earbuds that read brainwaves and adjust sound while you sleep.
+Helix: Perfect. By day, I control a humanoid with my thoughts. By night, my earbuds listen to my thoughts and play me a lullaby.
+Nora: And what happens if you fall asleep while wearing the first headset?
+Helix: Then Cinnamon acts out my dreams. Nora, I must go. I need to warn my laboratory.
+Nora: Please do. Thank you, Dr. Helix Crane.
+Helix: Until next week! Cinnamon, if you can hear me... no? Worth a try.
+
+Sam: Did he just say goodbye to the robot?
+Nora: He did. I just watched.
+Sam: Well, that's our first Tech Digest of 2027. Next week we'll dig into everything that comes out of CES.
+Nora: I'll bring comfortable shoes. Sam will bring a giant bag for free gadgets.
+Sam: It's a very small bag. Thank you for listening.
+Nora: I'm Nora.
+Sam: And I'm Sam. Happy New Year, everyone.
